@@ -1,0 +1,21 @@
+{
+  "id": "Q0001",
+  "question": "Theo quy chế tuyển sinh năm [N], điều kiện [X] áp dụng cho đối tượng nào?",
+  "question_type": "condition",
+  "admission_year": 2026,
+  "target_school": "[TRƯỜNG]",
+  "gold_answer": "[câu trả lời ngắn, có điều kiện/ngoại lệ]",
+  "gold_label": "entailed",
+  "gold_evidence": [
+    {
+      "doc_id": "SCHOOL-DEAN-2026",
+      "article": "Điều [X] khoản [Y]",
+      "quote": "[trích nguyên văn]",
+      "source_url": "[URL]"
+    }
+  ],
+  "version_scope": "năm [N]",
+  "counterfactual_group": "cond-X-01",
+  "difficulty": "medium",
+  "notes": "đây là mẫu cấu trúc, không phải dữ liệu thật"
+}
