@@ -8,6 +8,10 @@
 - **contradicted:** văn bản nguồn đủ căn cứ phủ định câu trả lời.
 - **insufficient:** thiếu văn bản, thiếu dữ kiện, hoặc có xung đột chưa giải quyết được bằng thứ bậc.
 
+Quy ước cho câu hỏi dạng có/không: `entailed` nếu câu trả lời đúng là **có**; `contradicted` nếu câu trả lời đúng là **không**;
+`insufficient` nếu không đủ dữ kiện. Với câu hỏi mở: `entailed` nếu bằng chứng trả lời trực tiếp; `insufficient` nếu không.
+Bộ 33 câu seed hiện tại là v0 do một người viết; cần người thứ hai kiểm tra trước khi dùng làm benchmark chính thức.
+
 ## 2. Evidence
 
 - Trích `evidence_quote` nguyên văn, tối thiểu câu chứa điều kiện/ngoại lệ liên quan.

@@ -1,0 +1,632 @@
+{
+  "summary": {
+    "config": {
+      "top_k": 5,
+      "year_filter": false,
+      "retriever": "BM25Okapi"
+    },
+    "n_questions": 32,
+    "skipped_without_evidence": [
+      "Q026"
+    ],
+    "page_hit@k": 0.9375,
+    "quote_hit@k": 0.90625,
+    "quote_mrr": 0.7572916666666666,
+    "by_question_type": {
+      "lookup": {
+        "n": 4,
+        "page_hits": 4,
+        "quote_hits": 4
+      },
+      "condition": {
+        "n": 9,
+        "page_hits": 9,
+        "quote_hits": 8
+      },
+      "version": {
+        "n": 8,
+        "page_hits": 6,
+        "quote_hits": 6
+      },
+      "numeric": {
+        "n": 8,
+        "page_hits": 8,
+        "quote_hits": 8
+      },
+      "negation": {
+        "n": 3,
+        "page_hits": 3,
+        "quote_hits": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "Q001",
+      "question": "Theo Phương án tuyển sinh đại học chính quy dự kiến năm 2027 của Đại học Bách khoa Hà Nội, tổng chỉ tiêu tuyển sinh dự kiến là bao nhiêu?",
+      "question_type": "lookup",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q002",
+      "question": "Ngoài xét tuyển thẳng theo quy định của Bộ GD&ĐT, phương án tuyển sinh 2027 của HUST dự kiến áp dụng những phương thức tuyển sinh nào?",
+      "question_type": "condition",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q003",
+      "question": "Theo phương án 2027, thí sinh được sử dụng kết quả kỳ thi Đánh giá tư duy (TSA) của những năm nào để xét tuyển?",
+      "question_type": "version",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q004",
+      "question": "Thí sinh có kết quả TSA năm 2025 có thể dùng kết quả đó để xét tuyển đại học năm 2027 theo phương án dự kiến của HUST không?",
+      "question_type": "version",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 5,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        5
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q005",
+      "question": "Năm 2027, thí sinh đăng ký vào các chương trình tiên tiến giảng dạy bằng tiếng Anh hoặc các chương trình FL1, FL3, FL4 cần đáp ứng một trong những điều kiện ngoại ngữ nào?",
+      "question_type": "condition",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": null,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "Q006",
+      "question": "Năm 2027, chương trình liên kết đào tạo quốc tế yêu cầu IELTS academic tối thiểu bao nhiêu đối với TROY-IT và EET-AU?",
+      "question_type": "numeric",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q007",
+      "question": "Theo phương án 2027, công thức tính điểm xét tuyển đối với tổ hợp K01 như thế nào?",
+      "question_type": "numeric",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q008",
+      "question": "Năm 2027, HUST dự kiến tuyển sinh bao nhiêu chương trình đào tạo, trong đó có bao nhiêu chương trình tài năng?",
+      "question_type": "numeric",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q009",
+      "question": "Chương trình đào tạo tài năng năm 2027 có tổng thời gian đào tạo bao lâu và sinh viên tốt nghiệp nhận bằng gì?",
+      "question_type": "lookup",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 2,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q010",
+      "question": "Theo phương án 2027, thí sinh xét tuyển bằng chứng chỉ SAT phải đăng ký để College Board gửi kết quả về HUST theo mã nào?",
+      "question_type": "lookup",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q011",
+      "question": "Theo quy định xét tuyển tài năng năm 2026 của HUST, thời gian đạt giải được xét tuyển thẳng diện 1.1 tối đa là bao lâu?",
+      "question_type": "condition",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q012",
+      "question": "Thí sinh xét tuyển thẳng diện 1.1 năm 2026 được đăng ký tối đa bao nhiêu nguyện vọng?",
+      "question_type": "numeric",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q013",
+      "question": "Thí sinh đạt giải Nhất kỳ thi HSG quốc gia môn Toán năm 2026 có được đăng ký xét tuyển thẳng vào các chương trình Ngôn ngữ FL1, FL2, FL3, FL4 không?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q014",
+      "question": "Thí sinh xét tuyển tài năng theo diện chứng chỉ quốc tế (diện 1.2) năm 2026 cần đạt điểm trung bình chung (TBC) các môn văn hóa từng năm lớp 10, 11, 12 tối thiểu bao nhiêu?",
+      "question_type": "condition",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 5,
+      "quote_rank": 5,
+      "page_hits": [
+        5
+      ],
+      "quote_hits": [
+        5
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q015",
+      "question": "Thí sinh tốt nghiệp hệ Giáo dục thường xuyên năm 2026 có được xét tuyển theo hồ sơ năng lực kết hợp phỏng vấn (diện 1.3) không?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q016",
+      "question": "Theo quy định xét tuyển tài năng năm 2026, điểm hồ sơ năng lực (HSNL) tối đa gồm những thành phần nào?",
+      "question_type": "numeric",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1,
+        1
+      ],
+      "quote_hits": [
+        1,
+        null
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q017",
+      "question": "Trong hồ sơ năng lực diện 1.3 năm 2026, điểm tư duy được tính từ điểm TSA theo công thức nào?",
+      "question_type": "numeric",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q018",
+      "question": "Theo thông tin tuyển sinh năm 2026 của HUST, thí sinh không sử dụng quyền được tuyển thẳng (diện 1.1) có được ưu tiên khi xét tuyển tài năng theo hình thức hồ sơ năng lực và phỏng vấn không?",
+      "question_type": "condition",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q019",
+      "question": "Theo thông tin tuyển sinh năm 2026 của HUST, kết quả kỳ thi Đánh giá tư duy (ĐGTD) của năm nào được sử dụng để xét tuyển?",
+      "question_type": "version",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "Q020",
+      "question": "Theo thông tin tuyển sinh năm 2026, phương thức xét tuyển dựa trên kết quả thi tốt nghiệp THPT sử dụng bao nhiêu tổ hợp, gồm những tổ hợp nào?",
+      "question_type": "numeric",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q021",
+      "question": "Năm 2026, chương trình liên kết đào tạo quốc tế TROY-IT và FL2 yêu cầu chứng chỉ IELTS (academic) tối thiểu bao nhiêu?",
+      "question_type": "version",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q022",
+      "question": "Theo Quy chế tuyển sinh đại học năm 2026 của HUST, thí sinh muốn xét tuyển theo phương thức sử dụng kết quả kỳ thi tốt nghiệp THPT phải làm gì về việc đăng ký dự thi?",
+      "question_type": "condition",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q023",
+      "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh không xác nhận nhập học trong thời hạn quy định và không có lý do chính đáng thì bị coi là gì?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q024",
+      "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh đã có giấy báo trúng tuyển được bảo lưu kết quả trúng tuyển trong những trường hợp nào?",
+      "question_type": "condition",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1,
+        1
+      ],
+      "quote_hits": [
+        1,
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q025",
+      "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thời gian bảo lưu kết quả trúng tuyển tối đa đối với trường hợp bị bệnh nặng hoặc tai nạn nghiêm trọng là bao lâu?",
+      "question_type": "numeric",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q026",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "Q027",
+      "question": "Theo phương án 2027, tổ hợp A02 có nằm trong các tổ hợp xét tuyển theo điểm thi tốt nghiệp THPT không?",
+      "question_type": "version",
+      "admission_year": 2027,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q028",
+      "question": "Năm 2026, xét tuyển bằng chứng chỉ SAT thuộc diện nào trong phương thức xét tuyển tài năng (XTTN) của HUST?",
+      "question_type": "lookup",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q029",
+      "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, điều kiện dự tuyển đối với phương thức sử dụng kết quả thi tốt nghiệp THPT được quy định chung là gì?",
+      "question_type": "condition",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q030",
+      "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh diện 1.3 sau khi đạt yêu cầu về điểm hồ sơ năng lực có phải tiếp tục tham dự phỏng vấn không?",
+      "question_type": "condition",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q031",
+      "question": "Theo thông tin tuyển sinh năm 2025 của HUST, phương thức xét tuyển dựa trên kết quả thi tốt nghiệp THPT sử dụng những tổ hợp nào?",
+      "question_type": "version",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2,
+        2
+      ],
+      "quote_hits": [
+        2,
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q032",
+      "question": "Theo thông tin tuyển sinh năm 2025 của HUST, chương trình liên kết đào tạo quốc tế TROY-BA, TROY-IT và FL2 yêu cầu điều kiện tiếng Anh nào?",
+      "question_type": "version",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 3,
+      "quote_rank": 3,
+      "page_hits": [
+        3
+      ],
+      "quote_hits": [
+        3
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "Q033",
+      "question": "Theo thông tin tuyển sinh năm 2025 của HUST, kết quả kỳ thi Đánh giá tư duy (ĐGTD) của những năm nào được sử dụng để xét tuyển?",
+      "question_type": "version",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    }
+  ]
+}

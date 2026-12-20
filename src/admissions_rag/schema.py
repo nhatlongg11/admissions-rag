@@ -10,7 +10,16 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, ConfigDict
 
-DocType = Literal["quy_che", "thong_tu", "de_an", "thong_bao"]
+DocType = Literal[
+    "quy_che",
+    "quy_dinh",
+    "thong_tu",
+    "de_an",
+    "thong_tin",
+    "quyet_dinh",
+    "thong_bao",
+    "huong_dan",
+]
 Topic = Literal[
     "dieu_kien",
     "uu_tien",

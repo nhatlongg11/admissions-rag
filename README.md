@@ -2,26 +2,19 @@
 
 **Constraint-Aware RAG cho quy chế tuyển sinh đại học Việt Nam** — repo khởi đầu cho dự án nghiên cứu (mục tiêu: hồ sơ ứng tuyển lab NLP năm 2027).
 
-> Tài liệu lộ trình đầy đủ: `F:\RAG_LEARNING.docx` (Impact Edition 2.0).
-> Bản PDF: `F:\RAG_LEARNING.pdf`.
+> Tài liệu lộ trình: `F:\RAG_LEARNING.docx` (Impact Edition 2.0).
+> Báo cáo trạng thái: `docs/status_v0.md`.
 
-## Mục tiêu của repo
+## Snapshot v0 (20/12/2026)
 
-- Xây **benchmark tiếng Việt** 200–400 câu hỏi về quy chế tuyển sinh, có gold answer, gold evidence, nhãn `entailed / contradicted / insufficient`, cặp đối chứng và cặp phiên bản.
-- Xây **pipeline constraint-aware**: clause-aware chunking → trích xuất ràng buộc có schema → hybrid retrieval có lọc năm/trường → NLI/rule verification → trả lời có citation hoặc `insufficient`.
-- Đo lường nghiêm túc: baselines, ablation, phân tích lỗi, human eval nhỏ, báo cáo tiếng Anh.
+- **Dữ liệu:** Đại học Bách khoa Hà Nội (HUST), các năm 2025–2027; 5 tài liệu chính thức được index, **306 chunks**. HUST-2026-CAPNHAT là PDF scan nên tạm bỏ.
+- **Benchmark seed:** 33 câu hỏi (`eval/questions.jsonl`), trong đó 32 câu có gold evidence và 1 câu `insufficient`.
+- **Retrieval baseline:** BM25Okapi, top-5. Không lọc năm: page hit 93.75%, quote hit 90.63%, quote MRR 0.757. Có lọc năm: page hit 100%, quote hit 96.88%, quote MRR 0.814.
+- **Chưa có:** sinh câu trả lời bằng LLM (Ollama chưa cài trên máy), dense/hybrid baseline, verifier NLI/rule; benchmark mới ở mức seed, chưa gán nhãn kép.
 
-## Trạng thái hiện tại
+Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 
-- [x] Dựng cấu trúc repo, schema `Constraint`, test cơ bản.
-- [x] Xác nhận lab mục tiêu: NLP Lab, Kyung Hee University (PI: Seong-Bae Park); xem `docs/lab_target.md`.
-- [ ] Điền `docs/scope.md`: chọn **một trường**, **2–3 năm**, danh mục tài liệu.
-- [ ] Thu thập 10–15 tài liệu gốc (quy chế/thông tư + đề án tuyển sinh của trường).
-- [ ] Viết 20–50 câu hỏi seed đầu tiên.
-- [ ] Dựng baseline direct LLM + BM25/dense RAG.
-- [ ] Tạo benchmark v1 và verifier.
-
-## Cài đặt nhanh (PowerShell)
+## Cài đặt & chạy
 
 ```powershell
 cd F:\admissions-rag
@@ -29,54 +22,83 @@ uv venv
 .venv\Scripts\Activate.ps1
 uv pip install -r requirements.txt
 pytest -q
+
+# Dựng corpus từ PDF trong data/raw (tự tải nếu thiếu)
+python tools\build_corpus.py
+
+# Sinh 33 câu seed + tự tìm page cho quote (fail nếu quote không khớp)
+python tools\make_seed_questions.py
+
+# Tìm top-k đoạn liên quan
+python tools\search.py "Năm 2027 tổng chỉ tiêu tuyển sinh là bao nhiêu?" --year 2027 --top-k 5
+
+# Đánh giá retrieval (có/không lọc theo năm)
+python tools\evaluate_retrieval.py --filter-year --top-k 5
+python tools\evaluate_retrieval.py --no-filter-year --top-k 5
+
+# Hỏi–đáp khi đã cài Ollama (xem mục dưới)
+python tools\ask.py "Năm 2027, chương trình liên kết quốc tế yêu cầu IELTS bao nhiêu?" --year 2027
+python tools\ask.py "..." --year 2027 --evidence-only
 ```
 
-Sau khi cài Ollama (cho LLM local), pull model:
+### Ollama (chưa cài trên máy này)
 
 ```powershell
+winget install --id Ollama.Ollama -e --accept-source-agreements --accept-package-agreements
 ollama pull qwen2.5:3b
 ollama pull qwen2.5:7b
+ollama serve
 ```
 
-> Ghi chú phần cứng: laptop 16 GB RAM, RTX 3050 Laptop 4 GB VRAM. Chỉ chạy một LLM tại một thời điểm; embedding/rerank ưu tiên CPU.
+`tools\ask.py` sẽ gọi `http://localhost:11434`, model `qwen2.5:3b`, yêu cầu trả JSON có `verdict`, `answer`, `evidence_ids`. Nếu Ollama không chạy, script in các đoạn bằng chứng truy xuất được thay vì câu trả lời.
 
 ## Cấu trúc thư mục
 
 ```
 admissions-rag/
   data/
-    raw/          # snapshot HTML/PDF gốc (không commit nếu bản quyền không cho)
-    processed/    # text đã chuẩn hóa, chunk + metadata
+    raw/                 # PDF gốc (không commit)
+    processed/           # text theo trang + chunks.jsonl (không commit)
+    sources_manifest.json
   docs/
-    proposal.md   # đề cương 1 trang
-    scope.md      # phạm vi: trường, năm, tài liệu cần thu thập
+    proposal.md          # đề cương 1 trang (đã điền lab, HUST, 2025–2027)
+    scope.md             # phạm vi & danh mục tài liệu
     annotation_guide.md
-    lab_target.md # thông tin lab mục tiêu + việc cần làm
+    lab_target.md        # thông tin lab, kế hoạch liên hệ (bạn trong lab: [removed])
+    status_v0.md         # trạng thái + kết quả retrieval hiện tại
   eval/
-    seed_questions.md
-    questions.example.json
-    sources.csv
+    questions.jsonl      # 33 câu seed + gold evidence
+    seed_questions.md    # 20 câu khung để viết tiếp
+    sources.csv          # metadata tài liệu đã tải + hash
+    results/             # kết quả eval retrieval (JSON)
   src/admissions_rag/
-    schema.py     # Pydantic model cho Constraint
+    schema.py            # Pydantic model Constraint
+    ingest.py            # tải PDF, extract text, chunk, metadata
+    retrieve.py          # BM25 + lọc năm
+    answer.py            # prompt + gọi Ollama
+  tools/
+    build_corpus.py
+    download_probe.py
+    make_seed_questions.py
+    evaluate_retrieval.py
+    search.py
+    ask.py
   tests/
-    test_schema.py
   requirements.txt
   pytest.ini
   README.md
   .gitignore
 ```
 
-## Việc cần làm ngay (theo thứ tự)
+## Việc cần làm ngay
 
-1. Điền `docs/scope.md`: chọn trường, năm, danh sách tài liệu; kiểm tra trạng thái hiệu lực.
-2. Tải tài liệu gốc vào `data/raw/` kèm `sources.csv`; chưa commit toàn văn tài liệu.
-3. Điền `docs/lab_target.md`: tên lab, 3 bài gần đây, thời điểm nhận sinh viên.
-4. Chọn 20 câu hỏi seed, điền tên trường/điều/khoản cụ thể.
-5. Viết baseline đầu tiên (direct LLM + BM25 RAG) sau khi có 5–10 tài liệu.
+1. Cài Ollama + pull `qwen2.5:3b`; chạy `tools\ask.py` trên 10 câu seed, lưu câu trả lời và lỗi.
+2. Bổ sung văn bản Bộ GD&ĐT vào corpus (Thông tư 08/2022, 06/2025, 06/2026 — kiểm tra hiệu lực trước).
+3. Mở rộng benchmark lên ~100 câu, gán nhãn kép 30–50 câu; thêm dense/hybrid baseline.
 
 ## Nguyên tắc
 
-- Không bịa số liệu; mọi con số trong báo cáo/CV lấy từ `eval/results/`.
+- Không bịa số liệu; mọi con số trong báo cáo/CV phải lấy từ `eval/results/`.
 - Không phát hành lại toàn văn tài liệu có bản quyền; chỉ phát hành câu hỏi/nhãn/trích dẫn ngắn + URL.
 - Không dự đoán đỗ/trượt; hệ thống là công cụ tra cứu tài liệu, không phải cổng thông tin chính thức.
 - AI được dùng để viết code nhanh, nhưng phải được kiểm chứng bằng test và đọc code.
