@@ -14,6 +14,7 @@
 ## Trạng thái hiện tại
 
 - [x] Dựng cấu trúc repo, schema `Constraint`, test cơ bản.
+- [x] Xác nhận lab mục tiêu: NLP Lab, Kyung Hee University (PI: Seong-Bae Park); xem `docs/lab_target.md`.
 - [ ] Điền `docs/scope.md`: chọn **một trường**, **2–3 năm**, danh mục tài liệu.
 - [ ] Thu thập 10–15 tài liệu gốc (quy chế/thông tư + đề án tuyển sinh của trường).
 - [ ] Viết 20–50 câu hỏi seed đầu tiên.
