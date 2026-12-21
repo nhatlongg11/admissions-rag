@@ -1,0 +1,80 @@
+{
+  "config": {
+    "base_model": "qwen2.5:7b",
+    "alternative_candidate_model": "qwen2.5:3b",
+    "verifier": "v2 constraint/NLI (deterministic constraints + mDeBERTa-v3 XNLI)",
+    "retrieval": "BM25 top_k=5",
+    "nli_model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7"
+  },
+  "base_7b": {
+    "correct": 78,
+    "partial": 8,
+    "incorrect": 14,
+    "verdict_match": 89,
+    "strict_correct": 77,
+    "valid_json": 98,
+    "citation_precision_avg": 0.6646
+  },
+  "verifier_v2": {
+    "correct": 81,
+    "partial": 7,
+    "incorrect": 12,
+    "verdict_match": 93,
+    "strict_correct": 81,
+    "valid_json": 98,
+    "citation_precision_avg": 0.6452
+  },
+  "source_counts": {
+    "7b": 95,
+    "3b": 4,
+    "7b+polarity": 1
+  },
+  "trigger_counts": {
+    "none": 95,
+    "dangling_list_completion": 1,
+    "polarity": 1,
+    "false_abstention_rescue": 3
+  },
+  "selected_ids": [
+    "Q005",
+    "Q039",
+    "Q049",
+    "Q088"
+  ],
+  "strict_fixed": [
+    "Q005",
+    "Q027",
+    "Q039",
+    "Q049"
+  ],
+  "strict_regressed": [],
+  "answer_correct_improved": [
+    "Q005",
+    "Q039",
+    "Q049",
+    "Q088"
+  ],
+  "answer_correct_regressed": [],
+  "scoring_note": "v2 chooses among already-generated 3B/7B answers; unchanged or selected items reuse those full-100 4-AI-scorer labels. Q027 label guard is re-scored with the same answer label and corrected verdict.",
+  "nli_summary": {
+    "n": 100,
+    "nli_model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "nli_device": "cuda",
+    "nli_model_load_s": 11.0,
+    "source_counts": {
+      "7b": 95,
+      "3b": 4,
+      "7b+polarity": 1
+    },
+    "trigger_counts": {
+      "none": 95,
+      "dangling_list_completion": 1,
+      "polarity": 1,
+      "false_abstention_rescue": 3
+    },
+    "valid_json": 98,
+    "mean_elapsed_s": 0.044,
+    "max_elapsed_s": 2.0,
+    "nli_calls": 6
+  }
+}

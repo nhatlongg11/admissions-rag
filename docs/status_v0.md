@@ -91,10 +91,20 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Chi tiết: `eval/results/verifier_v1_ablation.report.md`; `verifier_v1_ablation.summary.json`; raw `verifier_v1_qwen2.5-3b.jsonl`.
 - Kết luận: verifier LLM hiện chưa đáng tin để cải thiện rộng; cần v2 (deterministic constraint/NLI, calibrated confidence, hoặc human-in-the-loop).
 
+## Constraint/NLI Verifier v2 (100 câu)
+
+- Spec + code: `docs/verifier_v2_spec.md`, `src/admissions_rag/nli_verifier.py`, `tools/run_verifier_v2.py`, `tools/score_verifier_v2.py`, `requirements-nli.txt`.
+- Setup: base 7B + candidate 3B; deterministic constraints (number grounding, count-answer, dangling list, yes/no polarity) + multilingual mDeBERTa-v3 XNLI entailment (max over top-5 evidence, threshold 0.20; base-vs-alt NLI margin 0.10).
+- Kết quả: **base 7B strict 77 → v2 strict 81 (+4)**; answer correct 78→81; verdict 89→93; schema 98; citation 0.6646→0.6452.
+- Strict fixed: Q005 (dangling), Q027 (polarity), Q039/Q049 (false-abstention rescue); 0 strict regression. Q088 được chọn nhưng vẫn partial.
+- NLI chỉ chạy trên 6 câu cần thiết; model load ~11s, verify mean ~0.04s/câu. Model cần torch + transformers; nếu CPU sẽ rất chậm.
+- Hạn chế: v2 là candidate verifier/reranker (3B+7B), không phải self-verification thuần 7B; citation precision giảm vì evidence 3B chưa khớp; chưa đạt mục tiêu 85 (còn Q036, Q065, Q079, Q058, Q074 partial).
+- Chi tiết: `eval/results/verifier_v2_ablation.report.md`; `verifier_v2_ablation.summary.json`; predictions `verifier_v2_final.jsonl`.
+
 ## Chưa có / cần làm
 
 - Đã có **100 câu seed v2** (Q001–Q100), AI cross-review 100/100 và human review 100/100 (98 OK; Q026 giữ insufficient; Q030 đã sửa); còn human eval và mục tiêu 200–400 câu.
-- Semantic verifier / constraint verifier v1 chưa đủ tin cậy để cải thiện rộng; v1 chỉ +2 strict.
+- Verifier v2 (deterministic/NLI) đã cải thiện +4 strict nhưng vẫn chưa đạt 85; citation precision giảm.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
 - Human spot-check độc lập của answer scoring chưa có; hiện mới lead-agent spot-check các ca bất đồng/high-impact.
@@ -103,6 +113,6 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Việc tiếp theo
 
-1. Thiết kế verifier v2 dựa trên deterministic constraint/NLI hoặc human-in-the-loop; kiểm tra Q027/Q049 và regression ở 7B. Không dùng aggressive LLM verifier làm default.
+1. Cải thiện citation selection cho v2 (đang giảm precision) và xử lý Q036/Q065/Q079; giữ 7B mạnh ở câu có/không.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

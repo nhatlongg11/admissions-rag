@@ -1,0 +1,21 @@
+{
+  "n": 100,
+  "nli_model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "nli_device": "cuda",
+  "nli_model_load_s": 11.0,
+  "source_counts": {
+    "7b": 95,
+    "3b": 4,
+    "7b+polarity": 1
+  },
+  "trigger_counts": {
+    "none": 95,
+    "dangling_list_completion": 1,
+    "polarity": 1,
+    "false_abstention_rescue": 3
+  },
+  "valid_json": 98,
+  "mean_elapsed_s": 0.044,
+  "max_elapsed_s": 2.0,
+  "nli_calls": 6
+}

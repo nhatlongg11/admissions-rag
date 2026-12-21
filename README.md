@@ -15,7 +15,8 @@
 - **7B hard subset (31 câu 3B chưa strict-correct):** 3B 1 correct / 6 partial / 24 incorrect, strict 0/31. 7B **15 correct / 3 partial / 13 incorrect, strict 14/31**; verdict match 17→22/31. 7B cải thiện nhiều nhưng vẫn sai Q004, Q013, Q052, Q056–Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099. Full 100 đã chạy; xem mục dưới. Báo cáo: `eval/results/answer_hard31_3b_vs_7b.report.md`.
 - **Full 7B vs 3B (100 câu, seed v2):** 3B 70 correct / 6 partial / 24 incorrect, strict 69/100, verdict 86/100, citation 0.5104. 7B **78 correct / 8 partial / 14 incorrect, strict 77/100, verdict 89/100, citation 0.6646**. Schema: 3B 99/100, 7B 98/100. 7B latency mean 27.26s vs 3B 5.45s; peak VRAM 3560 MiB (đo ở lượt 69 câu). Fixed strict 14; regressed 6 (Q005, Q036, Q039, Q049, Q065, Q079). Báo cáo: `eval/results/answer_scoring_3b_vs_7b_full.report.md`; spot-check: `eval/results/answer_scoring_3b_vs_7b_full_spotcheck.md`.
 - **Constraint-aware verifier v1 (100 câu):** 3B verifier + guardrails; base 7B strict 77 → v1 **79** (Q027 label, Q049 false-abstention rescue; 0 regression); answer correct 78→79, verdict 89→91. Aggressive verifier sửa quá tay (nhiều câu đúng bị đổi); v1 vì vậy giữ base cho câu đã trả lời. Spec: `docs/verifier_v1_spec.md`; báo cáo: `eval/results/verifier_v1_ablation.report.md`.
-- **Chưa có:** verifier v2 đủ tin cậy; human spot-check độc lập của answer scoring (mới lead-agent); dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
+- **Constraint/NLI verifier v2 (100 câu):** deterministic constraints + multilingual mDeBERTa NLI trên candidate pool 3B/7B. Base 7B strict 77 → v2 **81** (+4), verdict 89→93, answer correct 78→81; strict fixed Q005/Q027/Q039/Q049, 0 regression; citation precision giảm 0.6646→0.6452. v2 chọn 3B cho Q005/Q039/Q049/Q088. Spec: `docs/verifier_v2_spec.md`; báo cáo: `eval/results/verifier_v2_ablation.report.md`.
+- **Chưa có:** verifier v2 cải thiện +4 strict nhưng chưa đạt mục tiêu 85 và làm giảm citation precision; human spot-check độc lập của answer scoring (mới lead-agent); dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 
@@ -58,9 +59,13 @@ python tools\build_embeddings.py
 python tools\evaluate_retrieval.py --retriever dense --filter-year --top-k 5
 python tools\evaluate_retrieval.py --retriever hybrid --filter-year --top-k 5
 
-# Hỏi bằng retriever khác + bật semantic citation verifier
-python tools\ask.py --id Q013 --top-k 3 --retriever bm25 --verify-citations --model qwen2.5:7b
+# Hỏi–đáp có kiểm chứng bằng NLI (verifier v2)
+python tools\run_verifier_v2.py
+python tools\score_verifier_v2.py
 ```
+
+Verifier v2 cần NLI dependency tùy chọn (`requirements-nli.txt`). Model NLI được tải từ Hugging Face ở lần chạy đầu tiên; nên chạy trên CUDA, vì CPU rất chậm. Xem `docs/verifier_v2_spec.md`.
+
 
 `answer.py` validate JSON của LLM bằng Pydantic (`AnswerOut`: verdict chỉ nhận
 `entailed | contradicted | insufficient`; `evidence_ids` phải có dạng `E1`, `E2`...; answer không rỗng).
