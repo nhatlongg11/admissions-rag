@@ -136,7 +136,55 @@ def chunk_page(page_no: int, text: str, max_chars: int = 1100, overlap_chars: in
     return chunks
 
 
-def build_corpus(max_chars: int = 1100, overlap_chars: int = 250) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def apply_table_context(chunks: list[dict[str, Any]], overlap_chars: int = 500) -> list[dict[str, Any]]:
+    """Carry a table caption/context from the previous page into continuation rows.
+
+    Tables in the HUST regulations often start at the bottom of one page and continue
+    on the next page without repeating the caption ("Bảng 1...", "STT Môn đạt giải...").
+    Without that context, a row such as "Hóa học ... gồm 18 chương trình" is hard to
+    retrieve for questions mentioning the exam/HSG terms. When the previous page's
+    last chunk contains a table caption and the first chunk of the next page contains
+    "STT", we prepend the previous chunk's tail to the continuation chunks on that page.
+    """
+    out: list[dict[str, Any]] = []
+    prev_last_text: str | None = None
+    prev_doc: str | None = None
+    i = 0
+    while i < len(chunks):
+        doc_id = chunks[i]["doc_id"]
+        page_no = chunks[i]["page"]
+        page_chunks: list[dict[str, Any]] = []
+        while i < len(chunks) and chunks[i]["doc_id"] == doc_id and chunks[i]["page"] == page_no:
+            page_chunks.append(chunks[i])
+            i += 1
+        context: str | None = None
+        if (
+            prev_doc == doc_id
+            and prev_last_text
+            and "Bảng" in prev_last_text
+            and "STT" in page_chunks[0]["text"]
+        ):
+            if len(prev_last_text) > overlap_chars:
+                tail = prev_last_text[-overlap_chars:]
+                cut = tail.find(" ")
+                if cut != -1:
+                    tail = tail[cut + 1 :]
+            else:
+                tail = prev_last_text
+            context = tail.strip()
+        for chunk in page_chunks:
+            updated = dict(chunk)
+            if context and ("STT" in updated["text"] or "Nhóm ngành" in updated["text"]):
+                updated["text"] = (context + " " + updated["text"]).strip()
+            out.append(updated)
+        prev_last_text = out[-1]["text"]
+        prev_doc = doc_id
+    return out
+
+
+def build_corpus(
+    max_chars: int = 1100, overlap_chars: int = 250, table_context_chars: int = 500
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     manifest = load_manifest()
     all_chunks: list[dict[str, Any]] = []
     docs_out: list[dict[str, Any]] = []
@@ -189,6 +237,7 @@ def build_corpus(max_chars: int = 1100, overlap_chars: int = 250) -> tuple[list[
             encoding="utf-8",
         )
         print(f"{rec['doc_id']}: {len(pages)} pages, {n_chars:,} chars, {len(doc_chunks)} chunks")
+    all_chunks = apply_table_context(all_chunks, overlap_chars=table_context_chars)
     CHUNKS_PATH.write_text(
         "\n".join(json.dumps(c, ensure_ascii=False) for c in all_chunks) + "\n",
         encoding="utf-8",

@@ -64,7 +64,7 @@ ITEMS = [
     {
         "id": "Q002",
         "question": "Ngoài xét tuyển thẳng theo quy định của Bộ GD&ĐT, phương án tuyển sinh 2027 của HUST dự kiến áp dụng những phương thức tuyển sinh nào?",
-        "question_type": "condition",
+        "question_type": "lookup",
         "admission_year": 2027,
         "gold_answer": "03 phương thức: xét tuyển theo điểm thi Đánh giá tư duy (TSA), theo điểm thi tốt nghiệp THPT, và theo điểm thi chứng chỉ quốc tế SAT.",
         "gold_label": "entailed",
@@ -105,7 +105,7 @@ ITEMS = [
         "gold_label": "entailed",
         "version_scope": "phương án dự kiến 2027",
         "difficulty": "medium",
-        "evidence": [("HUST-2027-PLAN", "Đối với thí sinh đăng ký xét tuyển vào các chương trình tiên tiến giảng dạy bằng tiếng Anh, các chương trình FL1 (Tiếng Anh KHKT và Công nghệ), FL3 (Tiếng Trung KH&CN) và FL4 (Tiếng Hàn KH&CN), ngoài các điều kiện cần thiết (theo các phương thức tuyển sinh), thí sinh cần đáp ứng một trong những điều kiện sau về trình độ tiếng Anh hoặc Ngoại ngữ tương đương như sau: + Có chứng chỉ tiếng Anh VSTEP trình độ B1 trở lên hoặc; + Có chứng chỉ IELTS academic đạt 5.0 trở lên hoặc tương đương hoặc; + Có điểm thi tốt nghiệp THPT năm 2027 môn tiếng Anh hoặc tiếng Trung (đối với FL3) hoặc tiếng Hàn (đối với FL4) đạt từ 6.5 điểm trở lên.")],
+        "evidence": [("HUST-2027-PLAN", "Đối với thí sinh đăng ký xét tuyển vào các chương trình tiên tiến giảng dạy bằng tiếng Anh, các chương trình FL1 (Tiếng Anh KHKT và Công nghệ), FL3 (Tiếng Trung KH&CN) và FL4 (Tiếng Hàn KH&CN), ngoài các điều kiện cần thiết (theo các phương thức tuyển sinh), thí sinh cần đáp ứng một trong những điều kiện sau về trình độ tiếng Anh hoặc Ngoại ngữ tương đương như sau: + Có chứng chỉ tiếng Anh VSTEP trình độ B1 trở lên hoặc; + Có chứng chỉ IELTS academic đạt 5.0 trở lên hoặc tương đương hoặc;"), ("HUST-2027-PLAN", "+ Có điểm thi tốt nghiệp THPT năm 2027 môn tiếng Anh hoặc tiếng Trung (đối với FL3) hoặc tiếng Hàn (đối với FL4) đạt từ 6.5 điểm trở lên.")],
     },
     {
         "id": "Q006",
@@ -149,7 +149,7 @@ ITEMS = [
         "gold_label": "entailed",
         "version_scope": "phương án dự kiến 2027",
         "difficulty": "easy",
-        "evidence": [("HUST-2027-PLAN", "Tổng thời gian đào tạo 05 năm, sinh viên tốt nghiệp nhận bằng Thạc sĩ và thuộc đối tượng xét/cấp học bổng STEM theo chính sách của Chính phủ.")],
+        "evidence": [("HUST-2027-PLAN", "Chương trình đào tạo Tài năng: Là các chương trình thuộc Đề án đào tạo nguồn nhân lực phục vụ phát triển công nghệ cao giai đoạn 2025 - 2035 và định hướng tới năm 2045 đã được Thủ tướng Chính phủ phê duyệt. Chương trình hướng tới mục tiêu tạo đột phá trong đào tạo, bồi dưỡng nhân tài gắn với phát triển các nhóm nghiên cứu mạnh ở các ngành khoa học cơ bản, kỹ thuật và công nghệ then chốt, phục vụ phát triển công nghệ chiến lược và các dự án trọng điểm quốc gia. Tổng thời gian đào tạo 05 năm, sinh viên tốt nghiệp nhận bằng Thạc sĩ và thuộc đối tượng xét/cấp học bổng STEM theo chính sách của Chính phủ.")],
     },
     {
         "id": "Q010",
@@ -193,7 +193,7 @@ ITEMS = [
         "gold_label": "contradicted",
         "version_scope": "quy định XTTN 2026",
         "difficulty": "medium",
-        "evidence": [("HUST-2026-XTTN", "Tất cả các chương trình đào tạo trừ 4 chương trình Ngôn ngữ có mã xét tuyển FL1, FL2, FL3 và FL4 (gồm 64 chương trình)")],
+        "evidence": [("HUST-2026-XTTN", "Bảng 1. Quy định chọn chương trình xét tuyển thẳng theo môn đạt giải HSG STT Môn đạt giải Mã xét tuyển/Chương trình đào tạo 1 Toán Tất cả các chương trình đào tạo trừ 4 chương trình Ngôn ngữ có mã xét tuyển FL1, FL2, FL3 và FL4 (gồm 64 chương trình)")],
     },
     {
         "id": "Q014",
@@ -1198,7 +1198,7 @@ for item in ITEMS:
         "counterfactual_group": item.get("counterfactual_group"),
         "difficulty": item.get("difficulty", "medium"),
         "notes": item.get("notes", ""),
-        "status": "seed_v2_author_verified_need_second_review",
+        "status": "seed_v2_ai_cross_reviewed_human_review_pending",
     }
     rows.append(row)
 

@@ -2,10 +2,12 @@
 
 ## Đã có
 
-- Repo `admissions-rag`, schema `Constraint`, **18 test pass**.
+- Repo `admissions-rag`, schema `Constraint`, **19 test pass**.
 - Corpus v0: **5 tài liệu HUST** (2025–2027), **306 chunks**, overlap 250 ký tự; mỗi chunk có doc_id/page/year/source_url.
 - **100 câu hỏi seed** (`eval/questions.jsonl`, seed v2; Q051–Q100 thêm 21/12/2026): 99 câu có gold evidence + 1 câu `insufficient`.
-  Trạng thái từng câu: `seed_v2_author_verified_need_second_review` — mới một người viết, cần review chéo.
+  Trạng thái từng câu: `seed_v2_ai_cross_reviewed_human_review_pending` — đã được 4 AI reviewer độc lập rà soát, cần human review.
+  Chi tiết review: `eval/review_seed_v2.md`.
+- Table-context retrieval: chunk continuation của bảng qua trang được ghép context "Bảng .../STT ..." từ cuối trang trước (500 ký tự). Q056–Q058 (bảng số lượng chương trình theo môn) đã được retrieve đúng trang/quote.
 - Retriever:
   - BM25 + lọc năm.
   - Dense `bge-m3` qua Ollama (`src/admissions_rag/dense.py`, cache `data/processed/chunk_embeddings_bge_m3.npy`, 306 vectors × 1024 chiều).
@@ -19,15 +21,15 @@
 
 | Retriever | Page hit@5 | Quote hit@5 | Quote MRR |
 |---|---:|---:|---:|
-| BM25 | 94.95% | 91.92% | 0.770 |
-| Dense bge-m3 | 86.87% | 80.81% | 0.612 |
-| Hybrid RRF (BM25 + dense) | 92.93% | 89.90% | 0.701 |
+| BM25 | 97.98% | 95.96% | 0.784 |
+| Dense bge-m3 | 86.87% | 81.82% | 0.633 |
+| Hybrid RRF (BM25 + dense) | 95.96% | 93.94% | 0.725 |
 
-- BM25 không lọc năm (99 câu): page 91.92%, quote 88.89%, MRR 0.703.
-- BM25 filtered miss page: Q038, Q056, Q057, Q058, Q080; miss quote thêm Q005, Q073, Q093.
-  Q056–Q058 là các câu số lượng chương trình nằm trong bảng — gợi ý nên thêm bảng/structured retrieval hoặc chunk theo bảng.
+- Kết quả sau khi thêm table-context (Q005 cũng đã được tách gold quote thành 2 sub-quote; Q056–Q058 đều page_rank=3, quote_rank=3).
+- BM25 không lọc năm (99 câu): page 93.94%, quote 91.92%, MRR 0.720.
+- BM25 filtered còn miss page Q038, Q080; miss quote thêm Q073, Q093.
 - Kết luận tạm thời: trên 100 câu seed v2, BM25 vẫn tốt nhất; dense yếu hơn; RRF fusion chưa có lợi thế. Cần điều chỉnh trọng số/retrieval trước khi dùng hybrid làm mặc định.
-- Chi tiết: `eval/results/retrieval_seed_v2_*_filtered.json`; các seed trước ở `retrieval_seed_v0_*` / `retrieval_seed_v1_*`.
+- Chi tiết: `eval/results/retrieval_seed_v2_tablectx_*`; bản trước table-context ở `retrieval_seed_v2_*_filtered.json`.
 
 ## Answer smoke v3 — qwen2.5:3b, prompt v3, top_k=3 (7 câu)
 
@@ -45,7 +47,7 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Chưa có / cần làm
 
-- Đã có **100 câu seed v2** (Q001–Q100) nhưng mới một người viết, **chưa có review chéo**; chưa có human eval, và mục tiêu 200–400 câu vẫn còn.
+- Đã có **100 câu seed v2** (Q001–Q100) và đã được 4 AI reviewer độc lập rà soát, nhưng **chưa có human review**; chưa có human eval, và mục tiêu 200–400 câu vẫn còn.
 - Semantic verifier chưa ổn định; nên thử 7B/API hoặc NLI.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
@@ -54,6 +56,6 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Việc tiếp theo
 
-1. Review chéo 100 câu seed v2 (đặc biệt Q051–Q100) trước khi dùng làm benchmark chính thức.
+1. Human review 100 câu seed v2 (đặc biệt Q002/Q005/Q009/Q013 vừa sửa) trước khi dùng làm benchmark chính thức.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

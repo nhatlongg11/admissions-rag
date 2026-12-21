@@ -10,7 +10,9 @@
 
 Quy ước cho câu hỏi dạng có/không: `entailed` nếu câu trả lời đúng là **có**; `contradicted` nếu câu trả lời đúng là **không**;
 `insufficient` nếu không đủ dữ kiện. Với câu hỏi mở: `entailed` nếu bằng chứng trả lời trực tiếp; `insufficient` nếu không.
-Bộ 100 câu seed hiện tại là v2 do một người viết; cần người thứ hai kiểm tra trước khi dùng làm benchmark chính thức.
+Bộ 100 câu seed hiện tại là v2 do một người viết; đã được 4 AI reviewer độc lập rà soát (xem `eval/review_seed_v2.md`) nhưng vẫn cần người thứ hai kiểm tra trước khi dùng làm benchmark chính thức.
+
+Cảnh báo nguồn 2026: `HUST-2026-CAPNHAT` (QĐ 6888/QĐ-ĐHBK, 25/06/2026) là PDF scan không có text layer nên chưa được index; cần kiểm tra bản cập nhật/PDF ký chính thức trước khi chốt các câu 2026 về phí, điều kiện và công thức.
 
 ## 2. Evidence
 
