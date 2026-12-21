@@ -54,8 +54,11 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - 86/100 verdict khớp gold_label; citation precision trung bình 0.51; 4 câu có numeric grounding warning.
 - Theo loại: negation 1/5 verdict đúng, version 6/9, lookup 14/15, condition 42/45, numeric 23/25.
 - Lỗi nổi bật: Q026 bịa "400 triệu đồng" (gold `insufficient`); Q056–Q058 đọc bảng kém; Q070/Q071/Q080/Q099 trả `insufficient` dù nguồn có thông tin; Q091 fail schema.
-- **Verdict match 86/100 không phải answer accuracy**; nhiều answer sai/thiếu dù verdict đúng. Cần chấm answer correctness thủ công/AI judge.
-- Chi tiết: `eval/results/answer_full_100_seed_v2_qwen2.5-3b.report.md`; kết quả gốc JSONL + summary cùng thư mục.
+- **Verdict match 86/100 không phải answer accuracy.** Chấm bởi 4 AI scorer độc lập: **70 correct / 6 partial / 24 incorrect; strict correct 69/100**.
+  - 17 câu verdict khớp gold nhưng answer chưa đúng; Q090 answer đúng nhưng verdict sai.
+  - Answer correct theo loại: condition 35/45, lookup 10/15, numeric 19/25, version 4/9, negation 2/5, missing_info 0/1.
+  - Lỗi phổ biến: wrong_verdict 14, incomplete 12, wrong_fact 6, wrong_polarity 5, off_topic 5, abstention_error 5, table_reading 3, hallucination 1, schema 1.
+- Chi tiết: `eval/results/answer_full_100_seed_v2_qwen2.5-3b.report.md`; chấm answer: `eval/results/answer_scoring_full_100_seed_v2.report.md`; kết quả gốc JSONL + summary cùng thư mục.
 
 ## Chưa có / cần làm
 
@@ -63,12 +66,12 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Semantic verifier chưa ổn định; nên thử 7B/API hoặc NLI.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
-- Answer correctness cho full 100 câu chưa được chấm thủ công; verdict match 86/100 mới là chỉ số tự động.
+- Human spot-check của AI answer scoring chưa có (4 scorer AI đã chấm; strict 69/100).
 - Văn bản Bộ GD&ĐT chưa có trong corpus; mới có văn bản HUST.
 - Human eval, báo cáo tiếng Anh, demo UI.
 
 ## Việc tiếp theo
 
-1. Chấm answer correctness cho full 100 câu (thủ công/AI judge), phân tích lỗi constraint/version/abstain; sau đó chạy `qwen2.5:7b` cho toàn bộ hoặc tập lỗi.
+1. Chạy `qwen2.5:7b` trên 31 câu chưa strict-correct (hoặc toàn bộ 100 câu), rồi phân tích lỗi constraint/version/abstain để sửa prompt/verifier.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "Q076",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng công thức [(Môn Toán*2 + Môn 2 + Môn 3)*3/4] + điểm ưu tiên."
+  },
+  {
+    "id": "Q077",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng công thức K01: [(TO*3 + VA*1 + (LI/HO/SI/TI)*2]*1/2 + điểm ưu tiên."
+  },
+  {
+    "id": "Q078",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng tổng điểm 3 môn thi tốt nghiệp THPT cộng điểm ưu tiên cho tổ hợp không có môn chính."
+  },
+  {
+    "id": "Q079",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng XTTN diện 1.2, 1.3 và xét tuyển theo điểm thi ĐGTD."
+  },
+  {
+    "id": "Q080",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "wrong_verdict"],
+    "reason": "Bỏ qua thông tin có sẵn và trả lời không đủ thông tin; đúng phải nêu Quy chế theo Quyết định 5730/QĐ-ĐHBK ngày 05/6/2025. Verdict insufficient trái nhãn entailed."
+  },
+  {
+    "id": "Q081",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng: đăng ký hồ sơ xét tuyển theo quy định và được công bố mức điểm XTTN trước khi đăng ký nguyện vọng."
+  },
+  {
+    "id": "Q082",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng phải sắp xếp nguyện vọng theo thứ tự ưu tiên từ cao xuống thấp."
+  },
+  {
+    "id": "Q083",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hình thức trực tuyến theo quy định của Bộ GDĐT và của HUST."
+  },
+  {
+    "id": "Q084",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng: theo thời gian làm nghĩa vụ được ghi trong quyết định của cấp có thẩm quyền."
+  },
+  {
+    "id": "Q085",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng: đơn xin bảo lưu kèm giấy tờ minh chứng gửi tới HUST."
+  },
+  {
+    "id": "Q086",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng: xét tuyển đợt tiếp theo có thể được thực hiện một lần hoặc nhiều lần."
+  },
+  {
+    "id": "Q087",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hai căn cứ chính: chỉ tiêu tuyển sinh của Đại học và số thí sinh trúng tuyển đã xác nhận nhập học sau xét tuyển đợt 1; phần trong ngoặc chỉ là giải thích thêm, không bắt buộc."
+  },
+  {
+    "id": "Q088",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Chỉ nêu điểm bài thi ĐGTD và điểm ưu tiên đối tượng/khu vực; thiếu thành phần điểm thưởng quy đổi theo thang điểm ĐGTD."
+  },
+  {
+    "id": "Q089",
+    "answer_correct": "incorrect",
+    "error_types": ["incomplete"],
+    "reason": "Không trả lời chứng chỉ được dùng thế nào; chỉ nói được sử dụng trong xét tuyển ĐGTD. Đúng phải là dùng để xác định điểm thưởng quy đổi theo thang điểm ĐGTD."
+  },
+  {
+    "id": "Q090",
+    "answer_correct": "correct",
+    "error_types": ["wrong_verdict"],
+    "reason": "Nội dung đúng: điều kiện xét tuyển đợt bổ sung không thấp hơn điều kiện trúng tuyển đợt trước; nhưng verdict entailed trái nhãn contradicted."
+  },
+  {
+    "id": "Q091",
+    "answer_correct": "incorrect",
+    "error_types": ["schema"],
+    "reason": "answer là null, JSON không hợp lệ do trường answer rỗng (lỗi string_too_short); đúng phải trả lời TBC từ 8.0 trở lên."
+  },
+  {
+    "id": "Q092",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng SAT, ACT, A-Level, AP và IB."
+  },
+  {
+    "id": "Q093",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng ba điều kiện: VSTEP B1 trở lên; IELTS academic 5.0 trở lên; điểm thi tốt nghiệp THPT môn tiếng Anh từ 6.5 trở lên."
+  },
+  {
+    "id": "Q094",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Chỉ nêu việc quy đổi thành điểm môn Ngoại ngữ; thiếu việc cộng điểm thưởng khi xét tuyển theo XTTN (diện 1.2, 1.3) và theo điểm thi ĐGTD."
+  },
+  {
+    "id": "Q095",
+    "answer_correct": "incorrect",
+    "error_types": ["incomplete"],
+    "reason": "Chỉ dẫn tới các đoạn E2, E4 mà không nêu công thức; thiếu toàn bộ nội dung Min[100, Điểm thi ĐGTD + Điểm thưởng CCNN] + Điểm ưu tiên."
+  },
+  {
+    "id": "Q096",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Nêu mốc 75 điểm nhưng không nói rõ giảm dần khi [Điểm thi ĐGTD + Điểm thưởng CCNN (nếu có)] từ 75 điểm trở lên, nên thiếu điều kiện làm rõ mốc."
+  },
+  {
+    "id": "Q097",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Khẳng định đúng học sinh hệ chuyên của các trường THPT/THPT chuyên thuộc điều kiện xét tuyển tài năng diện 1.3 năm 2025."
+  },
+  {
+    "id": "Q098",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Sai: thời gian tính thành tích là thời gian học THPT của thí sinh (lớp 10, 11, 12), không phải từ khi tốt nghiệp THPT đến thời điểm xét tuyển."
+  },
+  {
+    "id": "Q099",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_polarity", "wrong_verdict"],
+    "reason": "Sai: thông tin tuyển sinh 2025 có nêu phương thức xét tuyển khác cho diện cử tuyển, lưu học sinh hiệp định và học sinh học THPT ở nước ngoài. Verdict insufficient trái nhãn entailed."
+  },
+  {
+    "id": "Q100",
+    "answer_correct": "partial",
+    "error_types": ["wrong_fact"],
+    "reason": "Sai tên thành phần: K00 là Toán – Đọc hiểu – Tư duy Khoa học/Giải quyết vấn đề, không phải Ngữ văn; cũng không phải chọn một trong hai môn Tư duy Khoa học, Giải quyết vấn đề."
+  }
+]

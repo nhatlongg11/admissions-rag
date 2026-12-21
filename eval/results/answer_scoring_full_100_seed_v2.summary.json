@@ -1,0 +1,128 @@
+{
+  "config": {
+    "questions": 100,
+    "model": "qwen2.5:3b",
+    "prompt": "v3",
+    "retriever": "bm25",
+    "top_k": 5,
+    "seed": "seed_v2"
+  },
+  "n": 100,
+  "answer_correct": {
+    "correct": 70,
+    "partial": 6,
+    "incorrect": 24
+  },
+  "verdict_match": 86,
+  "strict_correct": 69,
+  "strict_success_rate": 0.69,
+  "error_types": {
+    "wrong_verdict": 14,
+    "incomplete": 12,
+    "wrong_fact": 6,
+    "wrong_polarity": 5,
+    "off_topic": 5,
+    "abstention_error": 5,
+    "table_reading": 3,
+    "hallucination": 1,
+    "schema": 1
+  },
+  "by_question_type": {
+    "condition": {
+      "n": 45,
+      "correct": 35,
+      "partial": 5,
+      "incorrect": 5,
+      "verdict_match": 42,
+      "strict_correct": 35
+    },
+    "lookup": {
+      "n": 15,
+      "correct": 10,
+      "partial": 1,
+      "incorrect": 4,
+      "verdict_match": 14,
+      "strict_correct": 10
+    },
+    "missing_info": {
+      "n": 1,
+      "correct": 0,
+      "partial": 0,
+      "incorrect": 1,
+      "verdict_match": 0,
+      "strict_correct": 0
+    },
+    "negation": {
+      "n": 5,
+      "correct": 2,
+      "partial": 0,
+      "incorrect": 3,
+      "verdict_match": 1,
+      "strict_correct": 1
+    },
+    "numeric": {
+      "n": 25,
+      "correct": 19,
+      "partial": 0,
+      "incorrect": 6,
+      "verdict_match": 23,
+      "strict_correct": 19
+    },
+    "version": {
+      "n": 9,
+      "correct": 4,
+      "partial": 0,
+      "incorrect": 5,
+      "verdict_match": 6,
+      "strict_correct": 4
+    }
+  },
+  "by_admission_year": {
+    "2025": {
+      "n": 15,
+      "correct": 6,
+      "partial": 3,
+      "incorrect": 6,
+      "verdict_match": 13,
+      "strict_correct": 6
+    },
+    "2026": {
+      "n": 68,
+      "correct": 51,
+      "partial": 3,
+      "incorrect": 14,
+      "verdict_match": 59,
+      "strict_correct": 50
+    },
+    "2027": {
+      "n": 17,
+      "correct": 13,
+      "partial": 0,
+      "incorrect": 4,
+      "verdict_match": 14,
+      "strict_correct": 13
+    }
+  },
+  "answer_correct_but_verdict_mismatch": [
+    "Q090"
+  ],
+  "verdict_match_but_answer_not_correct": [
+    "Q028",
+    "Q031",
+    "Q032",
+    "Q052",
+    "Q056",
+    "Q057",
+    "Q058",
+    "Q068",
+    "Q073",
+    "Q074",
+    "Q088",
+    "Q089",
+    "Q094",
+    "Q095",
+    "Q096",
+    "Q098",
+    "Q100"
+  ]
+}
