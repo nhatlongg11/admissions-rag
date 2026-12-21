@@ -8,10 +8,10 @@
 ## Snapshot v0 (20/12/2026)
 
 - **Dữ liệu:** Đại học Bách khoa Hà Nội (HUST), các năm 2025–2027; 5 tài liệu chính thức được index, **306 chunks**. HUST-2026-CAPNHAT là PDF scan nên tạm bỏ.
-- **Benchmark seed:** 100 câu hỏi (`eval/questions.jsonl`, seed v2), 99 câu có gold evidence + 1 câu `insufficient`. AI cross-review: 100/100 (`eval/review_seed_v2.md`). Human review: 100/100 (`eval/human_review_round2.md`); 98 OK, Q026 giữ `insufficient` có chủ đích, Q030 đã sửa theo nguồn (chờ xác nhận lại). Review sheet HTML: `eval/review_pack_seed_v2.html`. Cảnh báo: `HUST-2026-CAPNHAT` là PDF scan chưa index.
+- **Benchmark seed:** 100 câu hỏi (`eval/questions.jsonl`, seed v2), 99 câu có gold evidence + 1 câu `insufficient`. AI cross-review: 100/100 (`eval/review_seed_v2.md`). Human review: 100/100 (`eval/human_review_round2.md`); 98 OK, Q026 giữ `insufficient` có chủ đích, Q030 đã sửa theo nguồn; cả hai đã được xác nhận. Review sheet HTML: `eval/review_pack_seed_v2.html`. Cảnh báo: `HUST-2026-CAPNHAT` là PDF scan chưa index.
 - **Retrieval baseline (99 câu có evidence, seed v2, table-context, lọc năm, top-5):** BM25 97.98% page / 95.96% quote / MRR 0.784; dense bge-m3 87.88% / 82.83% / 0.635; hybrid RRF 95.96% / 93.94% / 0.727. BM25 đang tốt nhất trên seed.
 - **Answer smoke v3 (qwen2.5:3b, top_k=3, 7 câu):** 7/7 JSON hợp lệ schema; 6/7 verdict khớp gold; 5/7 nội dung đúng hoàn toàn, Q005 một phần, Q013 sai (prompt v3 làm Q013 hồi quy; qwen2.5:7b trả đúng Q013 khi test riêng). Citation precision trung bình 0.762. Semantic verifier 3B chưa ổn định.
-- **Chưa có:** xác nhận Q030 sau sửa; verifier semantic đáng tin; dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
+- **Chưa có:** verifier semantic đáng tin; dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 

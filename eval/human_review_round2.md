@@ -21,7 +21,8 @@
   - Câu hỏi: "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh diện 1.3 sau khi đạt yêu cầu về điểm hồ sơ năng lực được tiếp tục làm gì để kết thúc quá trình xét tuyển?"
   - Gold answer: "Thí sinh được tiếp tục tham dự phỏng vấn đánh giá năng lực để kết thúc quá trình xét tuyển."
   - Evidence giữ nguyên (`HUST-2026-QC` p.10); nhãn giữ nguyên `entailed`.
-- Flag Q030 trong export round 2 vẫn còn vì file được xuất từ trạng thái review cũ; cần người review xác nhận lại câu đã sửa (gold status: `seed_v2_human_reviewed_fix_applied_pending_recheck`).
+- Flag Q030 trong export round 2 vẫn còn vì file được xuất từ trạng thái review cũ; người review đã xác nhận bản sửa ("Good") ngày 21/12/2026.
+- Q026: người review đã xác nhận giữ nguyên câu `insufficient` ("Okay") ngày 21/12/2026.
 
 ## Các câu OK
 
@@ -31,6 +32,6 @@
 ## Trạng thái benchmark
 
 - AI cross-review: 100/100 (4 reviewer AI độc lập) — `eval/review_seed_v2.md`.
-- Human review: 100/100 đã xem; **98 OK**, Q026 giữ `insufficient` có chủ đích, Q030 đã sửa.
-- Còn lại: xác nhận của người review cho Q030 sau sửa; Q026 có thể giữ nguyên.
+- Human review: 100/100 đã xem; **98 OK**, Q026 giữ `insufficient` có chủ đích, Q030 đã sửa — cả hai đã được người review xác nhận ngày 21/12/2026.
+- Trạng thái benchmark: **100/100 `seed_v2_human_reviewed_ok`**.
 - Lưu ý nguồn: `HUST-2026-CAPNHAT` (QĐ 6888/QĐ-ĐHBK, 25/06/2026) là PDF scan chưa được index.

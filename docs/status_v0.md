@@ -5,10 +5,10 @@
 - Repo `admissions-rag`, schema `Constraint`, **19 test pass**.
 - Corpus v0: **5 tài liệu HUST** (2025–2027), **306 chunks**, overlap 250 ký tự; mỗi chunk có doc_id/page/year/source_url.
 - **100 câu hỏi seed** (`eval/questions.jsonl`, seed v2; Q051–Q100 thêm 21/12/2026): 99 câu có gold evidence + 1 câu `insufficient`.
-  Trạng thái từng câu: **98 câu** `seed_v2_human_reviewed_ok`; **Q026** `seed_v2_human_reviewed_intentional_insufficient`; **Q030** `seed_v2_human_reviewed_fix_applied_pending_recheck`.
-  AI cross-review 100/100 (4 reviewer độc lập). Human review 100/100: round 1 (Q001–Q064) + round 2 (Q065–Q100, tất cả OK); kết quả 98 OK, Q026/Q030 gắn cờ. Chi tiết: `eval/human_review_round2.md`; export gốc: `eval/review_round2_human.json`.
+  Trạng thái từng câu: **100/100** `seed_v2_human_reviewed_ok`.
+  AI cross-review 100/100 (4 reviewer độc lập). Human review 100/100: round 1 (Q001–Q064) + round 2 (Q065–Q100, tất cả OK); kết quả 98 OK, Q026/Q030 gắn cờ. Người review xác nhận Q030 bản sửa và Q026 giữ `insufficient` có chủ đích ngày 21/12/2026. Chi tiết: `eval/human_review_round2.md`; export gốc: `eval/review_round2_human.json`.
   - Q026 giữ nguyên vì là câu `insufficient` có chủ đích (phương án 2027 không nêu học phí).
-  - Q030 đã sửa theo góp ý: nguồn dùng "được tiếp tục", không dùng "phải"; chờ xác nhận lại.
+  - Q030 đã sửa theo góp ý: nguồn dùng "được tiếp tục", không dùng "phải".
 - Table-context retrieval: chunk continuation của bảng qua trang được ghép context "Bảng .../STT ..." từ cuối trang trước (500 ký tự). Q056–Q058 (bảng số lượng chương trình theo môn) đã được retrieve đúng trang/quote (page_rank=quote_rank=3).
   Test answer generation: qwen2.5:3b vẫn đọc sai bảng (Q056 trả 1 chương trình; Q058 chỉ nêu "Ngôn ngữ"); qwen2.5:7b trả đúng Q056 (18 chương trình) nhưng Q058 vẫn sai (verdict contradicted). Vấn đề generation bảng còn mở.
 - Retriever:
@@ -59,6 +59,6 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Việc tiếp theo
 
-1. Xác nhận Q030 sau khi sửa (hoặc giữ `Q030` flag nếu chưa đồng ý); Q026 giữ làm câu `insufficient` trừ khi bổ sung nguồn học phí 2027.
+1. Chạy answer-level eval trên toàn bộ 100 câu seed v2 (qwen2.5:3b trước, 7B cho câu khó), lưu kết quả và phân loại lỗi theo nhóm.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.
