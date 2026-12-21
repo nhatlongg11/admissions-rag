@@ -2,13 +2,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from admissions_rag.answer import DEFAULT_MODEL, answer_question  # noqa: E402
+from admissions_rag.answer import DEFAULT_MODEL, answer_question, check_grounding  # noqa: E402
+from admissions_rag.ingest import normalize_text  # noqa: E402
 from admissions_rag.retrieve import BM25Retriever  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -21,6 +23,20 @@ def load_questions() -> dict[str, dict]:
         row["id"]: row
         for row in (json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
     }
+
+
+def squash(text: str) -> str:
+    return " ".join(normalize_text(text).split())
+
+
+def gold_sentences(q: dict) -> list[tuple[str, str]]:
+    sentences: list[tuple[str, str]] = []
+    for ev in q.get("gold_evidence") or []:
+        for sentence in re.split(r"(?<=[.;!?])\s+", squash(ev["quote"])):
+            sentence = sentence.strip()
+            if len(sentence) >= 25:
+                sentences.append((ev["doc_id"], sentence))
+    return sentences
 
 
 def main() -> None:
@@ -54,12 +70,27 @@ def main() -> None:
                 validated = out["validated"]
                 answer = validated.model_dump() if validated else None
                 cited = []
+                support_flags: list[bool] = []
+                covered: set[int] = set()
+                gold_sents = gold_sentences(q)
                 if validated:
                     for eid in validated.evidence_ids:
                         idx = int(eid[1:]) - 1
                         if 0 <= idx < len(out["retrieved"]):
                             item = out["retrieved"][idx]
                             cited.append({"evidence_id": eid, "doc_id": item["doc_id"], "page": item["page"]})
+                            text_s = squash(item["text"])
+                            matched = [
+                                j for j, (doc_id, sentence) in enumerate(gold_sents)
+                                if doc_id == item["doc_id"] and sentence in text_s
+                            ]
+                            support_flags.append(bool(matched))
+                            covered.update(matched)
+                citation_precision = (
+                    sum(support_flags) / len(support_flags) if support_flags else None
+                )
+                gold_coverage = (len(covered) / len(gold_sents)) if gold_sents else None
+                grounding = check_grounding(validated, out["retrieved"]) if validated else []
                 record = {
                     "id": qid,
                     "question": q["question"],
@@ -76,6 +107,9 @@ def main() -> None:
                     "missing": answer["missing"] if answer else None,
                     "verdict_matches_gold": (answer["verdict"] == q["gold_label"]) if answer else None,
                     "manual_answer_correct": None,
+                    "citation_precision": round(citation_precision, 3) if citation_precision is not None else None,
+                    "citation_gold_sentence_coverage": round(gold_coverage, 3) if gold_coverage is not None else None,
+                    "grounding_warnings": grounding,
                     "cited_evidence": cited,
                     "attempts": len(out["attempts"]),
                     "error": out["error"],
@@ -108,6 +142,9 @@ def main() -> None:
             rows.append(record)
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
             f.flush()
+    cps = [r["citation_precision"] for r in rows if r.get("citation_precision") is not None]
+    summary["citation_precision_avg"] = round(sum(cps) / len(cps), 3) if cps else None
+    summary["records_with_grounding_warnings"] = sum(1 for r in rows if r.get("grounding_warnings"))
     summary_path = out_path.with_suffix(".summary.json")
     summary_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print("SUMMARY:", json.dumps(summary, ensure_ascii=False))

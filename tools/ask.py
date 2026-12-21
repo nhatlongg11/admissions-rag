@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from admissions_rag.answer import DEFAULT_MODEL, OLLAMA_HOST, answer_question  # noqa: E402
+from admissions_rag.answer import DEFAULT_MODEL, OLLAMA_HOST, answer_question, check_grounding  # noqa: E402
 from admissions_rag.retrieve import BM25Retriever  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -78,6 +78,11 @@ def main() -> None:
         if out["validated"] is not None:
             print("\n=== VALIDATED JSON ===")
             print(json.dumps(out["validated"].model_dump(), ensure_ascii=False, indent=2))
+            warnings = check_grounding(out["validated"], out["retrieved"])
+            if warnings:
+                print("\n[CITATION WARNINGS]")
+                for warning in warnings:
+                    print(" -", warning)
         else:
             print(f"\n[WARN] Output không hợp lệ sau {len(out['attempts'])} lần thử: {out['error']}")
             if out.get("parsed") is not None:

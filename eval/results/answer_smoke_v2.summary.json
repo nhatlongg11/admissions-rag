@@ -1,0 +1,8 @@
+{
+  "n": 7,
+  "valid": 7,
+  "verdict_match_gold": 6,
+  "errors": 0,
+  "citation_precision_avg": 0.643,
+  "records_with_grounding_warnings": 0
+}

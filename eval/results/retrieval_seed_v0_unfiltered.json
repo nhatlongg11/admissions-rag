@@ -11,7 +11,7 @@
     ],
     "page_hit@k": 0.9375,
     "quote_hit@k": 0.90625,
-    "quote_mrr": 0.7572916666666666,
+    "quote_mrr": 0.7744791666666667,
     "by_question_type": {
       "lookup": {
         "n": 4,
@@ -102,12 +102,12 @@
       "admission_year": 2027,
       "top_k": 5,
       "page_rank": 1,
-      "quote_rank": 5,
+      "quote_rank": 2,
       "page_hits": [
         1
       ],
       "quote_hits": [
-        5
+        2
       ],
       "page_hit@k": true,
       "quote_hit@k": true,
@@ -281,13 +281,13 @@
       "question_type": "condition",
       "admission_year": 2026,
       "top_k": 5,
-      "page_rank": 5,
-      "quote_rank": 5,
+      "page_rank": 4,
+      "quote_rank": 4,
       "page_hits": [
-        5
+        4
       ],
       "quote_hits": [
-        5
+        4
       ],
       "page_hit@k": true,
       "quote_hit@k": true,
@@ -299,13 +299,13 @@
       "question_type": "negation",
       "admission_year": 2026,
       "top_k": 5,
-      "page_rank": 2,
-      "quote_rank": 2,
+      "page_rank": 1,
+      "quote_rank": 1,
       "page_hits": [
-        2
+        1
       ],
       "quote_hits": [
-        2
+        1
       ],
       "page_hit@k": true,
       "quote_hit@k": true,
@@ -325,7 +325,7 @@
       ],
       "quote_hits": [
         1,
-        null
+        1
       ],
       "page_hit@k": true,
       "quote_hit@k": true,
@@ -578,15 +578,15 @@
       "question_type": "version",
       "admission_year": 2025,
       "top_k": 5,
-      "page_rank": 2,
-      "quote_rank": 2,
+      "page_rank": 5,
+      "quote_rank": 5,
       "page_hits": [
-        2,
-        2
+        5,
+        5
       ],
       "quote_hits": [
-        2,
-        2
+        5,
+        5
       ],
       "page_hit@k": true,
       "quote_hit@k": true,

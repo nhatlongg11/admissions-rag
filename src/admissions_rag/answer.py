@@ -131,6 +131,35 @@ def validate_answer(obj: Any, n_evidence: int) -> tuple[AnswerOut | None, str | 
     return answer, None
 
 
+NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)*")
+
+
+def check_grounding(answer: AnswerOut, results: list[dict[str, Any]]) -> list[str]:
+    """Lightweight deterministic citation sanity check.
+
+    - Each cited evidence id must point to one of the retrieved items.
+    - Every number in the answer must occur in at least one cited evidence text.
+    This is not a semantic proof; it catches obvious numeric/grounding mistakes.
+    """
+    warnings: list[str] = []
+    cited: list[dict[str, Any]] = []
+    for eid in answer.evidence_ids:
+        idx = int(eid[1:]) - 1
+        if 0 <= idx < len(results):
+            cited.append(results[idx])
+    if not cited and answer.verdict in ("entailed", "contradicted"):
+        warnings.append("Không có evidence nào được cite.")
+        return warnings
+    text = " ".join(str(c["text"]) for c in cited).lower()
+    text_compact = re.sub(r"[.,\s]", "", text)
+    for number in sorted(set(NUMBER_RE.findall(answer.answer))):
+        n = number.lower()
+        n_compact = re.sub(r"[.,\s]", "", n)
+        if n not in text and n_compact not in text_compact:
+            warnings.append(f"Số {number} không xuất hiện trong evidence được cite.")
+    return warnings
+
+
 def call_ollama(prompt: str, model: str = DEFAULT_MODEL, host: str = OLLAMA_HOST, timeout: int = 180) -> str:
     resp = requests.post(
         f"{host.rstrip('/')}/api/generate",

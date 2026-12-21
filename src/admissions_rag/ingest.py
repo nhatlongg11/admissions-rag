@@ -99,7 +99,7 @@ def split_long_block(block: str, max_chars: int) -> list[str]:
     return out
 
 
-def chunk_page(page_no: int, text: str, max_chars: int = 1100) -> list[str]:
+def chunk_page(page_no: int, text: str, max_chars: int = 1100, overlap_chars: int = 250) -> list[str]:
     blocks: list[str] = []
     for block in paragraph_blocks(text):
         blocks.extend(split_long_block(block, max_chars))
@@ -119,10 +119,24 @@ def chunk_page(page_no: int, text: str, max_chars: int = 1100) -> list[str]:
         current_len += len(block) + (1 if len(current) > 1 else 0)
     if current:
         chunks.append(" ".join(current))
-    return [c for c in chunks if c.strip()]
+    chunks = [c for c in chunks if c.strip()]
+
+    # Add a character-level overlap between consecutive chunks so clauses/bullets
+    # cut at a chunk boundary remain visible in the next chunk.
+    if overlap_chars > 0 and len(chunks) > 1:
+        out = [chunks[0]]
+        for prev, cur in zip(chunks, chunks[1:]):
+            tail = prev[-overlap_chars:] if len(prev) > overlap_chars else prev
+            cut = tail.find(" ")
+            if cut != -1:
+                tail = tail[cut + 1 :]
+            tail = tail.strip()
+            out.append((tail + " " + cur).strip() if tail else cur)
+        chunks = out
+    return chunks
 
 
-def build_corpus(max_chars: int = 1100) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def build_corpus(max_chars: int = 1100, overlap_chars: int = 250) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     manifest = load_manifest()
     all_chunks: list[dict[str, Any]] = []
     docs_out: list[dict[str, Any]] = []
@@ -138,7 +152,9 @@ def build_corpus(max_chars: int = 1100) -> tuple[list[dict[str, Any]], list[dict
         for page_no, page_text in pages:
             if not page_text:
                 continue
-            for idx, chunk_text in enumerate(chunk_page(page_no, page_text, max_chars=max_chars), 1):
+            for idx, chunk_text in enumerate(
+                chunk_page(page_no, page_text, max_chars=max_chars, overlap_chars=overlap_chars), 1
+            ):
                 chunk = {
                     "chunk_id": f"{rec['doc_id']}-p{page_no:03d}-c{idx:02d}",
                     "doc_id": rec["doc_id"],

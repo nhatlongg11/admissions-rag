@@ -9,9 +9,9 @@
 
 - **Dữ liệu:** Đại học Bách khoa Hà Nội (HUST), các năm 2025–2027; 5 tài liệu chính thức được index, **306 chunks**. HUST-2026-CAPNHAT là PDF scan nên tạm bỏ.
 - **Benchmark seed:** 33 câu hỏi (`eval/questions.jsonl`), trong đó 32 câu có gold evidence và 1 câu `insufficient`.
-- **Retrieval baseline:** BM25Okapi, top-5. Không lọc năm: page hit 93.75%, quote hit 90.63%, quote MRR 0.757. Có lọc năm: page hit 100%, quote hit 96.88%, quote MRR 0.814.
-- **Answer smoke v1 (qwen2.5:3b, top_k=3, 7 câu):** 7/7 JSON hợp lệ schema; 5/7 verdict khớp gold; 4/7 nội dung đúng hoàn toàn, 1 đúng một phần, 2 sai. Citation vẫn còn lỗi. Xem `docs/status_v0.md` và `eval/results/answer_smoke_v1.jsonl`.
-- **Chưa có:** dense/hybrid baseline, verifier NLI/rule; benchmark mới ở mức seed, chưa gán nhãn kép; văn bản Bộ GD&ĐT chưa có trong corpus.
+- **Retrieval baseline:** BM25Okapi, top-5, chunk overlap 250 ký tự. Không lọc năm: page hit 93.75%, quote hit 90.63%, quote MRR 0.774. Có lọc năm: page hit 100%, quote hit 96.88%, quote MRR 0.824.
+- **Answer smoke v2 (qwen2.5:3b, top_k=3, 7 câu):** 7/7 JSON hợp lệ schema; 6/7 verdict khớp gold; 5/7 nội dung đúng hoàn toàn; citation precision trung bình 0.643; 0 numeric grounding warnings (chưa bắt được lỗi ngữ nghĩa). Xem `docs/status_v0.md` và `eval/results/answer_smoke_v2.jsonl`.
+- **Chưa có:** dense/hybrid baseline, verifier NLI/rule, semantic citation verifier; benchmark mới ở mức seed, chưa gán nhãn kép; văn bản Bộ GD&ĐT chưa có trong corpus.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 
