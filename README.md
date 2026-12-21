@@ -39,7 +39,16 @@ python tools\evaluate_retrieval.py --no-filter-year --top-k 5
 # Hỏi–đáp khi đã cài Ollama (xem mục dưới)
 python tools\ask.py "Năm 2027, chương trình liên kết quốc tế yêu cầu IELTS bao nhiêu?" --year 2027
 python tools\ask.py "..." --year 2027 --evidence-only
+
+# Dùng ID câu hỏi seed để tránh lỗi encoding tiếng Việt trong Windows PowerShell
+python tools\ask.py --id Q001 --top-k 3
+python tools\ask.py --id Q001 --top-k 3 --evidence-only
+python tools\ask.py --id Q001 --top-k 3 --show-gold
 ```
+
+> **PowerShell và tiếng Việt:** nếu câu hỏi truyền trực tiếp bị mất dấu (`t?ng ch? tiêu`), hãy dùng `--id Q...`
+> hoặc đổi console sang UTF-8 (`chcp 65001` và `[Console]::OutputEncoding = [System.Text.Encoding]::UTF8`).
+> Output JSON của model thường bọc trong ```json ... ```; `parse_json_response()` đã xử lý việc này.
 
 ### Ollama (chưa cài trên máy này)
 

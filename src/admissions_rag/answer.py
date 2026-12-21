@@ -47,6 +47,31 @@ def build_prompt(question: str, results: list[dict[str, Any]], year: int | None)
     )
 
 
+def parse_json_response(raw: str) -> dict[str, Any] | None:
+    """Parse a model response that may be fenced (```json ... ```) or have extra text."""
+    text = raw.strip()
+    if text.startswith("```"):
+        lines = text.splitlines()
+        if lines and lines[0].startswith("```"):
+            lines = lines[1:]
+        if lines and lines[-1].strip() == "```":
+            lines = lines[:-1]
+        text = "\n".join(lines).strip()
+    try:
+        obj = json.loads(text)
+        return obj if isinstance(obj, dict) else None
+    except json.JSONDecodeError:
+        pass
+    start, end = text.find("{"), text.rfind("}")
+    if start != -1 and end > start:
+        try:
+            obj = json.loads(text[start : end + 1])
+            return obj if isinstance(obj, dict) else None
+        except json.JSONDecodeError:
+            return None
+    return None
+
+
 def call_ollama(prompt: str, model: str = DEFAULT_MODEL, host: str = OLLAMA_HOST, timeout: int = 180) -> str:
     resp = requests.post(
         f"{host.rstrip('/')}/api/generate",
@@ -73,9 +98,5 @@ def answer_question(
     results = retriever.search(question, top_k=top_k, year=year)
     prompt = build_prompt(question, results, year)
     raw = call_ollama(prompt, model=model, host=host)
-    parsed = None
-    try:
-        parsed = json.loads(raw)
-    except json.JSONDecodeError:
-        pass
+    parsed = parse_json_response(raw)
     return {"parsed": parsed, "raw": raw, "retrieved": results, "prompt": prompt}
