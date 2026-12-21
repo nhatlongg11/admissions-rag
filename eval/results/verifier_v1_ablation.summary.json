@@ -1,0 +1,47 @@
+{
+  "config": {
+    "base_model": "qwen2.5:7b",
+    "verifier_model": "qwen2.5:3b",
+    "policy": "v1 conservative acceptance",
+    "top_k": 5,
+    "retriever": "BM25"
+  },
+  "base_7b": {
+    "n": 100,
+    "answer_correct": {
+      "correct": 78,
+      "partial": 8,
+      "incorrect": 14
+    },
+    "verdict_match": 89,
+    "strict_correct": 77,
+    "valid_json": 98
+  },
+  "verifier_v1": {
+    "n": 100,
+    "answer_correct": {
+      "correct": 79,
+      "partial": 7,
+      "incorrect": 14
+    },
+    "verdict_match": 91,
+    "strict_correct": 79,
+    "valid_json": 98
+  },
+  "accepted_changes": [
+    "Q027",
+    "Q049"
+  ],
+  "strict_fixed": [
+    "Q027",
+    "Q049"
+  ],
+  "strict_regressed": [],
+  "verifier_raw_counts": {
+    "verified": 92,
+    "fallback": 8,
+    "changed_answer": 5,
+    "changed_verdict": 9
+  },
+  "scoring_note": "Unchanged items reuse the 4-AI-scorer labels of the base 7B full scoring. Accepted changes Q027/Q049 were adjudicated against gold in this finalizer."
+}

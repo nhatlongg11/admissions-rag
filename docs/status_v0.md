@@ -82,10 +82,19 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - 7B tốt hơn tổng thể trên benchmark/cấu hình này (strict +8) nhưng **không tốt đều**: condition 33 vs 35 correct; vẫn sai bảng Q056–Q057 (schema) và Q058; nhiều regression. Chưa chạy 7B với verifier/table-aware generation.
 - Chi tiết: `eval/results/answer_scoring_3b_vs_7b_full.report.md`; `answer_scoring_full_100_7b.*`; 7B full predictions `answer_full_100_seed_v2_qwen2.5-7b.jsonl`.
 
+## Constraint-Aware Verifier v1 (100 câu) — kết quả ban đầu
+
+- Spec + code: `docs/verifier_v1_spec.md`, `src/admissions_rag/constraint_verifier.py`, `tools/run_constraint_verifier.py`, `tools/finalize_verifier_v1.py`.
+- Verifier v1 dùng qwen2.5:3b (prompt v2 + constraint hints) trên 7B base; 92/100 verified, 8 fallback; aggressive verifier đổi answer 5 câu, verdict 9 câu nhưng phần lớn là sửa quá tay (Q002/Q010 ở pilot 7B; Q015/Q018/Q035/Q050/Q061/Q090 ở 3B).
+- Policy cuối: giữ base cho câu đã trả lời; chỉ chấp nhận false-abstention rescue và polarity-label guard cho câu có/không. Kết quả: **base 7B strict 77 → v1 strict 79 (+2)**; answer correct 78→79; verdict 89→91; schema 98; citation trung bình không đổi. Chỉ Q027 (label) và Q049 (answer/verdict) thay đổi; 0 strict regression.
+- 7B-as-verifier pilot dừng sớm (quá chậm, sửa quá tay). 3B verifier full cũng cần guardrails chặt.
+- Chi tiết: `eval/results/verifier_v1_ablation.report.md`; `verifier_v1_ablation.summary.json`; raw `verifier_v1_qwen2.5-3b.jsonl`.
+- Kết luận: verifier LLM hiện chưa đáng tin để cải thiện rộng; cần v2 (deterministic constraint/NLI, calibrated confidence, hoặc human-in-the-loop).
+
 ## Chưa có / cần làm
 
 - Đã có **100 câu seed v2** (Q001–Q100), AI cross-review 100/100 và human review 100/100 (98 OK; Q026 giữ insufficient; Q030 đã sửa); còn human eval và mục tiêu 200–400 câu.
-- Semantic verifier chưa ổn định; nên thử 7B/API hoặc NLI.
+- Semantic verifier / constraint verifier v1 chưa đủ tin cậy để cải thiện rộng; v1 chỉ +2 strict.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
 - Human spot-check độc lập của answer scoring chưa có; hiện mới lead-agent spot-check các ca bất đồng/high-impact.
@@ -94,6 +103,6 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Việc tiếp theo
 
-1. Xử lý 6 regression của 7B (Q005, Q036, Q039, Q049, Q065, Q079) và các lỗi còn lại (Q004, Q013, Q052, Q056–Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099); thử table-aware generation và constraint/verifier.
+1. Thiết kế verifier v2 dựa trên deterministic constraint/NLI hoặc human-in-the-loop; kiểm tra Q027/Q049 và regression ở 7B. Không dùng aggressive LLM verifier làm default.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.
