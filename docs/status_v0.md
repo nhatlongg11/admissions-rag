@@ -48,17 +48,27 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
   ⇒ Verifier 3B **chưa đáng tin** để tự động gate; cần model mạnh hơn/NLI hoặc chỉnh prompt.
 - **qwen2.5:7b (đã pull) test riêng Q013:** trả đúng `contradicted`, cite E1 (đoạn loại trừ FL1–FL4); chưa chạy toàn bộ 7 câu với 7B vì 4 GB VRAM sẽ chậm.
 
+## Full answer eval — 100 câu, qwen2.5:3b, top_k=5
+
+- 99/100 pass JSON schema (Q091 fail: answer rỗng sau retry).
+- 86/100 verdict khớp gold_label; citation precision trung bình 0.51; 4 câu có numeric grounding warning.
+- Theo loại: negation 1/5 verdict đúng, version 6/9, lookup 14/15, condition 42/45, numeric 23/25.
+- Lỗi nổi bật: Q026 bịa "400 triệu đồng" (gold `insufficient`); Q056–Q058 đọc bảng kém; Q070/Q071/Q080/Q099 trả `insufficient` dù nguồn có thông tin; Q091 fail schema.
+- **Verdict match 86/100 không phải answer accuracy**; nhiều answer sai/thiếu dù verdict đúng. Cần chấm answer correctness thủ công/AI judge.
+- Chi tiết: `eval/results/answer_full_100_seed_v2_qwen2.5-3b.report.md`; kết quả gốc JSONL + summary cùng thư mục.
+
 ## Chưa có / cần làm
 
 - Đã có **100 câu seed v2** (Q001–Q100), AI cross-review 100/100 và human review 100/100 (98 OK; Q026 giữ insufficient; Q030 đã sửa); còn human eval và mục tiêu 200–400 câu.
 - Semantic verifier chưa ổn định; nên thử 7B/API hoặc NLI.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
+- Answer correctness cho full 100 câu chưa được chấm thủ công; verdict match 86/100 mới là chỉ số tự động.
 - Văn bản Bộ GD&ĐT chưa có trong corpus; mới có văn bản HUST.
 - Human eval, báo cáo tiếng Anh, demo UI.
 
 ## Việc tiếp theo
 
-1. Chạy answer-level eval trên toàn bộ 100 câu seed v2 (qwen2.5:3b trước, 7B cho câu khó), lưu kết quả và phân loại lỗi theo nhóm.
+1. Chấm answer correctness cho full 100 câu (thủ công/AI judge), phân tích lỗi constraint/version/abstain; sau đó chạy `qwen2.5:7b` cho toàn bộ hoặc tập lỗi.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.
