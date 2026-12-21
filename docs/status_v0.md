@@ -5,8 +5,10 @@
 - Repo `admissions-rag`, schema `Constraint`, **19 test pass**.
 - Corpus v0: **5 tài liệu HUST** (2025–2027), **306 chunks**, overlap 250 ký tự; mỗi chunk có doc_id/page/year/source_url.
 - **100 câu hỏi seed** (`eval/questions.jsonl`, seed v2; Q051–Q100 thêm 21/12/2026): 99 câu có gold evidence + 1 câu `insufficient`.
-  Trạng thái từng câu: `seed_v2_ai_cross_reviewed_human_review_pending` — đã được 4 AI reviewer độc lập rà soát, cần human review.
-  Chi tiết review: `eval/review_seed_v2.md`; review sheet HTML để tick: `eval/review_pack_seed_v2.html`.
+  Trạng thái từng câu: `seed_v2_ai_cross_reviewed_human_review_pending` — đã được 4 AI reviewer độc lập rà soát; human review round 1 xong 64/100 (Q001–Q064: 62 OK, Q026/Q030 gắn cờ). Chi tiết: `eval/human_review_round1.md`; export gốc: `eval/review_round1_human.json`.
+  - Q026 giữ nguyên vì là câu `insufficient` có chủ đích (phương án 2027 không nêu học phí).
+  - Q030 đã sửa theo góp ý: nguồn dùng "được tiếp tục", không dùng "phải".
+  - Q065–Q100 chưa có human review.
 - Table-context retrieval: chunk continuation của bảng qua trang được ghép context "Bảng .../STT ..." từ cuối trang trước (500 ký tự). Q056–Q058 (bảng số lượng chương trình theo môn) đã được retrieve đúng trang/quote (page_rank=quote_rank=3).
   Test answer generation: qwen2.5:3b vẫn đọc sai bảng (Q056 trả 1 chương trình; Q058 chỉ nêu "Ngôn ngữ"); qwen2.5:7b trả đúng Q056 (18 chương trình) nhưng Q058 vẫn sai (verdict contradicted). Vấn đề generation bảng còn mở.
 - Retriever:
@@ -23,8 +25,8 @@
 | Retriever | Page hit@5 | Quote hit@5 | Quote MRR |
 |---|---:|---:|---:|
 | BM25 | 97.98% | 95.96% | 0.784 |
-| Dense bge-m3 | 86.87% | 81.82% | 0.633 |
-| Hybrid RRF (BM25 + dense) | 95.96% | 93.94% | 0.725 |
+| Dense bge-m3 | 87.88% | 82.83% | 0.635 |
+| Hybrid RRF (BM25 + dense) | 95.96% | 93.94% | 0.727 |
 
 - Kết quả sau khi thêm table-context (Q005 cũng đã được tách gold quote thành 2 sub-quote; Q056–Q058 đều page_rank=3, quote_rank=3).
 - BM25 không lọc năm (99 câu): page 93.94%, quote 91.92%, MRR 0.720.

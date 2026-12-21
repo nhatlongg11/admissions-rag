@@ -11,7 +11,7 @@
     ],
     "page_hit@k": 0.9595959595959596,
     "quote_hit@k": 0.9393939393939394,
-    "quote_mrr": 0.7250841750841751,
+    "quote_mrr": 0.7267676767676768,
     "by_question_type": {
       "lookup": {
         "n": 15,
@@ -558,17 +558,17 @@
     },
     {
       "id": "Q030",
-      "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh diện 1.3 sau khi đạt yêu cầu về điểm hồ sơ năng lực có phải tiếp tục tham dự phỏng vấn không?",
+      "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh diện 1.3 sau khi đạt yêu cầu về điểm hồ sơ năng lực được tiếp tục làm gì để kết thúc quá trình xét tuyển?",
       "question_type": "condition",
       "admission_year": 2026,
       "top_k": 5,
-      "page_rank": 3,
-      "quote_rank": 3,
+      "page_rank": 2,
+      "quote_rank": 2,
       "page_hits": [
-        3
+        2
       ],
       "quote_hits": [
-        3
+        2
       ],
       "page_hit@k": true,
       "quote_hit@k": true,

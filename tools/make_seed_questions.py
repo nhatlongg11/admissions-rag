@@ -346,7 +346,7 @@ ITEMS = [
         "version_scope": "phương án dự kiến 2027",
         "difficulty": "medium",
         "evidence": [],
-        "notes": "Kiểm tra rằng hệ thống không lấy học phí từ tài liệu năm 2026 để trả lời cho năm 2027.",
+        "notes": "Kiểm tra rằng hệ thống không lấy học phí từ tài liệu năm 2026 để trả lời cho năm 2027. Human review ghi 'Lack of information' — đây là câu insufficient có chủ đích, không phải lỗi dữ liệu.",
     },
     {
         "id": "Q027",
@@ -384,14 +384,15 @@ ITEMS = [
     },
     {
         "id": "Q030",
-        "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh diện 1.3 sau khi đạt yêu cầu về điểm hồ sơ năng lực có phải tiếp tục tham dự phỏng vấn không?",
+        "question": "Theo Quy chế tuyển sinh năm 2026 của HUST, thí sinh diện 1.3 sau khi đạt yêu cầu về điểm hồ sơ năng lực được tiếp tục làm gì để kết thúc quá trình xét tuyển?",
         "question_type": "condition",
         "admission_year": 2026,
-        "gold_answer": "Có. Thí sinh phải tiếp tục tham dự phỏng vấn đánh giá năng lực để kết thúc quá trình xét tuyển.",
+        "gold_answer": "Thí sinh được tiếp tục tham dự phỏng vấn đánh giá năng lực để kết thúc quá trình xét tuyển.",
         "gold_label": "entailed",
         "version_scope": "quy chế 2026",
         "difficulty": "medium",
         "evidence": [("HUST-2026-QC", "Thí sinh đạt yêu cầu về điểm hồ sơ năng lực theo quy định của Đại học được tiếp tục tham dự phỏng vấn đánh giá năng lực để kết thúc quá trình xét tuyển;")],
+        "notes": "Sửa theo human review: nguồn dùng 'được tiếp tục', không dùng 'phải'.",
     },
     {
         "id": "Q031",
