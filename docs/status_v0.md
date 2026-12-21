@@ -101,9 +101,18 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Hạn chế: v2 là candidate verifier/reranker (3B+7B), không phải self-verification thuần 7B; citation precision giảm vì evidence 3B chưa khớp; chưa đạt mục tiêu 85 (còn Q036, Q065, Q079, Q058, Q074 partial).
 - Chi tiết: `eval/results/verifier_v2_ablation.report.md`; `verifier_v2_ablation.summary.json`; predictions `verifier_v2_final.jsonl`.
 
+## Held-out seed v3 (100 câu)
+
+- File: `eval/questions_holdout_v3.jsonl`; H001–H100. Tách khỏi seed v2; chưa dùng để tune verifier.
+- Phân bố: 2025:25, 2026:70 (TTTS 25, XTTN 25, QC 20), 2027:5; type lookup 27, condition 25, numeric 25, negation 13, version 10; label entailed 87, contradicted 13, insufficient 0.
+- Toàn bộ 127 evidence quotes khớp đúng page nguồn (0 lỗi). 4 AI reviewer độc lập review 100%: 93 OK, 7 NEEDS_FIX, 0 REJECT. Đã xử lý: H018/H034 trùng → giữ H018, thay H034; H028/H030/H100 sửa type; H032 bỏ preamble leak; H055 mở đúng phạm vi nguồn + type numeric. Không còn same-year duplicate đã biết.
+- **Chưa có human spot-check 20–30 câu**; sheet 30 câu tại `eval/holdout_v3_human_spotcheck_30.md` (gồm toàn bộ 2027, các câu AI đã sửa, mẫu phân tầng 2025/2026).
+- Hạn chế: held-out chưa có câu `insufficient`; 2027 chỉ 5 câu; cross-year counterparts là cố ý; `HUST-2026-CAPNHAT` vẫn chưa index.
+- Chi tiết: `eval/holdout_v3_review_summary.md`; review reports `eval/reviews/holdout_v3_review_1..4.md`.
+
 ## Chưa có / cần làm
 
-- Đã có **100 câu seed v2** (Q001–Q100), AI cross-review 100/100 và human review 100/100 (98 OK; Q026 giữ insufficient; Q030 đã sửa); còn human eval và mục tiêu 200–400 câu.
+- Đã có **100 câu seed v2** (Q001–Q100, human review 100/100) và **100 câu held-out seed v3** (H001–H100, AI review 100%, human spot-check 30 đang chờ).
 - Verifier v2 (deterministic/NLI) đã cải thiện +4 strict nhưng vẫn chưa đạt 85; citation precision giảm.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
@@ -113,6 +122,6 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Việc tiếp theo
 
-1. Cải thiện citation selection cho v2 (đang giảm precision) và xử lý Q036/Q065/Q079; giữ 7B mạnh ở câu có/không.
-2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
+1. Human spot-check 30 câu held-out (`eval/holdout_v3_human_spotcheck_30.md`), rồi chạy ablation sạch trên seed v3: 3B, 7B, v1, constraint-only, v2 candidate/NLI; báo cáo strict/answer/verdict/citation/abstention.
+2. Sau held-out: cải thiện citation selection cho v2 (đang giảm precision) và xử lý Q036/Q065/Q079; giữ 7B mạnh ở câu có/không.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.
