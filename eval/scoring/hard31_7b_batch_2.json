@@ -1,0 +1,17 @@
+[
+  {"id":"Q070","answer_correct":"correct","error_types":[],"reason":"Nêu đúng phí đăng ký xét tuyển theo chứng chỉ quốc tế năm 2026 là 300.000 đồng."},
+  {"id":"Q071","answer_correct":"correct","error_types":[],"reason":"Nêu đúng phí đăng ký tham dự kỳ thi ĐGTD năm 2026 là 500.000 đồng."},
+  {"id":"Q073","answer_correct":"partial","error_types":["wrong_fact","incomplete"],"reason":"Nêu đúng VSTEP B1 nhưng sai ngưỡng IELTS academic (5.5 thay vì 5.0) và thiếu điều kiện thứ ba dùng điểm thi tốt nghiệp THPT 2026 môn tiếng Anh/Trung/Hàn từ 6.5 trở lên."},
+  {"id":"Q074","answer_correct":"partial","error_types":["wrong_fact"],"reason":"Đúng công thức chính Min[100, Điểm thi ĐGTD + Điểm thưởng CCNN (nếu có)] + Điểm ưu tiên (KV, ĐT); nhưng bổ sung công thức sai 'Điểm thi ĐGTD x 40/60' (TSA x 40/60 chỉ dùng tính điểm tư duy trong hồ sơ năng lực XTTN)."},
+  {"id":"Q080","answer_correct":"partial","error_types":["incomplete"],"reason":"Chỉ nêu chung là Quy chế tuyển sinh đại học năm 2025 của HUST, thiếu thông tin định danh bắt buộc: ban hành theo Quyết định số 5730/QĐ-ĐHBK ngày 05/6/2025."},
+  {"id":"Q088","answer_correct":"incorrect","error_types":["abstention_error","wrong_verdict"],"reason":"Trả lời insufficient dù Quy chế 2026 (tr.11) nêu rõ 3 thành phần: điểm bài thi ĐGTD, điểm ưu tiên đối tượng/khu vực và điểm thưởng quy đổi theo thang điểm ĐGTD; verdict insufficient trái gold entailed."},
+  {"id":"Q089","answer_correct":"incorrect","error_types":["wrong_fact"],"reason":"Trả lời theo Điều 12.2 (quy đổi điểm tiếng Anh khi xét tuyển theo thi tốt nghiệp THPT/tổ hợp có môn tiếng Anh); với ĐGTD chứng chỉ chỉ dùng để xác định điểm thưởng quy đổi theo thang điểm ĐGTD."},
+  {"id":"Q090","answer_correct":"correct","error_types":[],"reason":"Khẳng định đúng: điều kiện xét tuyển các đợt bổ sung không được thấp hơn điều kiện trúng tuyển đợt trước."},
+  {"id":"Q091","answer_correct":"incorrect","error_types":["off_topic"],"reason":"Trả lời lịch các đợt xét tuyển (tháng 3–11/2025), không trả lời mức TBC tối thiểu 8.0 trở lên cho từng năm lớp 10, 11, 12; lạc đề."},
+  {"id":"Q094","answer_correct":"correct","error_types":[],"reason":"Nêu đúng: quy đổi thành điểm môn Ngoại ngữ khi xét tuyển theo điểm thi tốt nghiệp THPT và cộng điểm thưởng khi xét tuyển theo XTTN (diện 1.2, 1.3) và theo điểm thi ĐGTD."},
+  {"id":"Q095","answer_correct":"correct","error_types":[],"reason":"Nêu đúng công thức Điểm xét = Min[100, Điểm thi ĐGTD + Điểm thưởng CCNN (nếu có)] + Điểm ưu tiên (KV, ĐT)."},
+  {"id":"Q096","answer_correct":"incorrect","error_types":["abstention_error","wrong_verdict"],"reason":"Trả lời insufficient dù TTTS 2025 (tr.20) nêu rõ điểm ưu tiên giảm dần khi [Điểm thi ĐGTD + Điểm thưởng CCNN (nếu có)] từ 75 điểm trở lên; verdict insufficient trái gold entailed."},
+  {"id":"Q098","answer_correct":"incorrect","error_types":["abstention_error","wrong_verdict"],"reason":"Trả lời insufficient dù TTTS 2025 (tr.3) nêu rõ thời gian tính thành tích là thời gian học THPT của thí sinh (lớp 10, 11, 12); verdict insufficient trái gold entailed."},
+  {"id":"Q099","answer_correct":"incorrect","error_types":["wrong_fact"],"reason":"Nêu 'phương thức xét tuyển dựa trên kết quả ĐGTD năm 2024' (vốn đã thuộc ĐGTD), không phải phương thức xét tuyển khác cho diện cử tuyển, lưu học sinh hiệp định và học sinh THPT ở nước ngoài."},
+  {"id":"Q100","answer_correct":"correct","error_types":[],"reason":"Nêu đúng tổ hợp K00 gồm Toán – Đọc hiểu – Tư duy Khoa học/Giải quyết vấn đề."}
+]

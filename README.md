@@ -12,7 +12,8 @@
 - **Retrieval baseline (99 câu có evidence, seed v2, table-context, lọc năm, top-5):** BM25 97.98% page / 95.96% quote / MRR 0.784; dense bge-m3 87.88% / 82.83% / 0.635; hybrid RRF 95.96% / 93.94% / 0.727. BM25 đang tốt nhất trên seed.
 - **Answer smoke v3 (qwen2.5:3b, top_k=3, 7 câu):** 7/7 JSON hợp lệ schema; 6/7 verdict khớp gold; 5/7 nội dung đúng hoàn toàn, Q005 một phần, Q013 sai (prompt v3 làm Q013 hồi quy; qwen2.5:7b trả đúng Q013 khi test riêng). Citation precision trung bình 0.762. Semantic verifier 3B chưa ổn định.
 - **Full answer eval (qwen2.5:3b, top_k=5, 100 câu):** 99/100 JSON hợp lệ; 86/100 verdict khớp gold; 4 AI scorer: **70 correct / 6 partial / 24 incorrect; strict correct 69/100**; citation precision 0.51; negation 1/5 verdict (2/5 correct), version 4/9 correct; Q091 fail schema; Q026 bịa học phí dù gold `insufficient`. Verdict match **không phải** answer accuracy. Báo cáo: `eval/results/answer_full_100_seed_v2_qwen2.5-3b.report.md`; `eval/results/answer_scoring_full_100_seed_v2.report.md`.
-- **Chưa có:** human spot-check AI answer scoring; verifier semantic đáng tin; dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
+- **7B hard subset (31 câu 3B chưa strict-correct):** 3B 1 correct / 6 partial / 24 incorrect, strict 0/31. 7B **15 correct / 3 partial / 13 incorrect, strict 14/31**; verdict match 17→22/31. 7B cải thiện nhiều nhưng vẫn sai Q004, Q013, Q052, Q056–Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099. Chưa chạy full 100. Báo cáo: `eval/results/answer_hard31_3b_vs_7b.report.md`.
+- **Chưa có:** human spot-check AI answer scoring; verifier semantic đáng tin; dense/hybrid answer-level; full 7B 100 câu; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 

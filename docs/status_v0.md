@@ -60,18 +60,29 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
   - Lỗi phổ biến: wrong_verdict 14, incomplete 12, wrong_fact 6, wrong_polarity 5, off_topic 5, abstention_error 5, table_reading 3, hallucination 1, schema 1.
 - Chi tiết: `eval/results/answer_full_100_seed_v2_qwen2.5-3b.report.md`; chấm answer: `eval/results/answer_scoring_full_100_seed_v2.report.md`; kết quả gốc JSONL + summary cùng thư mục.
 
+## 7B trên 31 câu hard — so với 3B
+
+- Cùng cấu hình: prompt v3, BM25 top_k=5, lọc năm; tập 31 câu chưa strict-correct của 3B.
+- 3B trên 31 câu: 1 correct / 6 partial / 24 incorrect; verdict match 17/31; strict 0/31.
+- 7B trên 31 câu: **15 correct / 3 partial / 13 incorrect; verdict match 22/31; strict 14/31**.
+- 7B strict-correct các câu: Q015, Q018, Q023, Q026, Q028, Q031, Q032, Q068, Q070, Q071, Q090, Q094, Q095, Q100.
+- 7B vẫn sai: Q004, Q013, Q052, Q056, Q057, Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099; partial: Q073, Q074, Q080. Q088/Q096 giảm so với 3B.
+- Chưa chạy 7B trên 100 câu (máy 4GB VRAM: ~85s câu đầu, sau đó ~18–40s/câu).
+- Chi tiết: `eval/results/answer_hard31_3b_vs_7b.report.md`; điểm 7B: `eval/results/answer_hard31_7b.scored.jsonl`.
+
 ## Chưa có / cần làm
 
 - Đã có **100 câu seed v2** (Q001–Q100), AI cross-review 100/100 và human review 100/100 (98 OK; Q026 giữ insufficient; Q030 đã sửa); còn human eval và mục tiêu 200–400 câu.
 - Semantic verifier chưa ổn định; nên thử 7B/API hoặc NLI.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
-- Human spot-check của AI answer scoring chưa có (4 scorer AI đã chấm; strict 69/100).
+- Full 7B trên 100 câu chưa chạy; mới chạy 31 câu hard.
+- Human spot-check của AI answer scoring chưa có (các scorer AI đã chấm).
 - Văn bản Bộ GD&ĐT chưa có trong corpus; mới có văn bản HUST.
 - Human eval, báo cáo tiếng Anh, demo UI.
 
 ## Việc tiếp theo
 
-1. Chạy `qwen2.5:7b` trên 31 câu chưa strict-correct (hoặc toàn bộ 100 câu), rồi phân tích lỗi constraint/version/abstain để sửa prompt/verifier.
+1. Chạy 7B trên 69 câu còn lại (hoặc toàn bộ 100 câu) nếu muốn số full; xử lý các lỗi còn lại: Q004, Q013, Q052, Q056–Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

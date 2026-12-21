@@ -1,0 +1,18 @@
+[
+  {"id":"Q004","answer_correct":"incorrect","error_types":["abstention_error","wrong_verdict"],"reason":"Model nói không được nêu rõ, dừng ở insufficient; đáp án đúng là Không vì phương án 2027 chỉ chấp nhận TSA 2026/2027, không có TSA 2025."},
+  {"id":"Q013","answer_correct":"incorrect","error_types":["wrong_verdict","off_topic"],"reason":"Model chỉ nêu quy tắc chung HSG quốc gia vào chương trình phù hợp môn đoạt giải, không trả lời việc giải Nhất môn Toán bị loại khỏi 4 chương trình FL1-FL4; verdict entailed trái gold contradicted."},
+  {"id":"Q015","answer_correct":"correct","error_types":[],"reason":"Model trả lời đúng: thí sinh tốt nghiệp hệ Giáo dục thường xuyên năm 2026 không được xét diện 1.3."},
+  {"id":"Q018","answer_correct":"correct","error_types":[],"reason":"Model trả lời đúng: có ưu tiên nếu thí sinh đăng ký xét hồ sơ năng lực và phỏng vấn."},
+  {"id":"Q023","answer_correct":"correct","error_types":[],"reason":"Model trả lời đúng: không xác nhận nhập học không lý do chính đáng bị coi là từ chối nhập học."},
+  {"id":"Q026","answer_correct":"correct","error_types":[],"reason":"Gold intentionally insufficient; model đúng khi nói phương án 2027 không nêu mức học phí thay vì bịa số liệu."},
+  {"id":"Q027","answer_correct":"correct","error_types":["wrong_verdict"],"reason":"Model trả lời đúng A02 không thuộc 8 tổ hợp, nhưng verdict entailed trái gold contradicted."},
+  {"id":"Q028","answer_correct":"correct","error_types":[],"reason":"Model trả lời đúng: SAT thuộc xét tuyển tài năng diện 1.2 năm 2026."},
+  {"id":"Q031","answer_correct":"correct","error_types":[],"reason":"Model liệt kê đúng 10 tổ hợp 2025 và bổ sung K01 (Toán, Ngữ văn, Lý/Hóa/Sinh/Tin)."},
+  {"id":"Q032","answer_correct":"correct","error_types":[],"reason":"Model nêu đúng TROY-BA, TROY-IT, FL2 đều cần VSTEP B2 hoặc IELTS academic 5.5 trở lên/tương đương."},
+  {"id":"Q052","answer_correct":"incorrect","error_types":["wrong_polarity","wrong_verdict"],"reason":"Gold nói IT-E15-CTTN là chương trình tài năng xét tuyển từ Hệ thống; model nói ngược lại là không được xét từ Hệ thống; verdict contradicted trái gold entailed."},
+  {"id":"Q056","answer_correct":"incorrect","error_types":["schema"],"reason":"Schema không hợp lệ (thiếu answer, missing không phải list), answer null; gold là 18 chương trình."},
+  {"id":"Q057","answer_correct":"incorrect","error_types":["schema"],"reason":"Schema không hợp lệ (thiếu answer, missing không phải list), answer null; gold là 12 chương trình."},
+  {"id":"Q058","answer_correct":"incorrect","error_types":["off_topic"],"reason":"Model chỉ nói chung HSG quốc gia vào chương trình phù hợp môn đoạt giải, không nêu nhóm ngành Ngôn ngữ, Kinh tế quản lý, Khoa học giáo dục (14 chương trình)."},
+  {"id":"Q066","answer_correct":"incorrect","error_types":["off_topic"],"reason":"Model trả lời về thời gian tính thành tích (lớp 10-12), không trả lời các môn được tính (Toán, Lý, Hóa, Sinh, Tin học, Ngoại ngữ)."},
+  {"id":"Q068","answer_correct":"correct","error_types":[],"reason":"Model nêu đúng ba điều kiện: tốt nghiệp THPT, điểm ĐGTD 2025 hoặc 2026, đạt ngưỡng điểm nhận hồ sơ do HUST quy định; chi tiết bổ sung K00 không sai."}
+]

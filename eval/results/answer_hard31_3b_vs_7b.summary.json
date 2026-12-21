@@ -1,0 +1,132 @@
+{
+  "subset": "31 non-strict-correct questions from full 3B seed-v2 eval",
+  "ids": [
+    "Q004",
+    "Q013",
+    "Q015",
+    "Q018",
+    "Q023",
+    "Q026",
+    "Q027",
+    "Q028",
+    "Q031",
+    "Q032",
+    "Q052",
+    "Q056",
+    "Q057",
+    "Q058",
+    "Q066",
+    "Q068",
+    "Q070",
+    "Q071",
+    "Q073",
+    "Q074",
+    "Q080",
+    "Q088",
+    "Q089",
+    "Q090",
+    "Q091",
+    "Q094",
+    "Q095",
+    "Q096",
+    "Q098",
+    "Q099",
+    "Q100"
+  ],
+  "config": {
+    "model_3b": "qwen2.5:3b",
+    "model_7b": "qwen2.5:7b",
+    "prompt": "v3",
+    "retriever": "bm25",
+    "top_k": 5
+  },
+  "qwen2.5:3b": {
+    "n": 31,
+    "answer_correct": {
+      "correct": 1,
+      "partial": 6,
+      "incorrect": 24
+    },
+    "verdict_match": 17,
+    "strict_correct": 0
+  },
+  "qwen2.5:7b": {
+    "n": 31,
+    "answer_correct": {
+      "correct": 15,
+      "partial": 3,
+      "incorrect": 13
+    },
+    "verdict_match": 22,
+    "strict_correct": 14
+  },
+  "answer_correct_improved_7b": [
+    "Q015",
+    "Q018",
+    "Q023",
+    "Q026",
+    "Q027",
+    "Q028",
+    "Q031",
+    "Q032",
+    "Q068",
+    "Q070",
+    "Q071",
+    "Q074",
+    "Q080",
+    "Q094",
+    "Q095",
+    "Q100"
+  ],
+  "answer_correct_degraded_7b": [
+    "Q088",
+    "Q096"
+  ],
+  "strict_correct_7b": [
+    "Q015",
+    "Q018",
+    "Q023",
+    "Q026",
+    "Q028",
+    "Q031",
+    "Q032",
+    "Q068",
+    "Q070",
+    "Q071",
+    "Q090",
+    "Q094",
+    "Q095",
+    "Q100"
+  ],
+  "still_incorrect_7b": [
+    "Q004",
+    "Q013",
+    "Q052",
+    "Q056",
+    "Q057",
+    "Q058",
+    "Q066",
+    "Q088",
+    "Q089",
+    "Q091",
+    "Q096",
+    "Q098",
+    "Q099"
+  ],
+  "still_partial_7b": [
+    "Q073",
+    "Q074",
+    "Q080"
+  ],
+  "error_types_7b": {
+    "wrong_verdict": 7,
+    "abstention_error": 4,
+    "off_topic": 4,
+    "wrong_fact": 4,
+    "schema": 2,
+    "incomplete": 2,
+    "wrong_polarity": 1
+  },
+  "verdict_match_gain": 5,
+  "strict_gain": 14
+}
