@@ -106,7 +106,7 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - File: `eval/questions_holdout_v3.jsonl`; H001–H100. Tách khỏi seed v2; chưa dùng để tune verifier.
 - Phân bố: 2025:25, 2026:70 (TTTS 25, XTTN 25, QC 20), 2027:5; type lookup 27, condition 25, numeric 25, negation 13, version 10; label entailed 87, contradicted 13, insufficient 0.
 - Toàn bộ 127 evidence quotes khớp đúng page nguồn (0 lỗi). 4 AI reviewer độc lập review 100%: 93 OK, 7 NEEDS_FIX, 0 REJECT. Đã xử lý: H018/H034 trùng → giữ H018, thay H034; H028/H030/H100 sửa type; H032 bỏ preamble leak; H055 mở đúng phạm vi nguồn + type numeric. Không còn same-year duplicate đã biết.
-- **Chưa có human spot-check 20–30 câu**; sheet 30 câu tại `eval/holdout_v3_human_spotcheck_30.md` (gồm toàn bộ 2027, các câu AI đã sửa, mẫu phân tầng 2025/2026).
+- **Chưa có human spot-check 20–30 câu**; bản HTML 30 câu tại `eval/review_pack_holdout_v3_30.html` (hoặc Markdown `eval/holdout_v3_human_spotcheck_30.md`), gồm toàn bộ 2027, các câu AI đã sửa, mẫu phân tầng 2025/2026.
 - Hạn chế: held-out chưa có câu `insufficient`; 2027 chỉ 5 câu; cross-year counterparts là cố ý; `HUST-2026-CAPNHAT` vẫn chưa index.
 - Chi tiết: `eval/holdout_v3_review_summary.md`; review reports `eval/reviews/holdout_v3_review_1..4.md`.
 

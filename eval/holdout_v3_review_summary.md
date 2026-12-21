@@ -63,7 +63,7 @@ Post-fix distribution: lookup 27, condition 25, numeric 25, negation 13, version
 
 ## Pending
 
-- **Human spot-check 20–30 items is not done yet.** A ready 30-item sheet is at `eval/holdout_v3_human_spotcheck_30.md` (includes all 2027 items, all AI-fixed items, and stratified 2025/2026 samples). After that, change the item status from `holdout_v3_ai_reviewed_pending_human_spotcheck` as appropriate and run clean ablations on this held-out set.
+- **Human spot-check 20–30 items is not done yet.** A ready 30-item sheet is at [holdout_v3_human_spotcheck_30.md](holdout_v3_human_spotcheck_30.md), with an interactive HTML version at [review_pack_holdout_v3_30.html](review_pack_holdout_v3_30.html) (autosave, JSON export/import, filters). It includes all 2027 items, all AI-fixed items, and stratified 2025/2026 samples. After that, change the item status from `holdout_v3_ai_reviewed_pending_human_spotcheck` as appropriate and run clean ablations on this held-out set.
 - No `insufficient`-gold item is included in this 100-item set. It tests false abstention on answerable questions, but true abstention recall must be checked on seed-v2 Q026 or a separately authored missing-info subset.
 - `HUST-2026-CAPNHAT` remains unindexed; 2026 facts were checked against indexed TTTS/QC/XTTN.
 
