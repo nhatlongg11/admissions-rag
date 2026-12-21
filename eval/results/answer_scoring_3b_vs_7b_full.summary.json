@@ -1,0 +1,289 @@
+{
+  "config": {
+    "questions": 100,
+    "seed": "seed_v2",
+    "prompt": "v3",
+    "retriever": "bm25",
+    "top_k": 5,
+    "semantic_verifier": false
+  },
+  "qwen2.5:3b": {
+    "model": "qwen2.5:3b",
+    "n": 100,
+    "answer_correct": {
+      "correct": 70,
+      "partial": 6,
+      "incorrect": 24
+    },
+    "verdict_match": 86,
+    "strict_correct": 69,
+    "strict_rate": 0.69,
+    "json_schema_valid": 99,
+    "json_schema_valid_rate": 0.99,
+    "citation_precision_avg": 0.5104,
+    "grounding_warning_rows": 4,
+    "latency_s": {
+      "mean": 5.45,
+      "median": 5.1,
+      "min": 3.8,
+      "max": 26.8,
+      "p90": 6.21,
+      "p95": 6.5
+    },
+    "error_types": {
+      "wrong_verdict": 14,
+      "incomplete": 12,
+      "wrong_fact": 6,
+      "wrong_polarity": 5,
+      "off_topic": 5,
+      "abstention_error": 5,
+      "table_reading": 3,
+      "hallucination": 1,
+      "schema": 1
+    },
+    "by_question_type": {
+      "condition": {
+        "n": 45,
+        "correct": 35,
+        "partial": 5,
+        "incorrect": 5,
+        "verdict_match": 42,
+        "strict_correct": 35
+      },
+      "lookup": {
+        "n": 15,
+        "correct": 10,
+        "partial": 1,
+        "incorrect": 4,
+        "verdict_match": 14,
+        "strict_correct": 10
+      },
+      "missing_info": {
+        "n": 1,
+        "correct": 0,
+        "partial": 0,
+        "incorrect": 1,
+        "verdict_match": 0,
+        "strict_correct": 0
+      },
+      "negation": {
+        "n": 5,
+        "correct": 2,
+        "partial": 0,
+        "incorrect": 3,
+        "verdict_match": 1,
+        "strict_correct": 1
+      },
+      "numeric": {
+        "n": 25,
+        "correct": 19,
+        "partial": 0,
+        "incorrect": 6,
+        "verdict_match": 23,
+        "strict_correct": 19
+      },
+      "version": {
+        "n": 9,
+        "correct": 4,
+        "partial": 0,
+        "incorrect": 5,
+        "verdict_match": 6,
+        "strict_correct": 4
+      }
+    },
+    "by_admission_year": {
+      "2025": {
+        "n": 15,
+        "correct": 6,
+        "partial": 3,
+        "incorrect": 6,
+        "verdict_match": 13,
+        "strict_correct": 6
+      },
+      "2026": {
+        "n": 68,
+        "correct": 51,
+        "partial": 3,
+        "incorrect": 14,
+        "verdict_match": 59,
+        "strict_correct": 50
+      },
+      "2027": {
+        "n": 17,
+        "correct": 13,
+        "partial": 0,
+        "incorrect": 4,
+        "verdict_match": 14,
+        "strict_correct": 13
+      }
+    }
+  },
+  "qwen2.5:7b": {
+    "model": "qwen2.5:7b",
+    "n": 100,
+    "answer_correct": {
+      "correct": 78,
+      "partial": 8,
+      "incorrect": 14
+    },
+    "verdict_match": 89,
+    "strict_correct": 77,
+    "strict_rate": 0.77,
+    "json_schema_valid": 98,
+    "json_schema_valid_rate": 0.98,
+    "citation_precision_avg": 0.6646,
+    "grounding_warning_rows": 3,
+    "latency_s": {
+      "mean": 27.26,
+      "median": 24.85,
+      "min": 16.9,
+      "max": 85.0,
+      "p90": 37.05,
+      "p95": 40.31
+    },
+    "error_types": {
+      "wrong_verdict": 11,
+      "incomplete": 8,
+      "abstention_error": 5,
+      "wrong_fact": 5,
+      "schema": 2,
+      "off_topic": 2,
+      "wrong_polarity": 1
+    },
+    "by_question_type": {
+      "condition": {
+        "n": 45,
+        "correct": 33,
+        "partial": 6,
+        "incorrect": 6,
+        "verdict_match": 41,
+        "strict_correct": 33
+      },
+      "lookup": {
+        "n": 15,
+        "correct": 12,
+        "partial": 0,
+        "incorrect": 3,
+        "verdict_match": 14,
+        "strict_correct": 12
+      },
+      "missing_info": {
+        "n": 1,
+        "correct": 1,
+        "partial": 0,
+        "incorrect": 0,
+        "verdict_match": 1,
+        "strict_correct": 1
+      },
+      "negation": {
+        "n": 5,
+        "correct": 4,
+        "partial": 0,
+        "incorrect": 1,
+        "verdict_match": 4,
+        "strict_correct": 4
+      },
+      "numeric": {
+        "n": 25,
+        "correct": 21,
+        "partial": 1,
+        "incorrect": 3,
+        "verdict_match": 22,
+        "strict_correct": 21
+      },
+      "version": {
+        "n": 9,
+        "correct": 7,
+        "partial": 1,
+        "incorrect": 1,
+        "verdict_match": 7,
+        "strict_correct": 6
+      }
+    },
+    "by_admission_year": {
+      "2025": {
+        "n": 15,
+        "correct": 11,
+        "partial": 0,
+        "incorrect": 4,
+        "verdict_match": 13,
+        "strict_correct": 11
+      },
+      "2026": {
+        "n": 68,
+        "correct": 53,
+        "partial": 7,
+        "incorrect": 8,
+        "verdict_match": 62,
+        "strict_correct": 53
+      },
+      "2027": {
+        "n": 17,
+        "correct": 14,
+        "partial": 1,
+        "incorrect": 2,
+        "verdict_match": 14,
+        "strict_correct": 13
+      }
+    }
+  },
+  "peak_vram_mib_7b_measured_remaining69": 3560,
+  "fixed_strict_ids": [
+    "Q015",
+    "Q018",
+    "Q023",
+    "Q026",
+    "Q028",
+    "Q031",
+    "Q032",
+    "Q068",
+    "Q070",
+    "Q071",
+    "Q090",
+    "Q094",
+    "Q095",
+    "Q100"
+  ],
+  "regressed_strict_ids": [
+    "Q005",
+    "Q036",
+    "Q039",
+    "Q049",
+    "Q065",
+    "Q079"
+  ],
+  "unchanged_strict_count": 80,
+  "answer_correct_improved_ids": [
+    "Q015",
+    "Q018",
+    "Q023",
+    "Q026",
+    "Q027",
+    "Q028",
+    "Q031",
+    "Q032",
+    "Q068",
+    "Q070",
+    "Q071",
+    "Q074",
+    "Q080",
+    "Q094",
+    "Q095",
+    "Q100"
+  ],
+  "answer_correct_regressed_ids": [
+    "Q005",
+    "Q036",
+    "Q039",
+    "Q049",
+    "Q065",
+    "Q079",
+    "Q088",
+    "Q096"
+  ],
+  "retrieval_context_match": {
+    "n": 100,
+    "of": 100,
+    "same": true
+  }
+}

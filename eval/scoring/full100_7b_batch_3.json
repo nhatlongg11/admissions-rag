@@ -1,0 +1,171 @@
+[
+  {
+    "id": "Q051",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng và đủ: 24 chương trình tích hợp cử nhân – thạc sĩ và 43 chương trình cử nhân."
+  },
+  {
+    "id": "Q052",
+    "answer_correct": "incorrect",
+    "error_types": [
+      "wrong_polarity",
+      "wrong_verdict"
+    ],
+    "reason": "Đảo ngược ý: IT-E15-CTTN là chương trình được xét tuyển từ Hệ thống, không phải 'không được xét tuyển từ Hệ thống'."
+  },
+  {
+    "id": "Q053",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hai lộ trình: 04 năm để nhận bằng Cử nhân, 05 năm để nhận bằng Thạc sĩ."
+  },
+  {
+    "id": "Q054",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: tổng thời gian đào tạo 04 năm."
+  },
+  {
+    "id": "Q055",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: tốt nghiệp THPT năm 2027, thời gian đạt giải không quá 03 năm."
+  },
+  {
+    "id": "Q056",
+    "answer_correct": "incorrect",
+    "error_types": [
+      "schema"
+    ],
+    "reason": "Schema thất bại (valid_json=false), answer rỗng; không đưa ra số chương trình (18)."
+  },
+  {
+    "id": "Q057",
+    "answer_correct": "incorrect",
+    "error_types": [
+      "schema"
+    ],
+    "reason": "Schema thất bại (valid_json=false), answer rỗng; không đưa ra số chương trình (12)."
+  },
+  {
+    "id": "Q058",
+    "answer_correct": "incorrect",
+    "error_types": [
+      "incomplete"
+    ],
+    "reason": "Không nêu nhóm ngành được hỏi (Ngôn ngữ, Kinh tế quản lý, Khoa học giáo dục); chỉ trả lời chung về quy định trong Bảng 1."
+  },
+  {
+    "id": "Q059",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: đăng ký vào các chương trình đào tạo phù hợp với lĩnh vực đề tài dự thi."
+  },
+  {
+    "id": "Q060",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng công thức: (TBC học kỳ I + TBC học kỳ II)/2."
+  },
+  {
+    "id": "Q061",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: có, được cộng điểm thưởng (chi tiết vào tổng điểm chứng chỉ không bắt buộc)."
+  },
+  {
+    "id": "Q062",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: tối đa 50 điểm; tổng điểm thành tích ≥ 50 thì quy về 50 điểm."
+  },
+  {
+    "id": "Q063",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: từ vòng thi tháng trở lên."
+  },
+  {
+    "id": "Q064",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Khẳng định đúng là thuộc điều kiện xét tuyển diện 1.3 (tương đương 'Có')."
+  },
+  {
+    "id": "Q065",
+    "answer_correct": "partial",
+    "error_types": [
+      "incomplete"
+    ],
+    "reason": "Nêu đúng đối tượng nhưng thiếu điều kiện thời gian đạt giải không quá 3 năm; phần 'điều kiện' trả lời bằng quy định khác."
+  },
+  {
+    "id": "Q066",
+    "answer_correct": "incorrect",
+    "error_types": [
+      "off_topic",
+      "incomplete"
+    ],
+    "reason": "Không nêu các môn (Toán, Lý, Hóa, Sinh, Tin học, Ngoại ngữ) mà trả lời về thời gian học THPT lớp 10–12."
+  },
+  {
+    "id": "Q067",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: chỉ được tính một thành tích cao nhất."
+  },
+  {
+    "id": "Q068",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng ba điều kiện; chi tiết thêm về tổ hợp K00 không trái yêu cầu."
+  },
+  {
+    "id": "Q069",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: 200.000 đồng."
+  },
+  {
+    "id": "Q070",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: 300.000 đồng."
+  },
+  {
+    "id": "Q071",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: 500.000 đồng."
+  },
+  {
+    "id": "Q072",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: 100.000 đồng."
+  },
+  {
+    "id": "Q073",
+    "answer_correct": "partial",
+    "error_types": [
+      "wrong_fact",
+      "incomplete"
+    ],
+    "reason": "Thiếu lựa chọn thứ ba (điểm THPT môn tiếng Anh/Trung/Hàn từ 6.5) và sai ngưỡng IELTS (nêu 5.5 thay vì 5.0)."
+  },
+  {
+    "id": "Q074",
+    "answer_correct": "partial",
+    "error_types": [
+      "wrong_fact"
+    ],
+    "reason": "Spot-check: công thức chính đúng nhưng thêm câu sai \"Điểm thi ĐGTD x 40/60\"; đây là công thức ĐGM khác (TSA x 40/60), nên câu trả lời chỉ đạt partial."
+  },
+  {
+    "id": "Q075",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: lấy điểm cao nhất của thí sinh trong các lần tham dự năm 2025 và 2026."
+  }
+]

@@ -67,8 +67,20 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - 7B trên 31 câu: **15 correct / 3 partial / 13 incorrect; verdict match 22/31; strict 14/31**.
 - 7B strict-correct các câu: Q015, Q018, Q023, Q026, Q028, Q031, Q032, Q068, Q070, Q071, Q090, Q094, Q095, Q100.
 - 7B vẫn sai: Q004, Q013, Q052, Q056, Q057, Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099; partial: Q073, Q074, Q080. Q088/Q096 giảm so với 3B.
-- Chưa chạy 7B trên 100 câu (máy 4GB VRAM: ~85s câu đầu, sau đó ~18–40s/câu).
-- Chi tiết: `eval/results/answer_hard31_3b_vs_7b.report.md`; điểm 7B: `eval/results/answer_hard31_7b.scored.jsonl`.
+- Đã chạy tiếp 69 câu còn lại; kết quả full 100 ở mục dưới.
+- Chi tiết: `eval/results/answer_hard31_3b_vs_7b.report.md`; điểm 7B hard31: `eval/results/answer_hard31_7b.scored.jsonl`.
+
+## Full 7B — 100 câu (so với 3B)
+
+- Cùng prompt v3, BM25 top_k=5, lọc năm, semantic verifier tắt; 4 AI scorer mới (25 câu/người); retrieval context metadata khớp baseline 3B 100/100.
+- 3B: 70 correct / 6 partial / 24 incorrect; verdict 86/100; strict 69/100; citation 0.5104; schema 99/100.
+- 7B: **78 correct / 8 partial / 14 incorrect; verdict 89/100; strict 77/100; citation 0.6646; schema 98/100**.
+- Fixed strict (3B sai → 7B đúng): 14 câu — Q015, Q018, Q023, Q026, Q028, Q031, Q032, Q068, Q070, Q071, Q090, Q094, Q095, Q100.
+- Regressed strict (3B đúng → 7B sai): 6 câu — Q005, Q036, Q039, Q049, Q065, Q079. Unchanged: 80.
+- 7B latency: mean 27.26s, median 24.85s, p90 37.05s, max 85.0s (3B mean 5.45s). Peak VRAM 3560 MiB (đo ở lượt 69 câu; baseline 3B không được instrument).
+- Spot-check: Q074 scorer cũ partial vs scorer mới correct → adjudication **partial**; nhiều error-type khác biệt không đổi điểm. Chi tiết: `eval/results/answer_scoring_3b_vs_7b_full_spotcheck.md`.
+- 7B tốt hơn tổng thể trên benchmark/cấu hình này (strict +8) nhưng **không tốt đều**: condition 33 vs 35 correct; vẫn sai bảng Q056–Q057 (schema) và Q058; nhiều regression. Chưa chạy 7B với verifier/table-aware generation.
+- Chi tiết: `eval/results/answer_scoring_3b_vs_7b_full.report.md`; `answer_scoring_full_100_7b.*`; 7B full predictions `answer_full_100_seed_v2_qwen2.5-7b.jsonl`.
 
 ## Chưa có / cần làm
 
@@ -76,13 +88,12 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Semantic verifier chưa ổn định; nên thử 7B/API hoặc NLI.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
-- Full 7B trên 100 câu chưa chạy; mới chạy 31 câu hard.
-- Human spot-check của AI answer scoring chưa có (các scorer AI đã chấm).
+- Human spot-check độc lập của answer scoring chưa có; hiện mới lead-agent spot-check các ca bất đồng/high-impact.
 - Văn bản Bộ GD&ĐT chưa có trong corpus; mới có văn bản HUST.
 - Human eval, báo cáo tiếng Anh, demo UI.
 
 ## Việc tiếp theo
 
-1. Chạy 7B trên 69 câu còn lại (hoặc toàn bộ 100 câu) nếu muốn số full; xử lý các lỗi còn lại: Q004, Q013, Q052, Q056–Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099.
+1. Xử lý 6 regression của 7B (Q005, Q036, Q039, Q049, Q065, Q079) và các lỗi còn lại (Q004, Q013, Q052, Q056–Q058, Q066, Q088, Q089, Q091, Q096, Q098, Q099); thử table-aware generation và constraint/verifier.
 2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

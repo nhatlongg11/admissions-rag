@@ -1,0 +1,11 @@
+{
+  "n": 69,
+  "valid": 69,
+  "verdict_match_gold": 67,
+  "errors": 0,
+  "citation_precision_avg": 0.679,
+  "records_with_grounding_warnings": 2,
+  "semantic_checked": 0,
+  "semantic_overall_supported": 0,
+  "semantic_errors": 0
+}

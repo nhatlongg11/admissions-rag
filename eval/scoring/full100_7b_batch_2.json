@@ -1,0 +1,152 @@
+[
+  {
+    "id": "Q026",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng là không có dữ kiện về học phí chương trình Cử nhân 2027 trong phương án; verdict insufficient khớp gold."
+  },
+  {
+    "id": "Q027",
+    "answer_correct": "correct",
+    "error_types": ["wrong_verdict"],
+    "reason": "Trả lời đúng tổ hợp A02 không nằm trong các tổ hợp 2027; verdict entailed sai (gold contradicted)."
+  },
+  {
+    "id": "Q028",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng SAT thuộc diện XTTN 1.2 (diện xét tuyển theo chứng chỉ quốc tế)."
+  },
+  {
+    "id": "Q029",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đủ và đúng: đã tốt nghiệp THPT và đạt ngưỡng điểm nhận hồ sơ ĐKXT do HUST quy định, công bố công khai."
+  },
+  {
+    "id": "Q030",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: thí sinh diện 1.3 tiếp tục tham dự phỏng vấn đánh giá năng lực."
+  },
+  {
+    "id": "Q031",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng 10 tổ hợp cũ A00, A01, A02, B00, D01, D04, D07, D26, D28, D29 và bổ sung K01."
+  },
+  {
+    "id": "Q032",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng điều kiện tiếng Anh cho cả ba chương trình: VSTEP B2 trở lên hoặc IELTS academic 5.5 trở lên hoặc tương đương."
+  },
+  {
+    "id": "Q033",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: ĐGTD năm 2024 và 2025."
+  },
+  {
+    "id": "Q034",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng mức điểm phỏng vấn tối thiểu là 10 điểm."
+  },
+  {
+    "id": "Q035",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng là không tính vào HSNL; verdict contradicted khớp gold."
+  },
+  {
+    "id": "Q036",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Nêu đúng nhóm môn Toán và Lý/Hóa/Sinh/Tin/Khoa học/tiếng Anh nhưng thiếu điều kiện '2 trong số' và cách tính lấy 2 môn điểm cao nhất."
+  },
+  {
+    "id": "Q037",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: chứng chỉ ACT phải có thêm điểm phần thi Khoa học."
+  },
+  {
+    "id": "Q038",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng danh sách SAT, ACT, A-Level, AP, IB; điều kiện 'còn giá trị' không được hỏi."
+  },
+  {
+    "id": "Q039",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "wrong_verdict"],
+    "reason": "Không trả lời mức phí 500.000 đồng dù dữ kiện có sẵn; verdict insufficient sai so với gold entailed."
+  },
+  {
+    "id": "Q040",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng 15.000 đồng cho mỗi nguyện vọng."
+  },
+  {
+    "id": "Q041",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng thời điểm trước 17h00 ngày 13/08/2026."
+  },
+  {
+    "id": "Q042",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: làm tròn đến 2 chữ số thập phân sau dấu phẩy."
+  },
+  {
+    "id": "Q043",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng tiêu chí phụ là điểm thi tốt nghiệp THPT môn Toán (TO)."
+  },
+  {
+    "id": "Q044",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng các tổ hợp A01, D01, D07."
+  },
+  {
+    "id": "Q045",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng yêu cầu điểm chuẩn tối thiểu 24 (hoặc tương đương) và điểm Toán thi tốt nghiệp THPT từ 8 trở lên."
+  },
+  {
+    "id": "Q046",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng các hồ sơ: thông tin cá nhân, kết quả học tập, chứng chỉ tiếng Anh, minh chứng tài chính."
+  },
+  {
+    "id": "Q047",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng là có thể đăng ký xét tuyển các đợt bổ sung; chi tiết 'theo kế hoạch và hướng dẫn của HĐTS' không được hỏi trực tiếp."
+  },
+  {
+    "id": "Q048",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng hình thức đăng ký trực tuyến theo quy định và hướng dẫn chung của Bộ GDĐT."
+  },
+  {
+    "id": "Q049",
+    "answer_correct": "partial",
+    "error_types": ["wrong_verdict"],
+    "reason": "Nêu đúng thời gian tính trong toàn bộ quá trình THPT (lớp 10, 11, 12) nhưng thêm 'không rõ cụ thể như thế nào' và verdict insufficient sai (gold entailed)."
+  },
+  {
+    "id": "Q050",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng: học sinh hệ chuyên trong cả 3 năm lớp 10, 11, 12 thuộc điều kiện xét tuyển diện 1.3."
+  }
+]
