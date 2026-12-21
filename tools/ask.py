@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from admissions_rag.answer import DEFAULT_MODEL, OLLAMA_HOST, answer_question, parse_json_response  # noqa: E402
+from admissions_rag.answer import DEFAULT_MODEL, OLLAMA_HOST, answer_question  # noqa: E402
 from admissions_rag.retrieve import BM25Retriever  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -38,6 +38,7 @@ def main() -> None:
     parser.add_argument("--top-k", type=int, default=5)
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--host", default=OLLAMA_HOST)
+    parser.add_argument("--max-retries", type=int, default=1)
     parser.add_argument("--evidence-only", action="store_true")
     parser.add_argument("--show-gold", action="store_true", help="In gold answer/evidence nếu dùng --id")
     args = parser.parse_args()
@@ -70,14 +71,21 @@ def main() -> None:
             top_k=args.top_k,
             model=args.model,
             host=args.host,
+            max_retries=args.max_retries,
         )
-        print("=== RAW LLM OUTPUT ===")
+        print("=== RAW LLM OUTPUT (last attempt) ===")
         print(out["raw"])
-        if out["parsed"] is not None:
-            print("\n=== PARSED JSON ===")
-            print(json.dumps(out["parsed"], ensure_ascii=False, indent=2))
+        if out["validated"] is not None:
+            print("\n=== VALIDATED JSON ===")
+            print(json.dumps(out["validated"].model_dump(), ensure_ascii=False, indent=2))
         else:
-            print("\n[WARN] Không parse được JSON từ output của model.")
+            print(f"\n[WARN] Output không hợp lệ sau {len(out['attempts'])} lần thử: {out['error']}")
+            if out.get("parsed") is not None:
+                print(json.dumps(out["parsed"], ensure_ascii=False, indent=2))
+        if len(out["attempts"]) > 1:
+            print("\n=== VALIDATION ATTEMPTS ===")
+            for attempt in out["attempts"]:
+                print(f"attempt {attempt['attempt']}: {attempt['error'] or 'OK'}")
         print("\n=== EVIDENCE ===")
         print_results(out["retrieved"])
     except Exception as exc:  # noqa: BLE001

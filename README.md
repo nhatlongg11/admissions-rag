@@ -10,7 +10,8 @@
 - **Dữ liệu:** Đại học Bách khoa Hà Nội (HUST), các năm 2025–2027; 5 tài liệu chính thức được index, **306 chunks**. HUST-2026-CAPNHAT là PDF scan nên tạm bỏ.
 - **Benchmark seed:** 33 câu hỏi (`eval/questions.jsonl`), trong đó 32 câu có gold evidence và 1 câu `insufficient`.
 - **Retrieval baseline:** BM25Okapi, top-5. Không lọc năm: page hit 93.75%, quote hit 90.63%, quote MRR 0.757. Có lọc năm: page hit 100%, quote hit 96.88%, quote MRR 0.814.
-- **Chưa có:** sinh câu trả lời bằng LLM (Ollama chưa cài trên máy), dense/hybrid baseline, verifier NLI/rule; benchmark mới ở mức seed, chưa gán nhãn kép.
+- **Answer smoke v1 (qwen2.5:3b, top_k=3, 7 câu):** 7/7 JSON hợp lệ schema; 5/7 verdict khớp gold; 4/7 nội dung đúng hoàn toàn, 1 đúng một phần, 2 sai. Citation vẫn còn lỗi. Xem `docs/status_v0.md` và `eval/results/answer_smoke_v1.jsonl`.
+- **Chưa có:** dense/hybrid baseline, verifier NLI/rule; benchmark mới ở mức seed, chưa gán nhãn kép; văn bản Bộ GD&ĐT chưa có trong corpus.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 
@@ -44,7 +45,15 @@ python tools\ask.py "..." --year 2027 --evidence-only
 python tools\ask.py --id Q001 --top-k 3
 python tools\ask.py --id Q001 --top-k 3 --evidence-only
 python tools\ask.py --id Q001 --top-k 3 --show-gold
+
+# Chạy 7 câu smoke, lưu JSONL kết quả answer-level + file summary
+python tools\eval_answers.py --ids Q001,Q003,Q005,Q006,Q008,Q013,Q018 --top-k 3
 ```
+
+`answer.py` validate JSON của LLM bằng Pydantic (`AnswerOut`: verdict chỉ nhận
+`entailed | contradicted | insufficient`; `evidence_ids` phải có dạng `E1`, `E2`...; answer không rỗng).
+Nếu schema sai, chương trình thử sửa một lần qua `build_repair_prompt`. Kết quả được ghi vào
+`eval/results/answer_smoke_v1.jsonl` và `.summary.json`.
 
 > **PowerShell và tiếng Việt:** nếu câu hỏi truyền trực tiếp bị mất dấu (`t?ng ch? tiêu`), hãy dùng `--id Q...`
 > hoặc đổi console sang UTF-8 (`chcp 65001` và `[Console]::OutputEncoding = [System.Text.Encoding]::UTF8`).
@@ -84,7 +93,7 @@ admissions-rag/
     schema.py            # Pydantic model Constraint
     ingest.py            # tải PDF, extract text, chunk, metadata
     retrieve.py          # BM25 + lọc năm
-    answer.py            # prompt + gọi Ollama
+    answer.py            # prompt v2 + Pydantic AnswerOut + retry + gọi Ollama
   tools/
     build_corpus.py
     download_probe.py
@@ -92,6 +101,7 @@ admissions-rag/
     evaluate_retrieval.py
     search.py
     ask.py
+    eval_answers.py
   tests/
   requirements.txt
   pytest.ini
