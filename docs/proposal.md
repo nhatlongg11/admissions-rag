@@ -5,7 +5,7 @@
 
 **Dữ liệu dự kiến:** Đại học Bách khoa Hà Nội (HUST) · năm tuyển sinh 2025–2027 (2027 là phương án dự kiến) · 5 tài liệu được index trong v0 (2 PDF HUST có ngày/ký hiệu trống — cần xác minh bản ký)
 
-**Trạng thái:** bản nháp — **chưa có kết quả nghiên cứu cuối**, các mục kết quả chỉ điền sau khi đo thật. Cập nhật 20/12/2026: đã có corpus HUST 306 chunks, 33 câu seed, BM25 retrieval baseline (chi tiết: `docs/status_v0.md`).
+**Trạng thái:** bản nháp — **chưa có kết quả nghiên cứu cuối**, các mục kết quả chỉ điền sau khi đo thật. Cập nhật 21/12/2026: đã có corpus HUST 306 chunks, 50 câu seed v1, BM25 retrieval baseline (chi tiết: `docs/status_v0.md`).
 
 ## 1. Vấn đề
 

@@ -8,10 +8,10 @@
 ## Snapshot v0 (20/12/2026)
 
 - **Dữ liệu:** Đại học Bách khoa Hà Nội (HUST), các năm 2025–2027; 5 tài liệu chính thức được index, **306 chunks**. HUST-2026-CAPNHAT là PDF scan nên tạm bỏ.
-- **Benchmark seed:** 33 câu hỏi (`eval/questions.jsonl`), trong đó 32 câu có gold evidence và 1 câu `insufficient`.
-- **Retrieval baseline (32 câu, lọc năm, top-5):** BM25 100% page / 96.88% quote / MRR 0.824; dense bge-m3 84.38% / 81.25% / 0.695; hybrid RRF 93.75% / 90.63% / 0.754. BM25 đang tốt nhất trên seed nhỏ.
+- **Benchmark seed:** 50 câu hỏi (`eval/questions.jsonl`, seed v1; Q034–Q050 thêm 21/12/2026), trong đó 49 câu có gold evidence và 1 câu `insufficient`; mới một người viết, cần review chéo.
+- **Retrieval baseline (49 câu có evidence, seed v1, lọc năm, top-5):** BM25 97.96% page / 95.92% quote / MRR 0.801; dense bge-m3 85.71% / 79.59% / 0.655; hybrid RRF 93.88% / 91.84% / 0.722. BM25 đang tốt nhất trên seed.
 - **Answer smoke v3 (qwen2.5:3b, top_k=3, 7 câu):** 7/7 JSON hợp lệ schema; 6/7 verdict khớp gold; 5/7 nội dung đúng hoàn toàn, Q005 một phần, Q013 sai (prompt v3 làm Q013 hồi quy; qwen2.5:7b trả đúng Q013 khi test riêng). Citation precision trung bình 0.762. Semantic verifier 3B chưa ổn định.
-- **Chưa có:** benchmark mới 33/100 câu curated; verifier semantic đáng tin; dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
+- **Chưa có:** benchmark mới 50/100 câu curated; verifier semantic đáng tin; dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 
@@ -27,7 +27,7 @@ pytest -q
 # Dựng corpus từ PDF trong data/raw (tự tải nếu thiếu)
 python tools\build_corpus.py
 
-# Sinh 33 câu seed + tự tìm page cho quote (fail nếu quote không khớp)
+# Sinh 50 câu seed + tự tìm page cho quote (fail nếu quote không khớp)
 python tools\make_seed_questions.py
 
 # Tìm top-k đoạn liên quan
@@ -93,17 +93,20 @@ admissions-rag/
     lab_target.md        # thông tin lab, kế hoạch liên hệ (bạn trong lab: [removed])
     status_v0.md         # trạng thái + kết quả retrieval hiện tại
   eval/
-    questions.jsonl      # 33 câu seed + gold evidence
+    questions.jsonl      # 50 câu seed + gold evidence
     seed_questions.md    # 20 câu khung để viết tiếp
     sources.csv          # metadata tài liệu đã tải + hash
     results/             # kết quả eval retrieval (JSON)
   src/admissions_rag/
     schema.py            # Pydantic model Constraint
-    ingest.py            # tải PDF, extract text, chunk, metadata
+    ingest.py            # tải PDF, extract text, chunk (overlap 250), metadata
     retrieve.py          # BM25 + lọc năm
-    answer.py            # prompt v2 + Pydantic AnswerOut + retry + gọi Ollama
+    dense.py             # bge-m3 qua Ollama + RRF hybrid
+    answer.py            # prompt v3 + Pydantic AnswerOut + retry + gọi Ollama
+    verify.py            # semantic citation verifier
   tools/
     build_corpus.py
+    build_embeddings.py
     download_probe.py
     make_seed_questions.py
     evaluate_retrieval.py
