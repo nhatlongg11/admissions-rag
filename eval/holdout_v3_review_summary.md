@@ -3,7 +3,7 @@
 - Date: 2026-12-21
 - Final benchmark: `eval/questions_holdout_v3.jsonl` — **100 items, H001–H100**
 - Purpose: held-out evaluation set independent of the 100 seed-v2 items used to develop verifiers and scoring. Do not tune thresholds on these items.
-- Current status: `holdout_v3_ai_reviewed_pending_human_spotcheck`.
+- Current status: `holdout_v3_ai_reviewed_human_spotcheck30_ok`.
 
 ## Composition
 
@@ -61,11 +61,18 @@ Reports: `eval/reviews/holdout_v3_review_1.md` … `_4.md`.
 
 Post-fix distribution: lookup 27, condition 25, numeric 25, negation 13, version 10; labels 87 entailed / 13 contradicted.
 
-## Pending
+## Human spot-check (completed)
 
-- **Human spot-check 20–30 items is not done yet.** A ready 30-item sheet is at [holdout_v3_human_spotcheck_30.md](holdout_v3_human_spotcheck_30.md), with an interactive HTML version at [review_pack_holdout_v3_30.html](review_pack_holdout_v3_30.html) (autosave, JSON export/import, filters). It includes all 2027 items, all AI-fixed items, and stratified 2025/2026 samples. After that, change the item status from `holdout_v3_ai_reviewed_pending_human_spotcheck` as appropriate and run clean ablations on this held-out set.
+- **30/30 OK**, no `Cần sửa` / `Loại bỏ`; reviewer export saved at `eval/human_review_holdout_v3_spotcheck30.json`; summary at `eval/holdout_v3_human_review_30.md`.
+- Reviewed sheet: 30 items (`holdout_v3_human_spotcheck_30.md`), including all 2027 items, all AI-fixed items, and stratified 2025/2026 samples.
+- H098 note: answer correct and matches 2026 program catalog (68/68 codes include K01); source URL and page 4 were verified (HTTP 200; page 4 in processed TTTS) and the note was appended to H098.
+- The other 70 held-out items are AI-reviewed but not individually human-reviewed; the human spot-check requirement (20–30) is satisfied.
+
+## Remaining limitations / next steps
+
 - No `insufficient`-gold item is included in this 100-item set. It tests false abstention on answerable questions, but true abstention recall must be checked on seed-v2 Q026 or a separately authored missing-info subset.
 - `HUST-2026-CAPNHAT` remains unindexed; 2026 facts were checked against indexed TTTS/QC/XTTN.
+- Next: run clean ablations on held-out seed v3 (3B, 7B, v1, deterministic-only, v2/NLI); do not tune thresholds on this set.
 
 ## Authoring/review artifacts
 

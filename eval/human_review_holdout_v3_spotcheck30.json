@@ -1,0 +1,130 @@
+{
+  "benchmark": "admissions-rag holdout_v3_spotcheck30",
+  "exported_at": "2026-12-21T14:43:42.512Z",
+  "counts": {
+    "total": 30,
+    "reviewed": 30,
+    "decisions": {
+      "H001": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H008": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H009": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H010": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H011": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H052": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H053": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H055": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H059": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H060": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H062": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H064": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H066": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H067": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H075": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H007": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H012": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H013": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H017": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H018": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H024": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H028": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H030": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H032": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H034": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H041": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H090": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H092": {
+        "decision": "ok",
+        "note": ""
+      },
+      "H098": {
+        "decision": "ok",
+        "note": "Đáp án đúng, khớp Danh mục CTĐT 2026 (68/68 mã có K01): https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_05/danh-muc-chuong-trinh-dao-tao-2026.pdf. Cần kiểm tra lại link và trang của bằng chứng HUST-2026-TTTS."
+      },
+      "H100": {
+        "decision": "ok",
+        "note": ""
+      }
+    }
+  }
+}
