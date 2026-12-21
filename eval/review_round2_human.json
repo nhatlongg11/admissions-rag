@@ -1,0 +1,410 @@
+{
+  "benchmark": "admissions-rag seed_v2",
+  "exported_at": "2026-12-21T08:25:18.917Z",
+  "counts": {
+    "total": 100,
+    "reviewed": 100,
+    "decisions": {
+      "Q001": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q002": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q003": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q004": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q005": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q006": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q007": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q008": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q009": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q010": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q011": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q012": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q013": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q014": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q015": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q016": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q017": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q018": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q019": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q020": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q021": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q022": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q023": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q024": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q025": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q026": {
+        "decision": "fix",
+        "note": "Lack of information"
+      },
+      "Q027": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q028": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q029": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q030": {
+        "decision": "fix",
+        "note": "\"phải\" và \"được\" nó khác nhau, một chữ có nghĩa có thể tham gia, còn một chữ là bắt buộc tham gia"
+      },
+      "Q031": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q032": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q033": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q034": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q035": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q036": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q037": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q038": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q039": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q040": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q041": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q042": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q043": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q044": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q045": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q046": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q047": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q048": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q049": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q050": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q051": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q052": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q053": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q054": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q055": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q056": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q057": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q058": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q059": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q060": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q061": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q062": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q063": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q064": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q065": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q066": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q067": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q068": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q069": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q070": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q071": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q072": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q073": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q074": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q075": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q076": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q077": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q078": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q079": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q080": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q081": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q082": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q083": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q084": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q085": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q086": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q087": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q088": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q089": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q090": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q091": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q092": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q093": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q094": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q095": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q096": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q097": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q098": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q099": {
+        "decision": "ok",
+        "note": ""
+      },
+      "Q100": {
+        "decision": "ok",
+        "note": ""
+      }
+    }
+  }
+}

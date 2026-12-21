@@ -1173,6 +1173,11 @@ ITEMS = [
 ]
 
 OUT = ROOT / "eval" / "questions.jsonl"
+HUMAN_REVIEW_STATUS = {
+    "Q026": "seed_v2_human_reviewed_intentional_insufficient",
+    "Q030": "seed_v2_human_reviewed_fix_applied_pending_recheck",
+}
+DEFAULT_HUMAN_REVIEW_STATUS = "seed_v2_human_reviewed_ok"
 rows = []
 for item in ITEMS:
     evidence = []
@@ -1199,7 +1204,7 @@ for item in ITEMS:
         "counterfactual_group": item.get("counterfactual_group"),
         "difficulty": item.get("difficulty", "medium"),
         "notes": item.get("notes", ""),
-        "status": "seed_v2_ai_cross_reviewed_human_review_pending",
+        "status": HUMAN_REVIEW_STATUS.get(item["id"], DEFAULT_HUMAN_REVIEW_STATUS),
     }
     rows.append(row)
 

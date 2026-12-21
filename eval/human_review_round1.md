@@ -1,5 +1,7 @@
 # Human review — round 1
 
+> Đã được round 2 thay thế/cập nhật: xem `eval/human_review_round2.md` (100/100 câu).
+
 - File nhận: `review_seed_v2_2026-12-21 (2).json`, lưu tại `eval/review_round1_human.json`.
 - Thời điểm export: 2026-12-21T08:05:48Z.
 - Số câu đã review: **64** (Q001–Q064); export ghi `reviewed: 64`.
