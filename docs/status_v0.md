@@ -6,7 +6,7 @@
 - Corpus v0: **5 tài liệu HUST** (2025–2027), **306 chunks**, overlap 250 ký tự; mỗi chunk có doc_id/page/year/source_url.
 - **100 câu hỏi seed** (`eval/questions.jsonl`, seed v2; Q051–Q100 thêm 21/12/2026): 99 câu có gold evidence + 1 câu `insufficient`.
   Trạng thái từng câu: `seed_v2_ai_cross_reviewed_human_review_pending` — đã được 4 AI reviewer độc lập rà soát, cần human review.
-  Chi tiết review: `eval/review_seed_v2.md`.
+  Chi tiết review: `eval/review_seed_v2.md`; review sheet HTML để tick: `eval/review_pack_seed_v2.html`.
 - Table-context retrieval: chunk continuation của bảng qua trang được ghép context "Bảng .../STT ..." từ cuối trang trước (500 ký tự). Q056–Q058 (bảng số lượng chương trình theo môn) đã được retrieve đúng trang/quote (page_rank=quote_rank=3).
   Test answer generation: qwen2.5:3b vẫn đọc sai bảng (Q056 trả 1 chương trình; Q058 chỉ nêu "Ngôn ngữ"); qwen2.5:7b trả đúng Q056 (18 chương trình) nhưng Q058 vẫn sai (verdict contradicted). Vấn đề generation bảng còn mở.
 - Retriever:

@@ -8,7 +8,7 @@
 ## Snapshot v0 (20/12/2026)
 
 - **Dữ liệu:** Đại học Bách khoa Hà Nội (HUST), các năm 2025–2027; 5 tài liệu chính thức được index, **306 chunks**. HUST-2026-CAPNHAT là PDF scan nên tạm bỏ.
-- **Benchmark seed:** 100 câu hỏi (`eval/questions.jsonl`, seed v2), 99 câu có gold evidence + 1 câu `insufficient`. Đã được 4 AI reviewer độc lập rà soát (`eval/review_seed_v2.md`); **cần human review** trước khi dùng chính thức. Cảnh báo: `HUST-2026-CAPNHAT` là PDF scan chưa index.
+- **Benchmark seed:** 100 câu hỏi (`eval/questions.jsonl`, seed v2), 99 câu có gold evidence + 1 câu `insufficient`. Đã được 4 AI reviewer độc lập rà soát (`eval/review_seed_v2.md`); **cần human review** trước khi dùng chính thức. Review sheet có tick: `eval/review_pack_seed_v2.html` (mở bằng trình duyệt; tự lưu đánh dấu, xuất JSON). Cảnh báo: `HUST-2026-CAPNHAT` là PDF scan chưa index.
 - **Retrieval baseline (99 câu có evidence, seed v2, table-context, lọc năm, top-5):** BM25 97.98% page / 95.96% quote / MRR 0.784; dense bge-m3 86.87% / 81.82% / 0.633; hybrid RRF 95.96% / 93.94% / 0.725. BM25 đang tốt nhất trên seed.
 - **Answer smoke v3 (qwen2.5:3b, top_k=3, 7 câu):** 7/7 JSON hợp lệ schema; 6/7 verdict khớp gold; 5/7 nội dung đúng hoàn toàn, Q005 một phần, Q013 sai (prompt v3 làm Q013 hồi quy; qwen2.5:7b trả đúng Q013 khi test riêng). Citation precision trung bình 0.762. Semantic verifier 3B chưa ổn định.
 - **Chưa có:** human review cho 100 câu seed v2 (AI cross-review đã xong); verifier semantic đáng tin; dense/hybrid answer-level; văn bản Bộ GD&ĐT; human eval, báo cáo tiếng Anh, demo UI.
