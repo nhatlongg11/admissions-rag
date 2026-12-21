@@ -10,8 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from admissions_rag.answer import DEFAULT_MODEL, answer_question, check_grounding  # noqa: E402
+from admissions_rag.dense import DenseRetriever, HybridRetriever  # noqa: E402
 from admissions_rag.ingest import normalize_text  # noqa: E402
 from admissions_rag.retrieve import BM25Retriever  # noqa: E402
+from admissions_rag.verify import verify_citations  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
 DEFAULT_IDS = ["Q001", "Q003", "Q005", "Q006", "Q008", "Q013", "Q018"]
@@ -43,13 +45,20 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Run answer-level smoke evaluation and save JSONL results")
     parser.add_argument("--ids", default=",".join(DEFAULT_IDS), help="Danh sách ID cách nhau bởi dấu phẩy")
     parser.add_argument("--top-k", type=int, default=3)
+    parser.add_argument("--retriever", choices=["bm25", "dense", "hybrid"], default="bm25")
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--max-retries", type=int, default=1)
+    parser.add_argument("--verify-citations", action="store_true")
     parser.add_argument("--out", default=str(ROOT / "eval" / "results" / "answer_smoke_v1.jsonl"))
     args = parser.parse_args()
 
     questions = load_questions()
-    retriever = BM25Retriever()
+    if args.retriever == "bm25":
+        retriever = BM25Retriever()
+    elif args.retriever == "dense":
+        retriever = DenseRetriever()
+    else:
+        retriever = HybridRetriever()
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     rows = []
@@ -91,6 +100,16 @@ def main() -> None:
                 )
                 gold_coverage = (len(covered) / len(gold_sents)) if gold_sents else None
                 grounding = check_grounding(validated, out["retrieved"]) if validated else []
+                semantic = None
+                semantic_error = None
+                if args.verify_citations and validated:
+                    verification = verify_citations(
+                        q["question"], validated, out["retrieved"], model=args.model
+                    )
+                    if verification["report"] is not None:
+                        semantic = verification["report"].model_dump()
+                    else:
+                        semantic_error = verification["error"]
                 record = {
                     "id": qid,
                     "question": q["question"],
@@ -98,6 +117,7 @@ def main() -> None:
                     "gold_label": q["gold_label"],
                     "admission_year": q["admission_year"],
                     "model": args.model,
+                    "retriever": args.retriever,
                     "top_k": args.top_k,
                     "elapsed_s": round(elapsed, 1),
                     "valid_json": validated is not None,
@@ -110,6 +130,8 @@ def main() -> None:
                     "citation_precision": round(citation_precision, 3) if citation_precision is not None else None,
                     "citation_gold_sentence_coverage": round(gold_coverage, 3) if gold_coverage is not None else None,
                     "grounding_warnings": grounding,
+                    "semantic_citations": semantic,
+                    "semantic_citation_error": semantic_error,
                     "cited_evidence": cited,
                     "attempts": len(out["attempts"]),
                     "error": out["error"],
@@ -145,6 +167,12 @@ def main() -> None:
     cps = [r["citation_precision"] for r in rows if r.get("citation_precision") is not None]
     summary["citation_precision_avg"] = round(sum(cps) / len(cps), 3) if cps else None
     summary["records_with_grounding_warnings"] = sum(1 for r in rows if r.get("grounding_warnings"))
+    sem = [r for r in rows if r.get("semantic_citations")]
+    summary["semantic_checked"] = len(sem)
+    summary["semantic_overall_supported"] = sum(
+        1 for r in sem if r["semantic_citations"].get("overall_supported")
+    )
+    summary["semantic_errors"] = sum(1 for r in rows if r.get("semantic_citation_error"))
     summary_path = out_path.with_suffix(".summary.json")
     summary_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print("SUMMARY:", json.dumps(summary, ensure_ascii=False))

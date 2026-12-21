@@ -8,7 +8,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from admissions_rag.answer import DEFAULT_MODEL, OLLAMA_HOST, answer_question, check_grounding  # noqa: E402
+from admissions_rag.dense import DenseRetriever, HybridRetriever  # noqa: E402
 from admissions_rag.retrieve import BM25Retriever  # noqa: E402
+from admissions_rag.verify import verify_citations  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -36,10 +38,12 @@ def main() -> None:
     parser.add_argument("--id", help="ID câu hỏi trong eval/questions.jsonl, ví dụ Q001")
     parser.add_argument("--year", type=int, default=None)
     parser.add_argument("--top-k", type=int, default=5)
+    parser.add_argument("--retriever", choices=["bm25", "dense", "hybrid"], default="bm25")
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--host", default=OLLAMA_HOST)
     parser.add_argument("--max-retries", type=int, default=1)
     parser.add_argument("--evidence-only", action="store_true")
+    parser.add_argument("--verify-citations", action="store_true")
     parser.add_argument("--show-gold", action="store_true", help="In gold answer/evidence nếu dùng --id")
     args = parser.parse_args()
 
@@ -58,7 +62,12 @@ def main() -> None:
         parser.error("Cần truyền question hoặc --id")
         return
 
-    retriever = BM25Retriever()
+    if args.retriever == "bm25":
+        retriever = BM25Retriever()
+    elif args.retriever == "dense":
+        retriever = DenseRetriever()
+    else:
+        retriever = HybridRetriever()
     if args.evidence_only:
         print_results(retriever.search(question, top_k=args.top_k, year=args.year))
         return
@@ -83,6 +92,15 @@ def main() -> None:
                 print("\n[CITATION WARNINGS]")
                 for warning in warnings:
                     print(" -", warning)
+            if args.verify_citations:
+                verification = verify_citations(
+                    question, out["validated"], out["retrieved"], model=args.model, host=args.host
+                )
+                print("\n=== SEMANTIC CITATION VERIFICATION ===")
+                if verification["report"] is not None:
+                    print(json.dumps(verification["report"].model_dump(), ensure_ascii=False, indent=2))
+                else:
+                    print("[ERROR]", verification["error"])
         else:
             print(f"\n[WARN] Output không hợp lệ sau {len(out['attempts'])} lần thử: {out['error']}")
             if out.get("parsed") is not None:

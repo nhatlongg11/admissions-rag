@@ -2,61 +2,54 @@
 
 ## Đã có
 
-- Repo `admissions-rag`, schema `Constraint`, 13 test (đều pass).
-- Corpus v0: **5 tài liệu HUST** (2025–2027), 306 chunks, mỗi chunk có doc_id/page/year/source_url.
-- **33 câu hỏi seed** trong `eval/questions.jsonl`:
-  - 32 câu có gold evidence (page + quote) + 1 câu `insufficient` (học phí 2027 không có trong phương án).
-  - Bao gồm lookup, condition, negation, version, numeric, missing_info.
-- BM25 retriever + lọc theo năm; script eval retrieval.
-- `answer.py`: prompt v2, Pydantic `AnswerOut`, retry sửa JSON một lần, gọi Ollama; `tools/ask.py`; `tools/eval_answers.py`.
-- Chunk overlap 250 ký tự giữa các chunk liên tiếp (sửa từ 21/12/2026) để điều kiện bị cắt không bị mất khỏi chunk kế tiếp.
-- Citation check v0:
-  - Runtime: `check_grounding()` kiểm tra số trong answer có xuất hiện ở evidence được cite (chỉ là kiểm tra số, chưa phải verifier ngữ nghĩa).
-  - Eval: `tools/eval_answers.py` tính `citation_precision` (cited chunk có chứa câu trong gold evidence không) và
-    `citation_gold_sentence_coverage`.
+- Repo `admissions-rag`, schema `Constraint`, **18 test pass**.
+- Corpus v0: **5 tài liệu HUST** (2025–2027), **306 chunks**, overlap 250 ký tự; mỗi chunk có doc_id/page/year/source_url.
+- **33 câu hỏi seed** (`eval/questions.jsonl`): 32 câu có gold evidence + 1 câu `insufficient`.
+- Retriever:
+  - BM25 + lọc năm.
+  - Dense `bge-m3` qua Ollama (`src/admissions_rag/dense.py`, cache `data/processed/chunk_embeddings_bge_m3.npy`, 306 vectors × 1024 chiều).
+  - Hybrid RRF BM25 + dense; `--retriever bm25|dense|hybrid` trong `tools/evaluate_retrieval.py` và `tools/ask.py`.
+- `answer.py`: prompt v3 (few-shot cho nhiều giá trị và câu hỏi có/không + đoạn trích gợi ý), Pydantic `AnswerOut`, retry sửa JSON một lần.
+- `verify.py`: semantic citation verifier bằng LLM (gọi local model), kèm `--verify-citations` trong `tools/ask.py` và `tools/eval_answers.py`.
+- `check_grounding()`: kiểm tra số trong câu trả lời có trong evidence được cite (bỏ qua năm 19xx–21xx).
+- `tools/build_embeddings.py`, `tools/eval_answers.py` lưu JSONL kết quả.
 
-## Kết quả retrieval baseline (top-5, BM25Okapi, 32 câu có evidence)
+## Retrieval baseline (32 câu có evidence, lọc theo năm, top-5)
 
-| Cấu hình | Page hit@5 | Quote hit@5 | Quote MRR |
+| Retriever | Page hit@5 | Quote hit@5 | Quote MRR |
 |---|---:|---:|---:|
-| Không lọc năm | 93.75% | 90.63% | 0.774 |
-| Có lọc theo `admission_year` | 100% | 96.88% | 0.824 |
+| BM25 | 100% | 96.88% | 0.824 |
+| Dense bge-m3 | 84.38% | 81.25% | 0.695 |
+| Hybrid RRF (BM25 + dense) | 93.75% | 90.63% | 0.754 |
 
-- Nhóm `version` không lọc năm: page hit 6/8; có lọc năm: 8/8.
-- Q005 vẫn không có toàn bộ gold quote trong một chunk (gold quote dài, trải nhiều câu), nhưng overlap giúp chunk kế tiếp
-  chứa đủ cả 3 điều kiện; answer-level đã trả lời đủ 3 điều kiện.
-- Q026 (`insufficient`) không tính vào retrieval v0; chỉ dùng để kiểm tra hành vi từ chối.
+Kết luận tạm thời: trên seed nhỏ này, BM25 vẫn tốt nhất; dense yếu hơn; RRF fusion chưa có lợi thế. Cần điều chỉnh trọng số/retrieval trước khi dùng hybrid làm mặc định.
+Chi tiết: `eval/results/retrieval_seed_v0_*_filtered.json`.
 
-## Answer smoke v1 — trước chunk overlap (chỉ để so sánh)
+## Answer smoke v3 — qwen2.5:3b, prompt v3, top_k=3 (7 câu)
 
-- 7/7 output hợp lệ schema; 5/7 verdict khớp gold; 4/7 nội dung đúng hoàn toàn.
-- Q005 thiếu điều kiện thứ 3, Q006 sai, Q018 sai; citation còn lỗi.
-- Lưu ở `eval/results/answer_smoke_v1.jsonl`.
+Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.json`.
 
-## Answer smoke v2 — sau chunk overlap + prompt v2 + AnswerOut (qwen2.5:3b, top_k=3)
+- **7/7 output hợp lệ schema**; **6/7 verdict khớp gold** (chỉ Q013 sai).
+- Nội dung đúng hoàn toàn (chấm thủ công): **Q001, Q003, Q006, Q008, Q018 (5/7)**;
+  - Q005: đúng một phần — nêu VSTEP B1 và IELTS 5.0 và ngưỡng 6.5 nhưng không nêu rõ môn ngoại ngữ tương ứng;
+  - Q013: sai — lặp lại câu hỏi với verdict `entailed` thay vì "Không"/`contradicted`.
+- Q006 đã sửa (TROY-IT 5.5; EET-AU 6.5). Q018 đã sửa ("Có, nếu đăng ký") nhờ đoạn trích gợi ý + quy tắc phủ định điều kiện.
+- Citation precision trung bình: **0.762**; numeric grounding warnings: 1 (cảnh báo năm 2026; đã bỏ qua năm 19xx–21xx sau lần chạy).
+- Semantic verifier (3B): chỉ 5/7 trả về JSON hợp lệ; 2 lỗi evidence_id (model trả doc_id); trong 5 báo cáo chỉ 1 `overall_supported=true`, và một số phán quyết sai (ví dụ Q003/Q018 bị đánh dấu unsupported dù được bằng chứng ủng hộ).
+  ⇒ Verifier 3B **chưa đáng tin** để tự động gate; cần model mạnh hơn/NLI hoặc chỉnh prompt.
+- **qwen2.5:7b (đã pull) test riêng Q013:** trả đúng `contradicted`, cite E1 (đoạn loại trừ FL1–FL4); chưa chạy toàn bộ 7 câu với 7B vì 4 GB VRAM sẽ chậm.
 
-Kết quả lưu ở `eval/results/answer_smoke_v2.jsonl` và `answer_smoke_v2.summary.json`.
+## Chưa có / cần làm
 
-- **7/7 output hợp lệ schema** (tất cả attempt 1; retry chưa kích hoạt).
-- **6/7 verdict khớp gold** (chỉ Q018 wrong).
-- Nội dung đúng hoàn toàn (chấm thủ công, bước đầu): **Q001, Q003, Q005, Q008, Q013 (5/7)**;
-  - Q006 sai: gộp TROY-IT 5.5 và EET-AU 6.5 thành "cả hai 6.5".
-  - Q018 sai: trả `contradicted`/"Không"; gold `entailed` (có ưu tiên nếu đăng ký).
-- **Citation precision trung bình: 0.643** (per-question: Q001 1.0; Q003 0.5; Q005 1.0; Q006 0.5; Q008 0.5; Q013 0.0; Q018 1.0).
-  - Q013 trả lời "Không" đúng nhưng cite E2 (chỉ là điều kiện chung) thay vì E1 (đoạn loại trừ FL1–FL4).
-  - Q003/Q006/Q008 cite thêm một evidence không chứa câu trả lời.
-- **Grounding warnings = 0**: numeric check không bắt được các lỗi Q006/Q013/Q018; cần verifier ngữ nghĩa/citation mạnh hơn.
-- Thời gian: câu đầu 12.3 giây, các câu sau ~3.5–5.2 giây/câu trên RTX 3050 4 GB.
+- Benchmark mới có **33/100 câu curated**; expansion lên 100 cần annotation và review chéo, chưa nên sinh hàng loạt không kiểm chứng.
+- Semantic verifier chưa ổn định; nên thử 7B/API hoặc NLI.
+- Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
+- Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
+- Văn bản Bộ GD&ĐT chưa có trong corpus; mới có văn bản HUST.
+- Human eval, báo cáo tiếng Anh, demo UI.
 
-## Chưa có
+## Việc tiếp theo
 
-- Dense embedding baseline, hybrid, reranker, NLI/rule verifier, semantic citation verifier.
-- Văn bản Bộ GD&ĐT trong corpus (mới có văn bản HUST).
-- 100+ câu benchmark, dual annotation, human eval.
-- README/report bản tiếng Anh, demo UI.
-
-## Ba việc tiếp theo
-
-1. Sửa lỗi đọc bảng hai giá trị (Q006) và câu hỏi có/không (Q018): thử prompt kèm ví dụ, hoặc dùng model mạnh hơn (7B/API).
-2. Citation verifier: kiểm tra E được cite có thực sự chứa nội dung trả lời, không chỉ numeric check; Q013 là ca thử.
-3. Mở rộng benchmark lên 100 câu + kiểm tra chéo, rồi dựng dense/hybrid baseline.
+1. Mở rộng benchmark lên 100 câu bằng quy trình annotation (không tự động hóa nhãn); thêm 30–50 câu đã review trước.
+2. Thử semantic verifier với `qwen2.5:7b` hoặc API; soạn lại prompt verifier để không trả doc_id thay E id.
+3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

@@ -34,3 +34,9 @@ def test_grounding_ignores_unused_result():
     ]
     warnings = check_grounding(_answer(evidence_ids=["E2"]), results)
     assert warnings == []
+
+
+def test_grounding_ignores_year_context():
+    results = [{"text": "Chỉ tiêu dự kiến: 9.500 sinh viên"}]
+    warnings = check_grounding(_answer(answer="Năm 2027 có 9.500 sinh viên"), results)
+    assert warnings == []

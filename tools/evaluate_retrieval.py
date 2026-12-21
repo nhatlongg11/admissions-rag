@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from admissions_rag.ingest import normalize_text  # noqa: E402
 from admissions_rag.retrieve import BM25Retriever  # noqa: E402
+from admissions_rag.dense import DenseRetriever, HybridRetriever  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -25,11 +26,17 @@ def main() -> None:
     parser.add_argument("--top-k", type=int, default=5)
     parser.add_argument("--filter-year", action="store_true", default=True)
     parser.add_argument("--no-filter-year", dest="filter_year", action="store_false")
+    parser.add_argument("--retriever", choices=["bm25", "dense", "hybrid"], default="bm25")
     parser.add_argument("--out", default=str(ROOT / "eval" / "results" / "retrieval_seed_v0.json"))
     args = parser.parse_args()
 
     questions = [json.loads(line) for line in Path(args.questions).read_text(encoding="utf-8").splitlines() if line.strip()]
-    retriever = BM25Retriever()
+    if args.retriever == "bm25":
+        retriever = BM25Retriever()
+    elif args.retriever == "dense":
+        retriever = DenseRetriever()
+    else:
+        retriever = HybridRetriever()
     rows = []
     for q in questions:
         evidence = q.get("gold_evidence") or []
@@ -82,7 +89,7 @@ def main() -> None:
         d["page_hits"] += int(r["page_hit@k"])
         d["quote_hits"] += int(r["quote_hit@k"])
     summary = {
-        "config": {"top_k": args.top_k, "year_filter": args.filter_year, "retriever": "BM25Okapi"},
+        "config": {"top_k": args.top_k, "year_filter": args.filter_year, "retriever": args.retriever},
         "n_questions": n,
         "skipped_without_evidence": [r["id"] for r in rows if r.get("skipped")],
         "page_hit@k": page_hits / n if n else 0.0,
