@@ -5,7 +5,7 @@
 - **Trường:** Đại học Bách khoa Hà Nội (HUST), mã cơ sở đào tạo BKA.
 - **Năm tuyển sinh:** 2025, 2026, 2027 (2027 là phương án **dự kiến**, chưa phải quyết định cuối).
 - **Tài liệu tải về:** 6 PDF chính thức; **5 tài liệu được index trong v0**.
-- **Quy mô v0:** 306 chunks; 50 câu hỏi seed v1 (49 câu có gold evidence + 1 câu `insufficient`).
+- **Quy mô v0:** 306 chunks; 100 câu hỏi seed v2 (99 câu có gold evidence + 1 câu `insufficient`).
 - **Ngày chốt:** 20/12/2026.
 
 ## 2. Danh mục tài liệu

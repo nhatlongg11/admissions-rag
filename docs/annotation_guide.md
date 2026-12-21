@@ -10,7 +10,7 @@
 
 Quy ước cho câu hỏi dạng có/không: `entailed` nếu câu trả lời đúng là **có**; `contradicted` nếu câu trả lời đúng là **không**;
 `insufficient` nếu không đủ dữ kiện. Với câu hỏi mở: `entailed` nếu bằng chứng trả lời trực tiếp; `insufficient` nếu không.
-Bộ 50 câu seed hiện tại là v1 do một người viết; cần người thứ hai kiểm tra trước khi dùng làm benchmark chính thức.
+Bộ 100 câu seed hiện tại là v2 do một người viết; cần người thứ hai kiểm tra trước khi dùng làm benchmark chính thức.
 
 ## 2. Evidence
 
