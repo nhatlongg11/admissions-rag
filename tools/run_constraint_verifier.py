@@ -28,8 +28,8 @@ def _answer_contained(a: str | None, b: str | None) -> bool:
     return bool(na and nb and (na in nb or nb in na))
 
 
-def load_questions() -> dict[str, dict]:
-    path = ROOT / "eval" / "questions.jsonl"
+def load_questions(path: Path | None = None) -> dict[str, dict]:
+    path = path or (ROOT / "eval" / "questions.jsonl")
     return {
         row["id"]: row
         for row in (json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip())
@@ -47,12 +47,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Run Constraint-Aware Verifier v1 over 7B predictions")
     parser.add_argument("--ids", default="", help="Comma-separated IDs; empty = all 100")
     parser.add_argument("--base", default=str(ROOT / "eval" / "results" / "answer_full_100_seed_v2_qwen2.5-7b.jsonl"))
+    parser.add_argument("--questions", default=str(ROOT / "eval" / "questions.jsonl"))
     parser.add_argument("--out", default=str(ROOT / "eval" / "results" / "verifier_v1_qwen2.5-7b.jsonl"))
     parser.add_argument("--top-k", type=int, default=5)
     parser.add_argument("--model", default="qwen2.5:7b")
     args = parser.parse_args()
 
-    questions = load_questions()
+    questions = load_questions(Path(args.questions))
     base = load_predictions(Path(args.base))
     ids = [x.strip() for x in args.ids.split(",") if x.strip()] or sorted(questions)
     out_path = Path(args.out)

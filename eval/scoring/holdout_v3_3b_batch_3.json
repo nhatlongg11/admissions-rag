@@ -1,0 +1,165 @@
+[
+  {
+    "id": "H051",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng khoảng 70-80 tỷ đồng làm quỹ học bổng KKHT; thông tin bổ sung phù hợp."
+  },
+  {
+    "id": "H052",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng 3 mô hình, thời gian đào tạo (4 năm; 5,5 năm) và các văn bằng Cử nhân/Kỹ sư/Thạc sĩ tương ứng."
+  },
+  {
+    "id": "H053",
+    "answer_correct": "partial",
+    "error_types": [
+      "incomplete"
+    ],
+    "reason": "Chỉ trả lời 'Không', thiếu lý do: FL2 là chương trình song bằng hợp tác với ĐH Plymouth Marjon – Anh, không do Troy cấp bằng."
+  },
+  {
+    "id": "H054",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng học phí 51 triệu đồng/năm học."
+  },
+  {
+    "id": "H055",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mức 26-30 triệu đồng/học kỳ và hai chương trình TROY-BA, TROY-IT có 3 học kỳ/năm."
+  },
+  {
+    "id": "H056",
+    "answer_correct": "partial",
+    "error_types": [
+      "incomplete"
+    ],
+    "reason": "Liệt kê đúng các nhóm chính nhưng thiếu chương trình có chuẩn ngoại ngữ khác (Anh, Đức, Nhật)."
+  },
+  {
+    "id": "H057",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng thời điểm tuyển chọn sau khi trúng tuyển/nhập học và nơi đăng tải điều kiện trên website."
+  },
+  {
+    "id": "H058",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng khoảng 5-7 tỷ đồng."
+  },
+  {
+    "id": "H059",
+    "answer_correct": "partial",
+    "error_types": [
+      "incomplete"
+    ],
+    "reason": "Chỉ trả lời 'Không', thiếu lý do: học bổng được xét theo học kỳ với 2 mức 50% và 100% học phí."
+  },
+  {
+    "id": "H060",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng đối tượng sinh viên có hoàn cảnh kinh tế đặc biệt khó khăn, có ý chí vươn lên."
+  },
+  {
+    "id": "H061",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng trị giá 5 triệu đồng cho mỗi ĐATN."
+  },
+  {
+    "id": "H062",
+    "answer_correct": "partial",
+    "error_types": [
+      "incomplete"
+    ],
+    "reason": "Nêu đúng 3 mức và loại giỏi bằng 1,2 lần loại khá nhưng thiếu loại xuất sắc bằng 1,5 lần loại khá."
+  },
+  {
+    "id": "H063",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng tối đa 30 triệu đồng/sinh viên và kinh phí năm 2024 là 5 tỷ đồng."
+  },
+  {
+    "id": "H064",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng học phí ELITECH 35-45 triệu đồng/năm và IT-E10, EM-E14 là 64-67 triệu đồng/năm."
+  },
+  {
+    "id": "H065",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng học phí chương trình chuẩn 28-35 triệu đồng/năm học."
+  },
+  {
+    "id": "H066",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng lệ phí 20.000 đồng mỗi nguyện vọng."
+  },
+  {
+    "id": "H067",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mã cơ sở đào tạo BKA."
+  },
+  {
+    "id": "H068",
+    "answer_correct": "incorrect",
+    "error_types": [
+      "abstention_error",
+      "wrong_verdict"
+    ],
+    "reason": "Trả lời 'Không rõ' trong khi bằng chứng khẳng định 'Không' (học phí có thể điều chỉnh, tăng không quá 10%/năm); verdict insufficient sai."
+  },
+  {
+    "id": "H069",
+    "answer_correct": "incorrect",
+    "error_types": [
+      "off_topic"
+    ],
+    "reason": "Trả lời thời điểm công bố thông báo trúng tuyển (20/08/2025), không trả lời thời điểm thông báo ngưỡng điểm (sau khi có điểm thi tốt nghiệp THPT 2025)."
+  },
+  {
+    "id": "H070",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng thời điểm cuối năm thứ 3, tùy điều kiện cho phép."
+  },
+  {
+    "id": "H071",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng cổng ts-hn.hust.edu.vn và nơi nộp trực tiếp Ban Tuyển sinh – Hướng nghiệp."
+  },
+  {
+    "id": "H072",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mốc trước 17 giờ ngày 20/08/2025."
+  },
+  {
+    "id": "H073",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hai địa chỉ tsa.hust.edu.vn và thisinh.thitotnghiepthpt.edu.vn."
+  },
+  {
+    "id": "H074",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng Quyết định 5919/QĐ-ĐHBK ngày 10/6/2025; thông tin bổ sung về người ký phù hợp."
+  },
+  {
+    "id": "H075",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng Giám đốc đại học quyết định việc tiếp nhận dựa trên hồ sơ thí sinh."
+  }
+]

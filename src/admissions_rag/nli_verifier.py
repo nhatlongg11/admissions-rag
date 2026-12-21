@@ -114,8 +114,12 @@ def verify_candidate_v2(
     alt_prediction: dict[str, Any],
     evidence: list[dict[str, Any]],
     scorer: NLIScorer | None,
+    use_nli: bool = True,
 ) -> dict[str, Any]:
-    """Select the better-supported of a 7B base and 3B alternative candidate."""
+    """Select the better-supported of a 7B base and 3B alternative candidate.
+
+    With use_nli=False this is the deterministic-constraint-only ablation.
+    """
     constraints = extract_question_constraints(question, year)
     evidence_texts = [str(item.get("text", "")) for item in evidence]
     base = parse_answer(base_prediction)
@@ -160,35 +164,46 @@ def verify_candidate_v2(
         # and semantically supported by evidence according to NLI.
         if alt_is_supported():
             diagnostics["alt_numbers_grounded"] = True
-            diagnostics["nli_alt"] = round(support(alt), 4)
-            # Also check the base candidate: an abstention whose own text is
-            # already strongly supported (e.g. Q098) must not be replaced merely
-            # because the alternative also has high support.
-            if base is not None and base.verdict == "insufficient":
-                diagnostics["nli_base"] = round(support(base), 4)
-                accept_rescue = (
-                    diagnostics["nli_alt"] >= RESCUE_NLI_MIN
-                    and diagnostics["nli_alt"] >= diagnostics["nli_base"] + RESCUE_NLI_MARGIN
-                )
-            else:
-                accept_rescue = diagnostics["nli_alt"] >= RESCUE_NLI_MIN
-            if accept_rescue:
+            if not use_nli:
                 final = alt
                 source = "3b"
-                diagnostics["trigger"] = "false_abstention_rescue"
+                diagnostics["trigger"] = "deterministic_false_abstention_rescue"
+            else:
+                diagnostics["nli_alt"] = round(support(alt), 4)
+                # Also check the base candidate: an abstention whose own text is
+                # already strongly supported (e.g. Q098) must not be replaced merely
+                # because the alternative also has high support.
+                if base is not None and base.verdict == "insufficient":
+                    diagnostics["nli_base"] = round(support(base), 4)
+                    accept_rescue = (
+                        diagnostics["nli_alt"] >= RESCUE_NLI_MIN
+                        and diagnostics["nli_alt"] >= diagnostics["nli_base"] + RESCUE_NLI_MARGIN
+                    )
+                else:
+                    accept_rescue = diagnostics["nli_alt"] >= RESCUE_NLI_MIN
+                if accept_rescue:
+                    final = alt
+                    source = "3b"
+                    diagnostics["trigger"] = "false_abstention_rescue"
     elif base is not None and constraints.get("is_yes_no") is False and dangling_answer(base.answer):
         # Completeness constraint: a base answer that ends in a dangling list
         # connector is incomplete; prefer the alternative only when NLI supports
         # it at least as well as the base answer.
         if alt_is_supported():
-            nli_base = support(base)
-            nli_alt = support(alt)
-            diagnostics["nli_base"] = round(nli_base, 4)
-            diagnostics["nli_alt"] = round(nli_alt, 4)
-            if nli_alt >= nli_base:
+            if use_nli:
+                nli_base = support(base)
+                nli_alt = support(alt)
+                diagnostics["nli_base"] = round(nli_base, 4)
+                diagnostics["nli_alt"] = round(nli_alt, 4)
+                accept_dangling = nli_alt >= nli_base
+            else:
+                accept_dangling = True
+            if accept_dangling:
                 final = alt
                 source = "3b"
-                diagnostics["trigger"] = "dangling_list_completion"
+                diagnostics["trigger"] = (
+                    "dangling_list_completion" if use_nli else "deterministic_dangling_list_completion"
+                )
 
     if final is not None and constraints.get("is_yes_no") and final.verdict == "entailed":
         normalized = (final.answer or "").strip().lower()

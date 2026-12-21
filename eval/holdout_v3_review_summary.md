@@ -73,6 +73,7 @@ Post-fix distribution: lookup 27, condition 25, numeric 25, negation 13, version
 - No `insufficient`-gold item is included in this 100-item set. It tests false abstention on answerable questions, but true abstention recall must be checked on seed-v2 Q026 or a separately authored missing-info subset.
 - `HUST-2026-CAPNHAT` remains unindexed; 2026 facts were checked against indexed TTTS/QC/XTTN.
 - Next: run clean ablations on held-out seed v3 (3B, 7B, v1, deterministic-only, v2/NLI); do not tune thresholds on this set.
+- **Clean ablation completed (4 conditions: 3B, 7B, deterministic-only, v2/NLI):** 7B strict 76; deterministic-only 80 (+4); v2 78 (+2). NLI gate did not beat deterministic-only on held-out. Full report: `eval/results/heldout_v3_ablation.report.md`; v1 was not rerun on held-out.
 
 ## Authoring/review artifacts
 

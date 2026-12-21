@@ -19,8 +19,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 DEFAULT_IDS = ["Q001", "Q003", "Q005", "Q006", "Q008", "Q013", "Q018"]
 
 
-def load_questions() -> dict[str, dict]:
-    path = ROOT / "eval" / "questions.jsonl"
+def load_questions(path: Path | None = None) -> dict[str, dict]:
+    path = path or (ROOT / "eval" / "questions.jsonl")
     return {
         row["id"]: row
         for row in (json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
@@ -43,7 +43,8 @@ def gold_sentences(q: dict) -> list[tuple[str, str]]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run answer-level smoke evaluation and save JSONL results")
-    parser.add_argument("--ids", default=",".join(DEFAULT_IDS), help="Danh sách ID cách nhau bởi dấu phẩy")
+    parser.add_argument("--ids", default="", help="Danh sách ID cách nhau bởi dấu phẩy; bỏ trống = smoke IDs hoặc toàn bộ khi dùng --questions")
+    parser.add_argument("--questions", default="", help="Đường dẫn question JSONL (mặc định eval/questions.jsonl)")
     parser.add_argument("--top-k", type=int, default=3)
     parser.add_argument("--retriever", choices=["bm25", "dense", "hybrid"], default="bm25")
     parser.add_argument("--model", default=DEFAULT_MODEL)
@@ -52,7 +53,14 @@ def main() -> None:
     parser.add_argument("--out", default=str(ROOT / "eval" / "results" / "answer_smoke_v1.jsonl"))
     args = parser.parse_args()
 
-    questions = load_questions()
+    questions_path = Path(args.questions) if args.questions else (ROOT / "eval" / "questions.jsonl")
+    questions = load_questions(questions_path)
+    if args.ids:
+        ids = [x.strip() for x in args.ids.split(",") if x.strip()]
+    elif args.questions:
+        ids = sorted(questions)
+    else:
+        ids = DEFAULT_IDS
     if args.retriever == "bm25":
         retriever = BM25Retriever()
     elif args.retriever == "dense":
@@ -64,7 +72,7 @@ def main() -> None:
     rows = []
     summary = {"n": 0, "valid": 0, "verdict_match_gold": 0, "errors": 0}
     with out_path.open("w", encoding="utf-8") as f:
-        for qid in [x.strip() for x in args.ids.split(",") if x.strip()]:
+        for qid in [x.strip() for x in ids if x.strip()]:
             if qid not in questions:
                 print(f"[skip] không tìm thấy {qid}")
                 continue

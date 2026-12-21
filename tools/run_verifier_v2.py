@@ -22,27 +22,35 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Run verifier v2 (constraints + NLI candidate verification)")
     parser.add_argument("--base", default=str(ROOT / "eval" / "results" / "answer_full_100_seed_v2_qwen2.5-7b.jsonl"))
     parser.add_argument("--alt", default=str(ROOT / "eval" / "results" / "answer_full_100_seed_v2_qwen2.5-3b.jsonl"))
+    parser.add_argument("--questions", default=str(ROOT / "eval" / "questions.jsonl"))
     parser.add_argument("--out", default=str(ROOT / "eval" / "results" / "verifier_v2_final.jsonl"))
     parser.add_argument("--summary", default=str(ROOT / "eval" / "results" / "verifier_v2.summary.json"))
     parser.add_argument("--top-k", type=int, default=5)
     parser.add_argument("--ids", default="")
     parser.add_argument("--nli-model", default=None)
     parser.add_argument("--device", default=None)
+    parser.add_argument("--deterministic", action="store_true", help="Disable NLI; use deterministic constraints only")
     args = parser.parse_args()
 
-    questions = {r["id"]: r for r in load_jsonl(ROOT / "eval" / "questions.jsonl")}
+    questions = {r["id"]: r for r in load_jsonl(Path(args.questions))}
     base = {r["id"]: r for r in load_jsonl(Path(args.base))}
     alt = {r["id"]: r for r in load_jsonl(Path(args.alt))}
     ids = [x.strip() for x in args.ids.split(",") if x.strip()] or sorted(questions)
     retriever = BM25Retriever()
 
     t_load = time.perf_counter()
-    if args.nli_model:
+    if args.deterministic:
+        scorer = None
+        load_s = 0.0
+        print("NLI disabled (deterministic-only mode)", flush=True)
+    elif args.nli_model:
         scorer = NLIScorer(model_id=args.nli_model, device=args.device)
+        load_s = time.perf_counter() - t_load
+        print(f"NLI model loaded on {scorer.device} in {load_s:.1f}s", flush=True)
     else:
         scorer = NLIScorer(device=args.device)
-    load_s = time.perf_counter() - t_load
-    print(f"NLI model loaded on {scorer.device} in {load_s:.1f}s", flush=True)
+        load_s = time.perf_counter() - t_load
+        print(f"NLI model loaded on {scorer.device} in {load_s:.1f}s", flush=True)
 
     rows = []
     timings = []
@@ -57,6 +65,7 @@ def main() -> None:
             alt[qid],
             evidence,
             scorer,
+            use_nli=not args.deterministic,
         )
         elapsed = time.perf_counter() - t0
         timings.append(elapsed)
@@ -86,8 +95,8 @@ def main() -> None:
     out.write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n", encoding="utf-8")
     summary = {
         "n": len(rows),
-        "nli_model": scorer.model_id,
-        "nli_device": scorer.device,
+        "nli_model": scorer.model_id if scorer is not None else None,
+        "nli_device": scorer.device if scorer is not None else None,
         "nli_model_load_s": round(load_s, 2),
         "source_counts": dict(Counter(r["source"] for r in rows)),
         "trigger_counts": dict(

@@ -110,10 +110,18 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Hạn chế: held-out chưa có câu `insufficient`; 2027 chỉ 5 câu; cross-year counterparts là cố ý; `HUST-2026-CAPNHAT` vẫn chưa index.
 - Chi tiết: `eval/holdout_v3_review_summary.md`; review reports `eval/reviews/holdout_v3_review_1..4.md`.
 
+## Held-out seed v3 — clean ablation (100 câu)
+
+- Chạy đúng config: prompt v3, BM25 top_k=5, lọc năm; 3B/7B sinh câu trả lời mới; 4 AI scorer cho mỗi model; deterministic/NLI chỉ chọn giữa candidate 3B/7B đã sinh, không viết lại answer.
+- Kết quả: 3B strict 59 (answer correct 59, verdict 85, citation 0.6216); 7B strict 76 (answer correct 77, verdict 89, citation 0.678); **deterministic-only strict 80 (+4 so với 7B, 0 regression)**; **v2/NLI strict 78 (+2, 0 regression)**. V2 citation 0.6667.
+- Strict fixed deterministic: H040, H063, H090, H093; v2: H040, H090. NLI bị loại ở H063/H093 do ngưỡng NLI cố định từ seed v2; kết luận NLI gate không generalize tốt hơn deterministic-only trên held-out.
+- Human review note H098 đã kiểm tra; v1 chưa rerun trên held-out (cần sinh/scoring answer mới).
+- Chi tiết: `eval/results/heldout_v3_ablation.report.md`; `heldout_v3_ablation.summary.json`; raw predictions `answer_holdout_v3_qwen2.5-3b/7b.jsonl`; scoring `answer_scoring_holdout_v3_3b/7b.jsonl`.
+
 ## Chưa có / cần làm
 
 - Đã có **100 câu seed v2** (Q001–Q100, human review 100/100) và **100 câu held-out seed v3** (H001–H100, AI review 100%, human spot-check 30/30 OK).
-- Verifier v2 (deterministic/NLI) đã cải thiện +4 strict nhưng vẫn chưa đạt 85; citation precision giảm.
+- Verifier v2/NLI trên held-out chỉ +2 strict, thua deterministic-only (+4); citation precision giảm nhẹ; cần thiết kế lại verifier.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
 - Human spot-check độc lập của answer scoring chưa có; hiện mới lead-agent spot-check các ca bất đồng/high-impact.
@@ -122,6 +130,6 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Việc tiếp theo
 
-1. Chạy ablation sạch trên held-out seed v3: 3B, 7B, v1, constraint-only, v2/NLI; báo cáo strict/answer/verdict/citation/abstention.
+1. Thiết kế verifier v3 / bỏ NLI gate: deterministic-only đang thắng trên held-out (80 vs 78); không tune threshold trên held-out. Thử v1 generic + scoring changed answers, hoặc chỉ giữ deterministic candidate selection.
 2. Sau held-out: cải thiện citation selection cho v2 (đang giảm precision) và xử lý Q036/Q065/Q079; giữ 7B mạnh ở câu có/không.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

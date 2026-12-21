@@ -1,0 +1,152 @@
+[
+  {
+    "id": "H001",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng ngày đề phương án tuyển sinh 2027: 01/12/2026."
+  },
+  {
+    "id": "H002",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Sai quyết định: nêu 2797/QĐ-ĐHBK ngày 11/3/2026 thay vì 3030/QĐ-ĐHBK ngày 17/03/2026."
+  },
+  {
+    "id": "H003",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Không nêu tên chương trình ME-GU-Cơ khí Chế tạo máy-Griffith (Úc), chỉ nói chung về điều kiện xét tuyển thẳng."
+  },
+  {
+    "id": "H004",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Khớp đáp án: điểm A quy đổi thành 9, điểm B quy đổi thành 8."
+  },
+  {
+    "id": "H005",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Không đưa ra mức điểm thưởng 48 cho IELTS 6.0, chỉ mô tả chung về quy định xét tuyển tài năng."
+  },
+  {
+    "id": "H006",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Không nêu công thức XTTN = (ACT + ĐTNN)*100/37,8, chỉ trả lời chung chung."
+  },
+  {
+    "id": "H007",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Không nêu 20 điểm cho thành tích học hệ chuyên, lạc sang quy định khác về minh chứng."
+  },
+  {
+    "id": "H008",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng Đề án đào tạo nguồn nhân lực công nghệ cao 2025-2035, định hướng 2045, do Thủ tướng Chính phủ phê duyệt."
+  },
+  {
+    "id": "H009",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Khẳng định đúng sinh viên chương trình tích hợp Cử nhân - Thạc sĩ thuộc đối tượng xét/cấp học bổng STEM."
+  },
+  {
+    "id": "H010",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hai cách sử dụng (quy đổi thành điểm tiếng Anh và cộng điểm thưởng SAT/TSA); chỉ thiếu liệt kê tổ hợp A01, D01, D07."
+  },
+  {
+    "id": "H011",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng các môn Toán, Lý, Hóa, Sinh, Tin, Ngoại ngữ và việc xét tuyển thẳng vào ngành phù hợp."
+  },
+  {
+    "id": "H012",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng nguyên tắc ưu tiên thí sinh đoạt giải cao."
+  },
+  {
+    "id": "H013",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hiệu lực kể từ ngày ký Quyết định ban hành."
+  },
+  {
+    "id": "H014",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Sai quyết định: nêu 5730/QĐ-ĐHBK ngày 05/6/2025 thay vì 2466/QĐ-ĐHBK ngày 03/3/2026."
+  },
+  {
+    "id": "H015",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng Giám đốc Đại học có thẩm quyền điều chỉnh; thiếu điều kiện không trái quy định pháp luật."
+  },
+  {
+    "id": "H016",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Đưa điều kiện tuyển sinh ĐHCQ (tốt nghiệp THPT, ngưỡng điểm...) thay vì điều kiện chung của ĐTTX (đang làm việc, đủ sức khỏe, không bị tạm giữ...)."
+  },
+  {
+    "id": "H017",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng địa chỉ https://ts-hn.hust.edu.vn/."
+  },
+  {
+    "id": "H018",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Nêu danh sách đơn vị chủ trì/cấp thay vì điều kiện giấy được cấp cho học sinh thuộc quản lý của đơn vị chủ trì tổ chức kỳ thi."
+  },
+  {
+    "id": "H019",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng thủ tục nhập học và minh chứng hoàn thành nhiệm vụ hoặc điều trị hồi phục."
+  },
+  {
+    "id": "H020",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng phương thức xét tuyển dựa trên hồ sơ học tập và chứng chỉ ngoại ngữ/chuyên môn."
+  },
+  {
+    "id": "H021",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng không được tham gia văn bằng hai chính quy (thiếu lý do chỉ thí sinh chính quy mới được dự tuyển)."
+  },
+  {
+    "id": "H022",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng tiêu chí phụ là thời gian đăng ký trên hệ thống xét tuyển trực tuyến."
+  },
+  {
+    "id": "H023",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Chỉ nêu 2/3 phương thức, thiếu phương thức XTTN."
+  },
+  {
+    "id": "H024",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng không thể chỉnh sửa sau hạn (thiếu lý do hệ thống đóng)."
+  },
+  {
+    "id": "H025",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng việc dùng điểm diện 1.3 xét tuyển vào tất cả ngành đã đăng ký."
+  }
+]

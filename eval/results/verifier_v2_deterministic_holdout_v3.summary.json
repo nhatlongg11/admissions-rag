@@ -1,0 +1,21 @@
+{
+  "n": 100,
+  "nli_model": null,
+  "nli_device": null,
+  "nli_model_load_s": 0.0,
+  "source_counts": {
+    "7b": 90,
+    "7b+polarity": 2,
+    "3b": 8
+  },
+  "trigger_counts": {
+    "none": 90,
+    "polarity": 2,
+    "deterministic_false_abstention_rescue": 7,
+    "deterministic_dangling_list_completion": 1
+  },
+  "valid_json": 100,
+  "mean_elapsed_s": 0.026,
+  "max_elapsed_s": 0.079,
+  "nli_calls": 0
+}

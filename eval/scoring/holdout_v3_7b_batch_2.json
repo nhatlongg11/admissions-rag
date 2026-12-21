@@ -1,0 +1,152 @@
+[
+  {
+    "id": "H026",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng yêu cầu văn bằng phải được Cục Quản lý chất lượng, Bộ GDĐT xác nhận theo quy định hiện hành."
+  },
+  {
+    "id": "H027",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Khẳng định đúng thí sinh đã trúng tuyển nguyện vọng trước không được xét tiếp nguyện vọng sau."
+  },
+  {
+    "id": "H028",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đủ hai hệ quả: buộc thôi học và cấm dự tuyển vào ĐHBK Hà Nội trong 2 năm tiếp theo."
+  },
+  {
+    "id": "H029",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Liệt kê đủ ba nơi tiếp nhận: Hội đồng tuyển sinh, Ban Thanh tra nhân dân, Ban Pháp chế, Kiểm tra và Kiểm toán nội bộ."
+  },
+  {
+    "id": "H030",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mục đích xét tuyển chung thí sinh có điểm XTTN với thí sinh dùng kết quả ĐGTD, tốt nghiệp THPT."
+  },
+  {
+    "id": "H031",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng thang điểm 10 hoặc quy đổi về thang điểm 10, kèm hệ số môn chính và điểm ưu tiên đối tượng, khu vực."
+  },
+  {
+    "id": "H032",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hiệu lực kể từ ngày ký Quyết định ban hành."
+  },
+  {
+    "id": "H033",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng các quy định trước đây hết hiệu lực từ ngày ban hành quy định XTTN năm 2026."
+  },
+  {
+    "id": "H034",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng 01 thư động lực (tự giới thiệu) bằng tiếng Anh."
+  },
+  {
+    "id": "H035",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng từ 03 đến 05 thành viên là giảng viên hoặc cán bộ có trình độ tiến sĩ."
+  },
+  {
+    "id": "H036",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng thời lượng tối đa 15 phút."
+  },
+  {
+    "id": "H037",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng việc Hội đồng XTTN loại hồ sơ đăng ký xét tuyển của thí sinh."
+  },
+  {
+    "id": "H038",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng hủy bỏ kết quả xét tuyển đã công bố và xử lý theo pháp luật, quy chế của Bộ GDĐT và ĐHBK Hà Nội."
+  },
+  {
+    "id": "H039",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng Lãnh đạo Hội đồng XTTN tổ chức đối thoại với Tiểu ban phỏng vấn."
+  },
+  {
+    "id": "H040",
+    "answer_correct": "correct",
+    "error_types": ["wrong_verdict"],
+    "reason": "Nội dung đúng ý phủ định (không kiểm tra kiến thức học tập) nhưng gán nhãn entailed thay vì contradicted."
+  },
+  {
+    "id": "H041",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng Hội đồng XTTN không chấp nhận thông tin bổ sung sau ngày hết hạn đăng ký."
+  },
+  {
+    "id": "H042",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng thí sinh phỏng vấn Không đạt không được cấp điểm XTTN; thiếu chi tiết hồ sơ bị loại không làm sai câu trả lời."
+  },
+  {
+    "id": "H043",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đủ 01 thư động lực và 02 thư giới thiệu của 02 giáo viên THPT, bằng tiếng Việt hoặc tiếng Anh."
+  },
+  {
+    "id": "H044",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic", "wrong_verdict"],
+    "reason": "Chép đoạn điều kiện đạt giải xét tuyển thẳng, không trả lời về IT1 cũng không nêu việc loại trừ IT1, IT2...; nhãn entailed sai so với contradicted."
+  },
+  {
+    "id": "H045",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng đăng ký trực tuyến trên Hệ thống đăng ký xét tuyển tài năng; thông tin cổng và thời hạn bổ sung thêm không làm sai bản chất."
+  },
+  {
+    "id": "H046",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "wrong_verdict"],
+    "reason": "Abstain sai vì bằng chứng nêu rõ hình thức trực tiếp hoặc trực tuyến qua mạng Internet; nhãn insufficient sai so với entailed."
+  },
+  {
+    "id": "H047",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Chỉ nêu điểm tối đa 20, thiếu cách xác định: trung bình cộng điểm các thành viên Tiểu ban, làm tròn 2 chữ số sau dấu phẩy."
+  },
+  {
+    "id": "H048",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng ngưỡng điểm hồ sơ năng lực tối thiểu 55 điểm."
+  },
+  {
+    "id": "H049",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng căn cứ thành tích, nguyện vọng và xét tuyển theo quy định chung của Bộ GDĐT."
+  },
+  {
+    "id": "H050",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng công bố trên tài khoản hệ thống XTTN và gửi lên hệ thống đăng ký nguyện vọng của Bộ GDĐT; thiếu chi tiết mục đích xét tuyển, lọc ảo không làm sai câu hỏi."
+  }
+]
