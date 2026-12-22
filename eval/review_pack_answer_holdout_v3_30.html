@@ -1,0 +1,1375 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chấm câu trả lời — Held-out seed v3 (30 thẻ)</title>
+  <style>
+    :root {
+      --bg:#f4f7fb; --card:#fff; --ink:#0f172a; --muted:#5b6779; --border:#dbe3ee;
+      --blue:#1d4ed8; --blue-soft:#eef4ff; --ok:#15803d; --ok-soft:#ecfdf3;
+      --fix:#b45309; --fix-soft:#fff7e8; --reject:#b91c1c; --reject-soft:#fef2f2;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    button, input, select, textarea { font: inherit; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+    header.top { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.97); border-bottom:1px solid var(--border); box-shadow: 0 2px 14px rgba(15,23,42,.05); backdrop-filter: blur(10px); }
+    .top-inner { padding-top: 14px; padding-bottom: 12px; }
+    .title-row { display:flex; gap: 16px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; }
+    h1 { font-size: 22px; line-height:1.25; margin: 0 0 4px; letter-spacing:-.015em; }
+    .sub { margin:0; color:var(--muted); font-size: 13px; }
+    .save-badge { font-size: 12px; color:var(--muted); background:#f8fafc; border:1px solid var(--border); border-radius: 999px; padding: 5px 10px; white-space:nowrap; }
+    .progress-line { display:flex; align-items:center; gap:12px; margin-top:12px; }
+    .bar { height: 8px; flex:1; background:#e6edf7; border-radius:999px; overflow:hidden; }
+    #progressFill { display:block; height:100%; width:0; background:linear-gradient(90deg, #2563eb, #16a34a); border-radius:999px; transition: width .15s ease; }
+    #progressText { font-size: 12px; color:var(--muted); white-space:nowrap; }
+    .toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:10px; }
+    .toolbar input[type=search] { flex: 1 1 260px; min-width: 190px; }
+    .toolbar input, .toolbar select, .btn, button { border:1px solid var(--border); background:#fff; color:var(--ink); border-radius:8px; padding:6px 10px; }
+    .toolbar input:focus, .toolbar select:focus, textarea:focus { outline:2px solid #bfdbfe; border-color:#60a5fa; }
+    .btn, button { cursor:pointer; font-size:13px; }
+    .btn:hover, button:hover { background:#f8fafc; }
+    button.primary { background:var(--blue); color:#fff; border-color:var(--blue); }
+    button.primary:hover { background:#1e40af; }
+    button.danger { color:var(--reject); border-color:#fecaca; }
+    button.danger:hover { background:var(--reject-soft); }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:8px; }
+    .filters label { font-size:12px; color:var(--muted); display:flex; gap:5px; align-items:center; }
+    .shot-count { font-size:12px; color:var(--muted); margin-left:auto; white-space:nowrap; }
+    main.wrap { padding-top: 18px; padding-bottom: 80px; }
+    .panel { background:#fff; border:1px solid var(--border); border-radius:14px; padding:16px 20px; margin-bottom:16px; box-shadow:0 2px 8px rgba(15,23,42,.03); }
+    .panel h2 { font-size:16px; margin:0 0 8px; }
+    .panel p, .panel li { font-size:13.5px; }
+    .panel ol { margin:6px 0 10px 20px; padding:0; }
+    .panel .toc { display:flex; flex-wrap:wrap; gap:12px; font-size:12.5px; }
+    .panel a { color:var(--blue); text-decoration:none; }
+    .panel a:hover { text-decoration:underline; }
+    .fixed-list { background:var(--blue-soft); border:1px solid #dbeafe; border-radius:10px; padding:9px 12px; font-size:13px; margin-top:10px; }
+    .q-card { background:var(--card); border:1px solid var(--border); border-left:5px solid #cbd5e1; border-radius:14px; padding:16px 18px 14px; margin:14px 0; box-shadow:0 2px 8px rgba(15,23,42,.03); }
+    .q-card[data-decision="ok"] { border-left-color: var(--ok); background: linear-gradient(90deg, var(--ok-soft), #fff 16px); }
+    .q-card[data-decision="fix"] { border-left-color: var(--fix); background: linear-gradient(90deg, var(--fix-soft), #fff 16px); }
+    .q-card[data-decision="reject"] { border-left-color: var(--reject); background: linear-gradient(90deg, var(--reject-soft), #fff 16px); }
+    .q-head { display:flex; flex-wrap:wrap; gap:7px; align-items:center; margin-bottom:8px; }
+    .qid { font-size:18px; font-weight:750; letter-spacing:.01em; margin-right:3px; }
+    .badge { font-size:11px; font-weight:650; border-radius:999px; padding:2px 8px; background:#f1f5f9; color:#475569; }
+    .badge.year { background:#eef2ff; color:#3730a3; }
+    .badge.type { background:#ecfeff; color:#0e7490; }
+    .badge.subtle { background:transparent; color:var(--muted); font-weight:500; }
+    .badge.label.entailed { background:var(--ok-soft); color:var(--ok); }
+    .badge.label.contradicted { background:var(--reject-soft); color:var(--reject); }
+    .badge.label.insufficient { background:#f1f5f9; color:#475569; }
+    .question { font-size:16px; font-weight:650; margin: 2px 0 9px; }
+    .gold { background:var(--blue-soft); border:1px solid #dbeafe; border-radius:10px; padding:9px 12px; font-size:13.5px; margin:6px 0 8px; }
+    .meta { color:var(--muted); font-size:12px; margin:4px 0 7px; }
+    .evidence { border-top:1px dashed var(--border); padding-top:9px; margin-top:9px; }
+    .ev-title { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.045em; color:var(--muted); margin-bottom:5px; }
+    .ev-list { display:flex; flex-direction:column; gap:7px; }
+    .ev { background:#fbfdff; border:1px solid #edf2f8; border-radius:9px; padding:8px 10px; font-size:12.6px; }
+    .ev-quote { margin-top:3px; color:#253044; }
+    .ev-src { margin-top:4px; color:#64748b; font-size:11px; word-break:break-all; }
+    .ev-empty { color:var(--muted); font-style:italic; }
+    .review-box { border-top:1px solid var(--border); padding-top:10px; margin-top:11px; }
+    .decisions { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+    .decision { display:inline-flex; align-items:center; gap:6px; font-size:13.5px; font-weight:650; cursor:pointer; user-select:none; }
+    .decision input { width:17px; height:17px; cursor:pointer; accent-color: var(--blue); }
+    .decision.ok { color:var(--ok); } .decision.fix { color:var(--fix); } .decision.reject { color:var(--reject); }
+    button.clear-one { margin-left:auto; font-size:11.5px; padding:3px 8px; color:var(--muted); border-color:#e2e8f0; }
+    textarea.notes { width:100%; margin-top:8px; min-height:44px; resize:vertical; border:1px solid var(--border); border-radius:9px; padding:8px 10px; color:var(--ink); background:#fff; }
+    .hidden { display:none !important; }
+    .empty { text-align:center; color:var(--muted); padding:40px 0; }
+    .end-note { color:var(--muted); font-size:12px; text-align:center; padding:10px 0 30px; }
+    @media (max-width: 700px) {
+      .wrap { padding-left:12px; padding-right:12px; }
+      h1 { font-size:19px; }
+      .q-card { padding:14px 14px 12px; }
+      .progress-line { align-items:flex-start; flex-direction:column; gap:6px; }
+      #progressText { white-space:normal; }
+      .shot-count { margin-left:0; }
+    }
+    @media print {
+      header.top .toolbar, .filters, .save-badge, .clear-one, .no-print { display:none !important; }
+      header.top { position:static; box-shadow:none; }
+      .wrap { max-width:none; padding:0; }
+      .q-card { break-inside:avoid; box-shadow:none; }
+      body { background:#fff; }
+    }
+  </style>
+  <style>
+    .candidate-answer { margin: 8px 0; padding: 10px 12px; background:#eef6ff; border-left:4px solid #2563eb; border-radius:6px; }
+    .evidence details summary { cursor: pointer; font-weight: 600; }
+    .evidence details .ev-list { margin-top: 8px; }
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="title-row">
+      <div>
+        <h1>Held-out seed v3 — chấm câu trả lời (30 thẻ)</h1>
+        <p class="sub">Constraint-Aware RAG cho quy chế tuyển sinh HUST · 30 thẻ chấm câu trả lời · model &amp; AI score bị ẩn · không tune lại verifier</p>
+      </div>
+      <div class="save-badge" id="saveBadge">Chưa có thay đổi</div>
+    </div>
+    <div class="progress-line">
+      <div class="bar"><span id="progressFill"></span></div>
+      <span id="progressText">Đã tick 0/100</span>
+    </div>
+    <div class="toolbar no-print">
+      <input id="search" type="search" placeholder="Tìm theo mã thẻ (S01…), câu hỏi, gold answer, câu trả lời...">
+      <select id="yearFilter" aria-label="Lọc theo năm">
+        <option value="">Tất cả năm</option>
+        <option value="2027">2027</option>
+        <option value="2026">2026</option>
+        <option value="2025">2025</option>
+      </select>
+      <select id="typeFilter" aria-label="Lọc theo loại câu hỏi">
+        <option value="">Tất cả loại</option>
+        <option value="lookup">lookup</option>
+        <option value="condition">condition</option>
+        <option value="version">version</option>
+        <option value="numeric">numeric</option>
+        <option value="negation">negation</option>
+        <option value="missing_info">missing_info</option>
+      </select>
+      <select id="decisionFilter" aria-label="Lọc theo quyết định">
+        <option value="">Tất cả trạng thái</option>
+        <option value="unreviewed">Chưa chấm</option>
+        <option value="ok">Đúng</option>
+        <option value="fix">Một phần</option>
+        <option value="reject">Sai</option>
+        <option value="noted">Có ghi chú</option>
+      </select>
+      <button type="button" class="primary" id="exportBtn">Tải JSON kết quả</button>
+      <label class="btn" for="importFile">Nạp JSON<input id="importFile" type="file" accept="application/json,.json" hidden></label>
+      <button type="button" id="printBtn">In / Lưu PDF</button>
+      <button type="button" class="danger" id="resetBtn">Xoá toàn bộ đánh dấu</button>
+    </div>
+    <div class="filters no-print">
+      <span class="shot-count" id="shownCount"></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel">
+    <h2>Hướng dẫn nhanh — chấm nội dung câu trả lời</h2>
+    <ol>
+      <li>Mỗi thẻ là một câu trả lời của model. <strong>Nhãn AI và model nguồn đã được ẩn</strong> để bạn chấm độc lập.</li>
+      <li>Đọc câu hỏi, gold answer và câu trả lời cần chấm; chọn <strong>Đúng</strong>, <strong>Một phần</strong> hoặc <strong>Sai</strong>.</li>
+      <li>Một số câu hỏi xuất hiện hai thẻ với hai câu trả lời khác nhau (bản trước/sau kiểm chứng) — hãy chấm độc lập từng thẻ.</li>
+      <li>Không cần chấm verdict label; chỉ chấm nội dung answer so với gold answer. Mở “Bằng chứng” khi cần đối chiếu quote.</li>
+      <li>Tiến độ lưu tự động trong trình duyệt; bấm <strong>Tải JSON kết quả</strong> để gửi lại.</li>
+    </ol>
+    <p><strong>Lưu ý:</strong> pack gồm 30 thẻ: tất cả câu verifier v3 thay đổi (gồm 8 cặp answer 7B/v3 và 2 câu chỉ đổi verdict), tất cả câu partial theo AI, và 8 câu random. Không mở file key chấm điểm trước khi chấm xong.</p>
+    <p class="meta" style="margin-top:10px">Gợi ý: dùng phần Ghi chú cho ca ranh giới (thiếu ý / thêm chi tiết sai / từ chối khi có đáp án).</p>
+    <div class="toc">
+      <a href="questions_holdout_v3.jsonl">questions_holdout_v3.jsonl</a>
+      <a href="heldout_v3_ablation.report.md">Ablation report</a>
+      <a href="verifier_v3_spec.md">Verifier v3 spec</a>
+      <a href="#card-S01">Đi tới S01</a>
+      <a href="#card-S30">Đi tới S30</a>
+    </div>
+  </section>
+
+  <div id="cards">
+<article class="q-card" id="card-S01" data-id="S01" data-year="2026" data-type="numeric" data-decision="">
+      <div class="q-head">
+        <span class="qid">S01</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">numeric</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, mức học phí trung bình năm học 2026-2027 của chương trình Khoa học Dữ liệu và Trí tuệ nhân tạo (chương trình Elitech) là khoảng bao nhiêu?</div>
+      <div class="gold"><strong>Gold answer:</strong> Khoảng 68 triệu đồng/năm.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Thông tin về mức học phí trung bình năm học 2026-2027 của chương trình Khoa học Dữ liệu và Trí tuệ nhân tạo (chương trình Elitech) không đủ trong các bằng chứng.</div>
+      <div class="meta">Năm: 2026 · Loại: numeric · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.20</div>
+              <div class="ev-quote">Đối với khóa nhập học năm 2026 (K71), học phí của năm học 2026- 2027 như sau:</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.22</div>
+              <div class="ev-quote">Bảng 4. Mức học phí các chương trình Elitech Đơn vị: triệu đồng/năm</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.22</div>
+              <div class="ev-quote">Khoa học Dữ liệu và Trí tuệ nhân tạo ~68</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S01">
+          <label class="decision ok"><input type="radio" name="d-S01" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S01" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S01" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S01" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S02" data-id="S02" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S02</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, sinh viên có thể xem xét lựa chọn và đăng ký chương trình đào tạo phù hợp vào thời điểm nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Vào cuối năm thứ 3, tùy theo điều kiện cho phép.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Sinh viên có thể xem xét lựa chọn và đăng ký chương trình phù hợp vào cuối năm thứ 3, tùy theo điều kiện cho phép.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.24</div>
+              <div class="ev-quote">Sinh viên có thể xem xét quyết định lựa chọn và đăng ký chương trình phù hợp vào cuối năm thứ 3, tùy theo điều kiện cho phép.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S02">
+          <label class="decision ok"><input type="radio" name="d-S02" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S02" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S02" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S02" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S03" data-id="S03" data-year="2026" data-type="condition" data-decision="">
+      <div class="q-head">
+        <span class="qid">S03</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">condition</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy chế tuyển sinh đại học năm 2026 của HUST, Hội đồng tuyển sinh quyết định mức ngưỡng giải tuyển thẳng ở các mã tuyển sinh có tính cạnh tranh cao theo nguyên tắc nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Theo nguyên tắc ưu tiên thí sinh đoạt giải cao.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Theo quy chế tuyển sinh đại học năm 2026 của HUST, Hội đồng tuyển sinh quyết định mức ngưỡng giải tuyển thẳng ở các mã tuyển sinh có tính cạnh tranh cao theo nguyên tắc ưu tiên thí sinh đoạt giải cao.</div>
+      <div class="meta">Năm: 2026 · Loại: condition · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-QC</strong> · p.9</div>
+              <div class="ev-quote">HĐTS quyết định mức ngưỡng giải tuyển thẳng ở các mã tuyển sinh có tính cạnh tranh cao theo nguyên tắc ưu tiên thí sinh đoạt giải cao;</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_05/4740_qd-dhbk-qcts.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S03">
+          <label class="decision ok"><input type="radio" name="d-S03" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S03" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S03" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S03" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S04" data-id="S04" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S04</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, tổ hợp K01 được sử dụng cho phạm vi mã tuyển sinh nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Được sử dụng cho tất cả các mã tuyển sinh.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Tổ hợp K01 được sử dụng cho mã tuyển sinh BKA</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.4</div>
+              <div class="ev-quote">Trong đó tổ hợp mới K01 bao gồm các môn: Toán, Ngữ văn, Lý/Hóa/Sinh/Tin. Trong đó Toán, Ngữ văn là 2 môn bắt buộc, kết hợp với 1 trong 4 môn Lý hoặc Hóa hoặc Sinh hoặc Tin sử dụng cho tất cả các mã tuyển sinh.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S04">
+          <label class="decision ok"><input type="radio" name="d-S04" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S04" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S04" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S04" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S05" data-id="S05" data-year="2025" data-type="numeric" data-decision="">
+      <div class="q-head">
+        <span class="qid">S05</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">numeric</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, học phí năm học 2025-2026 của các chương trình ELITECH là bao nhiêu, và riêng hai chương trình IT-E10, EM-E14 là bao nhiêu?</div>
+      <div class="gold"><strong>Gold answer:</strong> ELITECH: 35 đến 45 triệu đồng/năm học; riêng IT-E10 (Khoa học dữ liệu và Trí tuệ nhân tạo) và EM-E14 (Logistics và Quản lý chuỗi cung ứng): 64 – 67 triệu đồng/năm học.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Học phí các chương trình ELITECH là từ 35 đến 45 triệu đồng/năm học. Học phí chương trình IT-E10 và EM-E14 là 64 – 67 triệu đồng/năm học.</div>
+      <div class="meta">Năm: 2025 · Loại: numeric · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.22</div>
+              <div class="ev-quote">Đối với khóa nhập học năm 2025 (K70), học phí của năm học 2025- 2026 như sau:</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.23</div>
+              <div class="ev-quote">- Các chương trình ELITECH: 35 đến 45 triệu đồng/năm học, riêng các chương trình Khoa học dữ liệu và Trí tuệ nhân tạo (IT-E10) và Logistics và Quản lý chuỗi cung ứng (EM-E14) có học phí 64 – 67 triệu đồng/năm học;</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S05">
+          <label class="decision ok"><input type="radio" name="d-S05" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S05" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S05" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S05" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S06" data-id="S06" data-year="2026" data-type="negation" data-decision="">
+      <div class="q-head">
+        <span class="qid">S06</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">negation</span>
+        <span class="badge label contradicted">gold: contradicted</span>
+      </div>
+      <div class="question">Theo Quy định xét tuyển tài năng (XTTN) năm 2026 của HUST, nội dung phỏng vấn diện 1.3 có kiểm tra kiến thức học tập của thí sinh không?</div>
+      <div class="gold"><strong>Gold answer:</strong> Không. Phỏng vấn nhằm đánh giá sự hiểu biết của thí sinh về xã hội nói chung, không kiểm tra kiến thức học tập.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Nhằm đánh giá sự hiểu biết của thí sinh về xã hội nói chung, không kiểm tra kiến thức học tập.</div>
+      <div class="meta">Năm: 2026 · Loại: negation · Gold label: contradicted</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-XTTN</strong> · p.10</div>
+              <div class="ev-quote">Nhằm đánh giá sự hiểu biết của thí sinh về xã hội nói chung, không kiểm tra kiến thức học tập.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_03/qui-dinh-ve-xttn-nam-2026-ky.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S06">
+          <label class="decision ok"><input type="radio" name="d-S06" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S06" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S06" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S06" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S07" data-id="S07" data-year="2026" data-type="negation" data-decision="">
+      <div class="q-head">
+        <span class="qid">S07</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">negation</span>
+        <span class="badge label contradicted">gold: contradicted</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, chương trình Tin học công nghiệp và Tự động hóa (Chương trình Việt – Pháp PFIEV, mã EEEP) có xét tuyển theo tổ hợp D01 không?</div>
+      <div class="gold"><strong>Gold answer:</strong> Không. Chương trình này chỉ xét tuyển theo các tổ hợp A00 (Gốc), A01 và K01 ở phương thức THPT.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Chương trình Tin học công nghiệp và Tự động hóa (Chương trình Việt – Pháp PFIEV) xét tuyển theo tổ hợp D01.</div>
+      <div class="meta">Năm: 2026 · Loại: negation · Gold label: contradicted</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.7</div>
+              <div class="ev-quote">EEEP Tin học công nghiệp và Tự động hóa (Chương trình Việt - Pháp PFIEV) 7520216 Kỹ thuật điều khiển và tự động hoá 40 1. Phương thức XTTN Chương trình PFIEV 2. Phương thức ĐGTD 3. Phương thức THPT (A00 (Gốc); A01; K01)</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S07">
+          <label class="decision ok"><input type="radio" name="d-S07" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S07" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S07" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S07" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S08" data-id="S08" data-year="2025" data-type="numeric" data-decision="">
+      <div class="q-head">
+        <span class="qid">S08</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">numeric</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, học bổng trao đổi sinh viên quốc tế từ nguồn kinh phí của HUST có mức tối đa bao nhiêu mỗi sinh viên và kinh phí dành cho năm 2024 là bao nhiêu?</div>
+      <div class="gold"><strong>Gold answer:</strong> Tối đa 30 triệu đồng/sinh viên; kinh phí học bổng dành cho năm 2024 là 5 tỷ đồng.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Mức học bổng tối đa mỗi sinh viên là 30 triệu đồng và kinh phí dành cho năm 2024 là 5 tỷ đồng.</div>
+      <div class="meta">Năm: 2025 · Loại: numeric · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.29</div>
+              <div class="ev-quote">Mức học bổng trị giá tối đa 30 triệu đồng/sinh viên</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.30</div>
+              <div class="ev-quote">Kinh phí học bổng dành cho năm 2024 là 5 tỷ đồng.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S08">
+          <label class="decision ok"><input type="radio" name="d-S08" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S08" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S08" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S08" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S09" data-id="S09" data-year="2025" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S09</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, thí sinh xét tuyển theo kết quả kỳ thi Đánh giá tư duy được thông báo trúng tuyển trước thời điểm nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Trước 17 giờ ngày 20/08/2025.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Trước 17 giờ ngày 20/08/2025</div>
+      <div class="meta">Năm: 2025 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.20</div>
+              <div class="ev-quote">- Thông báo trúng tuyển: trước 17 giờ ngày 20/08/2025.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S09">
+          <label class="decision ok"><input type="radio" name="d-S09" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S09" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S09" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S09" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S10" data-id="S10" data-year="2026" data-type="condition" data-decision="">
+      <div class="q-head">
+        <span class="qid">S10</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">condition</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy chế tuyển sinh đại học năm 2026 của HUST, thí sinh sử dụng bằng tốt nghiệp do trường đại học/cao đẳng ở nước ngoài cấp cần điều kiện gì về văn bằng?</div>
+      <div class="gold"><strong>Gold answer:</strong> Văn bằng phải được Cục Quản lý chất lượng, Bộ GDĐT xác nhận theo quy định hiện hành của Bộ GDĐT.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Văn bằng tốt nghiệp do trường đại học/cao đẳng ở nước ngoài cấp cần được Cục Quản lý chất lượng, Bộ GDĐT xác nhận theo quy định hiện hành của Bộ GDĐT.</div>
+      <div class="meta">Năm: 2026 · Loại: condition · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-QC</strong> · p.14</div>
+              <div class="ev-quote">Trường hợp thí sinh đăng ký xét tuyển sử dụng Bằng tốt nghiệp do trường đại học/cao đẳng ở nước ngoài hoặc trường đại học/cao đẳng nước ngoài hoạt động hợp pháp ở Việt Nam cấp thì văn bằng phải được Cục Quản lý chất lượng, Bộ GDĐT xác nhận theo quy định hiện hành của Bộ GDĐT.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_05/4740_qd-dhbk-qcts.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S10">
+          <label class="decision ok"><input type="radio" name="d-S10" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S10" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S10" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S10" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S11" data-id="S11" data-year="2026" data-type="version" data-decision="">
+      <div class="q-head">
+        <span class="qid">S11</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">version</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, chương trình Kỹ thuật Vi điện tử và Công nghệ Nano (MS2) có thêm yêu cầu gì về điểm của thí sinh?</div>
+      <div class="gold"><strong>Gold answer:</strong> Điểm của thí sinh phải thuộc nhóm 25% thí sinh có điểm tổ hợp môn xét tuyển cao nhất toàn quốc và nhóm 20% thí sinh có điểm môn Toán cao nhất toàn quốc; ngưỡng cụ thể sẽ được thông báo sau khi có điểm thi tốt nghiệp THPT 2026.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> K01) 55 MS2 Kỹ thuật Vi điện tử và Công nghệ nano 7440122 Khoa học vật liệu 180 1.</div>
+      <div class="meta">Năm: 2026 · Loại: version · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.5</div>
+              <div class="ev-quote">Chương trình đào tạo Kỹ thuật Vi điện tử và Công nghệ Nano (MS2) có thêm yêu cầu: Điểm của thí sinh thuộc nhóm 25% thí sinh có điểm tổ hợp môn xét tuyển cao nhất toàn quốc và nhóm 20% thí sinh có điểm môn Toán cao nhất toàn quốc; sẽ thông báo ngưỡng cụ thể sau khi có điểm thi Tốt nghiệp THPT 2026.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S11">
+          <label class="decision ok"><input type="radio" name="d-S11" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S11" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S11" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S11" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S12" data-id="S12" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S12</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, tổ hợp K01 được sử dụng cho phạm vi mã tuyển sinh nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Được sử dụng cho tất cả các mã tuyển sinh.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Thông tin không đủ để xác định phạm vi mã tuyển sinh cụ thể cho tổ hợp K01.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.4</div>
+              <div class="ev-quote">Trong đó tổ hợp mới K01 bao gồm các môn: Toán, Ngữ văn, Lý/Hóa/Sinh/Tin. Trong đó Toán, Ngữ văn là 2 môn bắt buộc, kết hợp với 1 trong 4 môn Lý hoặc Hóa hoặc Sinh hoặc Tin sử dụng cho tất cả các mã tuyển sinh.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S12">
+          <label class="decision ok"><input type="radio" name="d-S12" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S12" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S12" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S12" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S13" data-id="S13" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S13</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy chế tuyển sinh đại học năm 2026 của HUST, phương thức xét tuyển đại học hình thức đào tạo thường xuyên (ĐTTX) đối với người đã tốt nghiệp THPT gồm những phương thức nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Gồm 03 phương thức: XTTN, xét tuyển theo kết quả thi tốt nghiệp THPT và xét tuyển theo kết quả Kỳ thi ĐGTD.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Phương thức xét tuyển đại học hình thức ĐTTX đối với người đã tốt nghiệp THPT bao gồm xét tuyển theo kết quả thi tốt nghiệp THPT và xét tuyển theo kết quả Kỳ thi ĐGTD.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-QC</strong> · p.14</div>
+              <div class="ev-quote">Phương thức xét tuyển đại học hình thức ĐTTX bao gồm phương thức XTTN, xét tuyển theo kết quả thi tốt nghiệp THPT, xét tuyển theo kết quả Kỳ thi ĐGTD.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_05/4740_qd-dhbk-qcts.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S13">
+          <label class="decision ok"><input type="radio" name="d-S13" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S13" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S13" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S13" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S14" data-id="S14" data-year="2026" data-type="negation" data-decision="">
+      <div class="q-head">
+        <span class="qid">S14</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">negation</span>
+        <span class="badge label contradicted">gold: contradicted</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, chương trình Tin học công nghiệp và Tự động hóa (Chương trình Việt – Pháp PFIEV, mã EEEP) có xét tuyển theo tổ hợp D01 không?</div>
+      <div class="gold"><strong>Gold answer:</strong> Không. Chương trình này chỉ xét tuyển theo các tổ hợp A00 (Gốc), A01 và K01 ở phương thức THPT.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Thông tin không đủ để xác định chương trình Tin học công nghiệp và Tự động hóa (Chương trình Việt – Pháp PFIEV, mã EEEP) có xét tuyển theo tổ hợp D01 không.</div>
+      <div class="meta">Năm: 2026 · Loại: negation · Gold label: contradicted</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.7</div>
+              <div class="ev-quote">EEEP Tin học công nghiệp và Tự động hóa (Chương trình Việt - Pháp PFIEV) 7520216 Kỹ thuật điều khiển và tự động hoá 40 1. Phương thức XTTN Chương trình PFIEV 2. Phương thức ĐGTD 3. Phương thức THPT (A00 (Gốc); A01; K01)</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S14">
+          <label class="decision ok"><input type="radio" name="d-S14" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S14" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S14" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S14" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S15" data-id="S15" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S15</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy chế tuyển sinh đại học năm 2026 của HUST, người đã tốt nghiệp đại học chính quy (ĐHCQ) muốn tuyển sinh ĐHCQ được áp dụng phương thức xét tuyển nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Xét tuyển dựa trên đánh giá hồ sơ học tập (ngành học, văn bằng tốt nghiệp, kết quả học tập bậc đại học) và các chứng chỉ ngoại ngữ hoặc chuyên môn khác.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Người đã tốt nghiệp ĐHCQ có thể áp dụng phương thức xét tuyển dựa trên đánh giá hồ sơ học tập (ngành học, văn bằng tốt nghiệp, kết quả học tập bậc đại học) và các chứng chỉ ngoại ngữ hoặc chuyên môn khác.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-QC</strong> · p.5</div>
+              <div class="ev-quote">Tuyển sinh ĐHCQ cho đối tượng người học đã tốt nghiệp ĐHCQ áp dụng phương thức xét tuyển dựa trên đánh giá hồ sơ học tập (ngành học, văn bằng tốt nghiệp, kết quả học tập bậc đại học) và các chứng chỉ ngoại ngữ hoặc chuyên môn khác.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_05/4740_qd-dhbk-qcts.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S15">
+          <label class="decision ok"><input type="radio" name="d-S15" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S15" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S15" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S15" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S16" data-id="S16" data-year="2025" data-type="condition" data-decision="">
+      <div class="q-head">
+        <span class="qid">S16</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">condition</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, sinh viên có thể xem xét quyết định lựa chọn và đăng ký chương trình đào tạo phù hợp vào thời điểm nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Vào cuối năm thứ 3, tùy theo điều kiện cho phép.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Sinh viên có thể xem xét quyết định lựa chọn và đăng ký chương trình phù hợp vào cuối năm thứ 3.</div>
+      <div class="meta">Năm: 2025 · Loại: condition · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.26</div>
+              <div class="ev-quote">Sinh viên có thể xem xét quyết định lựa chọn và đăng ký chương trình phù hợp vào cuối năm thứ 3, tùy theo điều kiện cho phép.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S16">
+          <label class="decision ok"><input type="radio" name="d-S16" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S16" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S16" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S16" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S17" data-id="S17" data-year="2026" data-type="condition" data-decision="">
+      <div class="q-head">
+        <span class="qid">S17</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">condition</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, ngưỡng đầu vào đối với hình thức đào tạo thường xuyên (ĐTTX) là gì?</div>
+      <div class="gold"><strong>Gold answer:</strong> Thí sinh phải hoàn thành chương trình đào tạo bậc cao đẳng hoặc đại học và có bằng tốt nghiệp hoặc giấy xác nhận đang chờ cấp bằng tốt nghiệp.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Thông tin về ngưỡng đầu vào đối với hình thức đào tạo thường xuyên (ĐTTX) không được đề cập cụ thể trong các bằng chứng.</div>
+      <div class="meta">Năm: 2026 · Loại: condition · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.40</div>
+              <div class="ev-quote">III. TUYỂN SINH ĐÀO TẠO ĐẠI HỌC HÌNH THỨC ĐÀO TẠO THƯỜNG XUYÊN (ĐTTX) VỚI ĐỐI TƯỢNG TỐT NGHIỆP TỪ CAO ĐẲNG TRỞ LÊN.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.40</div>
+              <div class="ev-quote">- Ngưỡng đầu vào: Thí sinh phải hoàn thành chương trình đào tạo bậc cao đẳng hoặc đại học, và phải có bằng tốt nghiệp hoặc giấy xác nhận đang chờ cấp bằng tốt nghiệp.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S17">
+          <label class="decision ok"><input type="radio" name="d-S17" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S17" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S17" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S17" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S18" data-id="S18" data-year="2026" data-type="negation" data-decision="">
+      <div class="q-head">
+        <span class="qid">S18</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">negation</span>
+        <span class="badge label contradicted">gold: contradicted</span>
+      </div>
+      <div class="question">Theo Quy định xét tuyển tài năng (XTTN) năm 2026 của HUST, thí sinh đạt giải Ba trở lên kỳ thi KHKT cấp quốc gia (ViSEF) với đề tài thuộc lĩnh vực Rô bốt và máy thông minh có được đăng ký xét tuyển thẳng vào chương trình IT1 không?</div>
+      <div class="gold"><strong>Gold answer:</strong> Không. Với lĩnh vực này, thí sinh được đăng ký xét tuyển thẳng vào tất cả các chương trình, trừ IT1, IT2, IT-E6, IT-E7, IT-E10, IT-E15, IT-EP, FL1, FL2, FL3 và FL4.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Thí sinh tốt nghiệp trung học phổ thông (THPT) cùng năm xét tuyển, đạt giải Nhất, Nhì, Ba trong các kỳ thi chọn học sinh giỏi quốc gia THPT (gọi tắt là kỳ thi chọn học sinh giỏi (HSG) quốc gia), kỳ thi chọn đội tuyển quốc gia dự thi Olympic quốc tế và khu vực (gọi tắt là kỳ thi chọn đội tuyển Olympic), kỳ thi khoa học, kỹ thuật (KHKT) cấp quốc gia (ViSEF) hoặc quốc tế (ISEF). Thời gian đạt giải không quá 3 năm tính tới thời điểm xét tuyển.</div>
+      <div class="meta">Năm: 2026 · Loại: negation · Gold label: contradicted</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-XTTN</strong> · p.4</div>
+              <div class="ev-quote">- Toán học - Vật lý và Thiên văn - Hệ thống nhúng - Rô bốt và máy thông minh - Phần mềm hệ thống - Năng lượng hóa học - Năng lượng vật lý</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_03/qui-dinh-ve-xttn-nam-2026-ky.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2026-XTTN</strong> · p.4</div>
+              <div class="ev-quote">Gồm tất cả chương trình, trừ các chương trình sau: IT1, IT2, IT-E6, IT-E7, IT-E10, IT-E15, IT-EP, FL1, FL2, FL3, FL4</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_03/qui-dinh-ve-xttn-nam-2026-ky.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S18">
+          <label class="decision ok"><input type="radio" name="d-S18" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S18" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S18" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S18" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S19" data-id="S19" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S19</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy định xét tuyển tài năng (XTTN) năm 2026 của HUST, vòng phỏng vấn diện 1.3 được tổ chức theo hình thức nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Trực tiếp hoặc trực tuyến qua mạng Internet.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Hình thức phỏng vấn</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-XTTN</strong> · p.10</div>
+              <div class="ev-quote">Hình thức phỏng vấn: Trực tiếp hoặc trực tuyến qua mạng Internet.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_03/qui-dinh-ve-xttn-nam-2026-ky.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S19">
+          <label class="decision ok"><input type="radio" name="d-S19" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S19" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S19" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S19" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S20" data-id="S20" data-year="2025" data-type="numeric" data-decision="">
+      <div class="q-head">
+        <span class="qid">S20</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">numeric</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, học phí năm học 2025-2026 của các chương trình ELITECH là bao nhiêu, và riêng hai chương trình IT-E10, EM-E14 là bao nhiêu?</div>
+      <div class="gold"><strong>Gold answer:</strong> ELITECH: 35 đến 45 triệu đồng/năm học; riêng IT-E10 (Khoa học dữ liệu và Trí tuệ nhân tạo) và EM-E14 (Logistics và Quản lý chuỗi cung ứng): 64 – 67 triệu đồng/năm học.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Các chương trình ELITECH có học phí 35 đến 45 triệu đồng/năm học, riêng các chương trình IT-E10 và EM-E14 có học phí 64 – 67 triệu đồng/năm học;</div>
+      <div class="meta">Năm: 2025 · Loại: numeric · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.22</div>
+              <div class="ev-quote">Đối với khóa nhập học năm 2025 (K70), học phí của năm học 2025- 2026 như sau:</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.23</div>
+              <div class="ev-quote">- Các chương trình ELITECH: 35 đến 45 triệu đồng/năm học, riêng các chương trình Khoa học dữ liệu và Trí tuệ nhân tạo (IT-E10) và Logistics và Quản lý chuỗi cung ứng (EM-E14) có học phí 64 – 67 triệu đồng/năm học;</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S20">
+          <label class="decision ok"><input type="radio" name="d-S20" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S20" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S20" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S20" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S21" data-id="S21" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S21</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, sinh viên có thể xem xét lựa chọn và đăng ký chương trình đào tạo phù hợp vào thời điểm nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Vào cuối năm thứ 3, tùy theo điều kiện cho phép.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> The information provided does not specify the exact time when students can consider and register for suitable programs. It only mentions that students can make decisions in the third year, depending on certain conditions.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.24</div>
+              <div class="ev-quote">Sinh viên có thể xem xét quyết định lựa chọn và đăng ký chương trình phù hợp vào cuối năm thứ 3, tùy theo điều kiện cho phép.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S21">
+          <label class="decision ok"><input type="radio" name="d-S21" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S21" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S21" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S21" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S22" data-id="S22" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S22</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy chế tuyển sinh đại học năm 2026 của HUST, thông tin, bằng chứng về vi phạm Quy chế tuyển sinh có thể được gửi đến những nơi nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Hội đồng tuyển sinh ĐHBK Hà Nội; Ban Thanh tra nhân dân; Ban Pháp chế, Kiểm tra và Kiểm toán nội bộ.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Thông tin, bằng chứng về vi phạm Quy chế tuyển sinh có thể được gửi đến Hội đồng tuyển sinh ĐHBK Hà Nội và Ban Thanh tra nhân dân; Ban Pháp chế, Kiểm tra và Kiểm toán nội bộ.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-QC</strong> · p.17</div>
+              <div class="ev-quote">1. Nơi tiếp nhận thông tin, bằng chứng về vi phạm Quy chế tuyển sinh a) Hội đồng tuyển sinh ĐHBK Hà Nội; b) Ban Thanh tra nhân dân; Ban Pháp chế, Kiểm tra và Kiểm toán nội bộ.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_05/4740_qd-dhbk-qcts.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S22">
+          <label class="decision ok"><input type="radio" name="d-S22" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S22" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S22" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S22" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S23" data-id="S23" data-year="2025" data-type="condition" data-decision="">
+      <div class="q-head">
+        <span class="qid">S23</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">condition</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, đối với thí sinh diện cử tuyển, lưu học sinh hiệp định và học sinh học các trường THPT ở nước ngoài, ai quyết định việc tiếp nhận và dựa trên cơ sở nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Giám đốc đại học quyết định việc tiếp nhận dựa trên hồ sơ của thí sinh.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Giám đốc đại học quyết định việc tiếp nhận dựa trên hồ sơ của thí sinh.</div>
+      <div class="meta">Năm: 2025 · Loại: condition · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.4</div>
+              <div class="ev-quote">- Giám đốc đại học quyết định việc tiếp nhận dựa trên hồ sơ của thí sinh.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S23">
+          <label class="decision ok"><input type="radio" name="d-S23" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S23" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S23" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S23" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S24" data-id="S24" data-year="2026" data-type="numeric" data-decision="">
+      <div class="q-head">
+        <span class="qid">S24</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">numeric</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy định xét tuyển tài năng (XTTN) năm 2026 của HUST, điểm phỏng vấn tối đa của thí sinh là bao nhiêu và được xác định bằng cách nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Tối đa 20 điểm; là điểm trung bình cộng của các thành viên Tiểu ban phỏng vấn, được làm tròn đến 2 chữ số sau dấu phẩy.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Điểm phỏng vấn tối đa của thí sinh là 20 điểm.</div>
+      <div class="meta">Năm: 2026 · Loại: numeric · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-XTTN</strong> · p.10</div>
+              <div class="ev-quote">Điểm phỏng vấn của thí sinh tối đa là 20 điểm, là điểm trung bình cộng của các thành viên Tiểu ban phỏng vấn, được làm tròn đến 2 chữ số sau dấu phẩy.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_03/qui-dinh-ve-xttn-nam-2026-ky.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S24">
+          <label class="decision ok"><input type="radio" name="d-S24" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S24" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S24" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S24" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S25" data-id="S25" data-year="2026" data-type="numeric" data-decision="">
+      <div class="q-head">
+        <span class="qid">S25</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">numeric</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, mức học phí trung bình năm học 2026-2027 của chương trình Khoa học Dữ liệu và Trí tuệ nhân tạo (chương trình Elitech) là khoảng bao nhiêu?</div>
+      <div class="gold"><strong>Gold answer:</strong> Khoảng 68 triệu đồng/năm.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Khoảng 68 triệu đồng/năm</div>
+      <div class="meta">Năm: 2026 · Loại: numeric · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.20</div>
+              <div class="ev-quote">Đối với khóa nhập học năm 2026 (K71), học phí của năm học 2026- 2027 như sau:</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.22</div>
+              <div class="ev-quote">Bảng 4. Mức học phí các chương trình Elitech Đơn vị: triệu đồng/năm</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.22</div>
+              <div class="ev-quote">Khoa học Dữ liệu và Trí tuệ nhân tạo ~68</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S25">
+          <label class="decision ok"><input type="radio" name="d-S25" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S25" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S25" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S25" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S26" data-id="S26" data-year="2025" data-type="numeric" data-decision="">
+      <div class="q-head">
+        <span class="qid">S26</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">numeric</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, học bổng trao đổi sinh viên quốc tế từ nguồn kinh phí của HUST có mức tối đa bao nhiêu mỗi sinh viên và kinh phí dành cho năm 2024 là bao nhiêu?</div>
+      <div class="gold"><strong>Gold answer:</strong> Tối đa 30 triệu đồng/sinh viên; kinh phí học bổng dành cho năm 2024 là 5 tỷ đồng.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Thông tin về mức tối đa của học bổng trao đổi sinh viên quốc tế từ nguồn kinh phí của HUST không được đề cập trong các bằng chứng. Năm kinh phí dành cho năm 2024 là 5 tỷ đồng.</div>
+      <div class="meta">Năm: 2025 · Loại: numeric · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.29</div>
+              <div class="ev-quote">Mức học bổng trị giá tối đa 30 triệu đồng/sinh viên</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.30</div>
+              <div class="ev-quote">Kinh phí học bổng dành cho năm 2024 là 5 tỷ đồng.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S26">
+          <label class="decision ok"><input type="radio" name="d-S26" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S26" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S26" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S26" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S27" data-id="S27" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S27</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, đối tượng xét tuyển theo phương thức dựa trên kết quả kỳ thi tốt nghiệp THPT năm 2026 là ai?</div>
+      <div class="gold"><strong>Gold answer:</strong> Thí sinh tham dự kỳ thi tốt nghiệp THPT năm 2026 do Bộ GDĐT và các Sở GDĐT tổ chức.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Đối tượng xét tuyển theo phương thức dựa trên kết quả kỳ thi tốt nghiệp THPT năm 2026 là các thí sinh đã tốt nghiệp THPT, đạt ngưỡng điểm nhận hồ sơ đăng ký xét tuyển do ĐHBK Hà Nội quy định.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.4</div>
+              <div class="ev-quote">Đối tượng xét tuyển: Thí sinh tham dự kỳ thi tốt nghiệp THPT năm 2026 do Bộ GDĐT và các Sở GDĐT tổ chức;</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S27">
+          <label class="decision ok"><input type="radio" name="d-S27" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S27" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S27" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S27" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S28" data-id="S28" data-year="2026" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S28</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Quy định xét tuyển tài năng (XTTN) năm 2026 của HUST, vòng phỏng vấn diện 1.3 được tổ chức theo hình thức nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> Trực tiếp hoặc trực tuyến qua mạng Internet.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Bằng chứng không đề cập cụ thể về hình thức tổ chức vòng phỏng vấn diện 1.3.</div>
+      <div class="meta">Năm: 2026 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-XTTN</strong> · p.10</div>
+              <div class="ev-quote">Hình thức phỏng vấn: Trực tiếp hoặc trực tuyến qua mạng Internet.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2026_03/qui-dinh-ve-xttn-nam-2026-ky.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S28">
+          <label class="decision ok"><input type="radio" name="d-S28" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S28" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S28" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S28" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S29" data-id="S29" data-year="2026" data-type="condition" data-decision="">
+      <div class="q-head">
+        <span class="qid">S29</span>
+        <span class="badge year">2026</span>
+        <span class="badge type">condition</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2026 của HUST, ngưỡng đầu vào đối với hình thức đào tạo thường xuyên (ĐTTX) là gì?</div>
+      <div class="gold"><strong>Gold answer:</strong> Thí sinh phải hoàn thành chương trình đào tạo bậc cao đẳng hoặc đại học và có bằng tốt nghiệp hoặc giấy xác nhận đang chờ cấp bằng tốt nghiệp.</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Ngưỡng đầu vào đối với hình thức đào tạo thường xuyên (ĐTTX) là 11 điểm</div>
+      <div class="meta">Năm: 2026 · Loại: condition · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.40</div>
+              <div class="ev-quote">III. TUYỂN SINH ĐÀO TẠO ĐẠI HỌC HÌNH THỨC ĐÀO TẠO THƯỜNG XUYÊN (ĐTTX) VỚI ĐỐI TƯỢNG TỐT NGHIỆP TỪ CAO ĐẲNG TRỞ LÊN.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div><div class="ev">
+              <div><strong>HUST-2026-TTTS</strong> · p.40</div>
+              <div class="ev-quote">- Ngưỡng đầu vào: Thí sinh phải hoàn thành chương trình đào tạo bậc cao đẳng hoặc đại học, và phải có bằng tốt nghiệp hoặc giấy xác nhận đang chờ cấp bằng tốt nghiệp.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2023_06/thong-tin-tuyen-sinh-dai-hoc-2026f.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S29">
+          <label class="decision ok"><input type="radio" name="d-S29" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S29" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S29" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S29" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+<article class="q-card" id="card-S30" data-id="S30" data-year="2025" data-type="lookup" data-decision="">
+      <div class="q-head">
+        <span class="qid">S30</span>
+        <span class="badge year">2025</span>
+        <span class="badge type">lookup</span>
+        <span class="badge label entailed">gold: entailed</span>
+      </div>
+      <div class="question">Theo Thông tin tuyển sinh năm 2025 của HUST, bắt đầu từ khóa tuyển sinh năm 2020 (K65), các chương trình đào tạo được thiết kế theo mấy mô hình, gồm thời gian đào tạo và văn bằng nào?</div>
+      <div class="gold"><strong>Gold answer:</strong> 3 mô hình: Cử nhân (4 năm, bằng Cử nhân); tích hợp Cử nhân-Kỹ sư (5,5 năm, bằng Cử nhân và bằng Kỹ sư bậc 7); tích hợp Cử nhân-Thạc sĩ (5,5 năm, bằng Cử nhân và bằng Thạc sĩ).</div>
+      <div class="candidate-answer"><strong>Câu trả lời cần chấm:</strong> Các chương trình đào tạo được thiết kế theo 3 mô hình: a) Chương trình Cử nhân (4 năm), b) Chương trình tích hợp Cử nhân-Kỹ sư (5,5 năm), c) Chương trình tích hợp Cử nhân-Thạc sĩ (5,5 năm).</div>
+      <div class="meta">Năm: 2025 · Loại: lookup · Gold label: entailed</div>
+      <div class="evidence">
+        <details>
+          <summary>Bằng chứng (mở nếu cần)</summary>
+          <div class="ev-list"><div class="ev">
+              <div><strong>HUST-2025-TTTS</strong> · p.26</div>
+              <div class="ev-quote">Bắt đầu từ khóa tuyển sinh năm 2020 (K65), các chương trình đào tạo của ĐHBK Hà Nội được thiết kế theo 3 mô hình như sau: a) Chương trình Cử nhân (4 năm), người tốt nghiệp được cấp bằng Cử nhân (đại học); b) Chương trình tích hợp Cử nhân-Kỹ sư (5,5 năm), người tốt nghiệp được cấp bằng Cử nhân (đại học) và bằng Kỹ sư (bậc 7); c) Chương trình tích hợp Cử nhân-Thạc sĩ (5,5 năm), người tốt nghiệp được cấp bằng Cử nhân (đại học) và bằng Thạc sĩ.</div>
+              <div class="ev-src">https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/qd-phe-duyet-thong-tin-tuyen-sinh-nam-2025-10.06.2025_1.pdf</div>
+            </div></div>
+        </details>
+      </div>
+      <div class="review-box">
+        <div class="decisions" role="radiogroup" aria-label="Chấm S30">
+          <label class="decision ok"><input type="radio" name="d-S30" value="ok"> Đúng</label>
+          <label class="decision fix"><input type="radio" name="d-S30" value="fix"> Một phần</label>
+          <label class="decision reject"><input type="radio" name="d-S30" value="reject"> Sai</label>
+          <button type="button" class="clear-one no-print">Bỏ đánh dấu</button>
+        </div>
+        <textarea class="notes" id="n-S30" placeholder="Ghi chú: thiếu ý, thêm chi tiết sai, từ chối khi có đáp án..." rows="2"></textarea>
+      </div>
+    </article>
+  <div id="emptyMsg" class="empty hidden">Không có câu phù hợp bộ lọc hiện tại.</div>
+  <div class="end-note">Hết 30 thẻ. Nhớ bấm <strong>Tải JSON kết quả</strong> sau khi chấm xong.</div>
+</main>
+
+<script>
+const STORAGE_KEY = "admissions_rag_holdout_v3_answer_spotcheck30_v1";
+const cards = Array.from(document.querySelectorAll(".q-card"));
+const cardById = new Map(cards.map(card => [card.dataset.id, card]));
+const searchEl = document.getElementById("search");
+const yearFilter = document.getElementById("yearFilter");
+const typeFilter = document.getElementById("typeFilter");
+const decisionFilter = document.getElementById("decisionFilter");
+const progressFill = document.getElementById("progressFill");
+const progressText = document.getElementById("progressText");
+const shownCount = document.getElementById("shownCount");
+const saveBadge = document.getElementById("saveBadge");
+const emptyMsg = document.getElementById("emptyMsg");
+let state = {};
+let saveTimer = null;
+
+function updateBadge(text) {
+  saveBadge.textContent = text;
+}
+
+function readState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return (parsed && typeof parsed === "object") ? parsed : {};
+  } catch (err) {
+    return {};
+  }
+}
+
+function persist() {
+  updateProgress();
+  filterCards();
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    updateBadge("Đã lưu tự động");
+  } catch (err) {
+    updateBadge("Không tự lưu được — hãy dùng Tải JSON kết quả");
+  }
+}
+
+function applyToCard(card) {
+  const id = card.dataset.id;
+  const item = state[id] || {};
+  const decision = item.decision || "";
+  card.dataset.decision = decision;
+  card.querySelectorAll('input[type="radio"]').forEach(input => {
+    input.checked = input.value === decision;
+  });
+  const notes = document.getElementById("n-" + id);
+  if (notes) notes.value = item.note || "";
+}
+
+function updateProgress() {
+  let reviewed = 0, ok = 0, fix = 0, reject = 0, noted = 0;
+  for (const card of cards) {
+    const item = state[card.dataset.id] || {};
+    const d = item.decision || "";
+    if (d) reviewed++;
+    if (d === "ok") ok++;
+    if (d === "fix") fix++;
+    if (d === "reject") reject++;
+    if ((item.note || "").trim()) noted++;
+  }
+  const total = cards.length;
+  progressFill.style.width = (total ? (reviewed / total * 100) : 0) + "%";
+  progressText.textContent = `Đã chấm ${reviewed}/${total} · Đúng ${ok} · Một phần ${fix} · Sai ${reject} · có ghi chú ${noted}`;
+}
+
+function filterCards() {
+  const q = searchEl.value.trim().toLowerCase();
+  const year = yearFilter.value;
+  const type = typeFilter.value;
+  const decision = decisionFilter.value;
+  let shown = 0;
+  for (const card of cards) {
+    const id = card.dataset.id;
+    const item = state[id] || {};
+    const d = item.decision || "";
+    const hasNote = (item.note || "").trim().length > 0;
+    let visible = true;
+    if (q && !card.textContent.toLowerCase().includes(q)) visible = false;
+    if (visible && year && card.dataset.year !== year) visible = false;
+    if (visible && type && card.dataset.type !== type) visible = false;
+    if (visible && decision === "unreviewed" && d) visible = false;
+    if (visible && decision === "noted" && !hasNote) visible = false;
+    if (visible && decision && decision !== "unreviewed" && decision !== "noted" && d !== decision) visible = false;
+    card.classList.toggle("hidden", !visible);
+    if (visible) shown++;
+  }
+  emptyMsg.classList.toggle("hidden", shown > 0);
+  shownCount.textContent = `Đang hiển thị ${shown}/${cards.length} câu`;
+}
+
+function setDecision(card, value) {
+  const id = card.dataset.id;
+  state[id] = state[id] || {};
+  if (value) state[id].decision = value;
+  else delete state[id].decision;
+  card.dataset.decision = value || "";
+  persist();
+}
+
+for (const card of cards) {
+  const id = card.dataset.id;
+  card.querySelectorAll('input[type="radio"]').forEach(input => {
+    input.addEventListener("change", () => setDecision(card, input.value));
+  });
+  const notes = document.getElementById("n-" + id);
+  if (notes) {
+    notes.addEventListener("input", () => {
+      state[id] = state[id] || {};
+      state[id].note = notes.value;
+      if (!state[id].decision && !state[id].note) delete state[id];
+      persist();
+    });
+  }
+  const clearBtn = card.querySelector(".clear-one");
+  if (clearBtn) {
+    clearBtn.addEventListener("click", () => {
+      setDecision(card, "");
+      card.querySelectorAll('input[type="radio"]').forEach(input => { input.checked = false; });
+    });
+  }
+}
+
+searchEl.addEventListener("input", filterCards);
+yearFilter.addEventListener("change", filterCards);
+typeFilter.addEventListener("change", filterCards);
+decisionFilter.addEventListener("change", filterCards);
+
+document.getElementById("exportBtn").addEventListener("click", () => {
+  const decisions = {};
+  for (const card of cards) {
+    const id = card.dataset.id;
+    const item = state[id] || {};
+    if (item.decision || (item.note || "").trim()) {
+      decisions[id] = {
+        decision: item.decision || null,
+        note: item.note || ""
+      };
+    }
+  }
+  const payload = {
+    benchmark: "admissions-rag holdout_v3_answer_spotcheck30",
+    exported_at: new Date().toISOString(),
+    counts: {
+      total: cards.length,
+      reviewed: cards.filter(card => !!(state[card.dataset.id] || {}).decision).length,
+      decisions: decisions
+    }
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], {type: "application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const stamp = new Date().toISOString().slice(0, 10);
+  a.href = url;
+  a.download = `review_answer_holdout_v3_30_${stamp}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+  updateBadge("Đã xuất JSON");
+});
+
+document.getElementById("importFile").addEventListener("change", event => {
+  const file = event.target.files && event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(String(reader.result));
+      const imported = parsed && parsed.decisions && typeof parsed.decisions === "object"
+        ? parsed.decisions
+        : parsed;
+      if (!imported || typeof imported !== "object") throw new Error("invalid");
+      state = {};
+      for (const card of cards) {
+        const item = imported[card.dataset.id];
+        if (item && typeof item === "object" && (item.decision || item.note)) {
+          state[card.dataset.id] = {
+            decision: item.decision || "",
+            note: item.note || ""
+          };
+        }
+      }
+      applyAll();
+      updateBadge("Đã nạp JSON");
+    } catch (err) {
+      updateBadge("JSON không hợp lệ");
+      alert("Không đọc được file JSON review.");
+    }
+  };
+  reader.readAsText(file);
+  event.target.value = "";
+});
+
+document.getElementById("resetBtn").addEventListener("click", () => {
+  if (!confirm("Xoá toàn bộ đánh dấu và ghi chú đã lưu trong trình duyệt này?")) return;
+  state = {};
+  try { localStorage.removeItem(STORAGE_KEY); } catch (err) {}
+  applyAll();
+  updateBadge("Đã xoá đánh dấu");
+});
+
+document.getElementById("printBtn").addEventListener("click", () => window.print());
+
+function applyAll() {
+  cards.forEach(applyToCard);
+  updateProgress();
+  filterCards();
+}
+
+state = readState();
+state = (state && typeof state === "object") ? state : {};
+applyAll();
+if (Object.keys(state).length) updateBadge("Đã khôi phục bản lưu");
+</script>
+</body>
+</html>

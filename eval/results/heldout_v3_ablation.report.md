@@ -1,5 +1,7 @@
 # Held-out seed v3 — clean ablation
 
+> **Verifier v3 decision:** condition `deterministic` in this report is frozen as verifier v3 (deterministic 3B/7B candidate selection). See `docs/verifier_v3_spec.md`.
+
 Base prompt v3, BM25 top_k=5, year filtering. Three candidate conditions issued from qwen2.5:7b and qwen2.5:3b; deterministic/NLI verifier selects among those candidate answers and never rewrites answers. AI answer-correctness labels reused from the new 4-scorer base scoring; no threshold tuning on this held-out set.
 
 ## Results
