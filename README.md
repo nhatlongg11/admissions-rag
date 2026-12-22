@@ -23,6 +23,7 @@
 - **Held-out v3 ablation (bản pre-review; xem review correction ở trên):** 3B strict 59; 7B strict 76 (answer correct 77, verdict 89, citation 0.678); **verifier v3 strict 80 (+4 over 7B); v2/NLI strict 78 (+2)**; không có strict regression. NLI threshold cố định từ seed v2 không generalize tốt hơn v3. Report: `eval/results/heldout_v3_ablation.report.md`; summary: `eval/results/heldout_v3_ablation.summary.json`.
 - **Human answer-scoring spot-check:** **30/30 thẻ đồng thuận** với AI label (13 correct / 6 partial / 11 incorrect; v3 22/22, 7B 8/8). Mẫu risk-focused: tất cả câu v3 thay đổi, mọi câu partial, 8 câu random — không phải random toàn bộ 100. Chi tiết: `eval/holdout_v3_human_answer_review_30.md`; agreement: `eval/results/answer_scoring_spotcheck30_agreement.json`.
 - **Chưa có:** NLI mới chưa thử; v1 rerun trên held-out; human evaluation toàn bộ 100 câu; dense/hybrid answer-level; văn bản Bộ GD&ĐT; held-out mới cho v3 post-review; demo UI.
+- **Held-out v4 (kế hoạch, chưa sinh câu):** `docs/heldout_v4_plan.md` — 300 câu (270 trả lời được + 30 `insufficient`), kế hoạch khóa trước khi sinh và tiêu chí review/chấm.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 
