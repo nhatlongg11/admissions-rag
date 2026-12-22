@@ -28,7 +28,7 @@ The verifier v3 rules are **frozen**. No further rule or threshold changes are a
 
 Held-out sources: 7B 91, 3B 8, 7b+polarity 1. Seed v2: 7B 93, 3B 6, 7b+polarity 1.
 
-The held-out seed v3 numbers are **post-review diagnostic**, not a pristine test: the polarity guard was narrowed after inspecting held-out cases. The pre-review numbers (strict 80, verdict 97, source 90/8/2) are preserved in git commit `05643e8`.
+The held-out seed v3 numbers are **post-review diagnostic**, not a pristine test: the polarity guard was narrowed after inspecting held-out cases. The pre-review numbers (strict 80, verdict 97, source 90/8/2) are preserved in git commit `c229da7`.
 
 ## Known limitations (accepted, not silently fixed)
 
@@ -48,3 +48,6 @@ python tools\analyze_verifier_v3.py
 ```
 
 `build_corpus.py` downloads the five PDFs from `data/sources_manifest.json` if raw files are missing and rebuilds 306 chunks. This needs network access to the HUST URLs.
+
+
+Note: this public repository was rewritten to remove private notes, so commit hashes differ from the original. Commit dates are unchanged.

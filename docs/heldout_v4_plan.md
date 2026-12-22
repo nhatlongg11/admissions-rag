@@ -4,7 +4,7 @@
 Verifier v3 đã đóng băng có điểm strict cao hơn qwen2.5:7b trên 300 câu hỏi mới hay không?
 
 ## 2. Hệ được đánh giá
-- Mã: tag `verifier-v3-frozen-2026-12-22` (`11475e1`).
+- Mã: tag `verifier-v3-frozen-2026-12-22` (`f83bf0c`).
 - Truy xuất: BM25, top-5, lọc theo năm. Sinh: qwen2.5:3b và qwen2.5:7b, prompt v3.
 - Trước khi chạy, ghi lại digest hai model (`ollama list`), phiên bản Ollama, tham số sinh và hash của `chunks.jsonl`.
 - Không sửa luật, prompt, retriever hay corpus cho đến khi có kết quả.

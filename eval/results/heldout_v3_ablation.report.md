@@ -1,6 +1,6 @@
 # Held-out seed v3 — ablation after review correction
 
-> **Post-review correction (22/12/2026):** condition `deterministic` is verifier v3 after the polarity-guard and whole-token number-grounding fixes. Its held-out result is now diagnostic (the correction inspected held-out cases); the pre-review numbers are in git commit 05643e8. Corrected v3: strict 80, verdict 96, sources 7B 91 / 3B 8 / 7b+polarity 1. H044 is no longer polarity-relabelled.
+> **Post-review correction (22/12/2026):** condition `deterministic` is verifier v3 after the polarity-guard and whole-token number-grounding fixes. Its held-out result is now diagnostic (the correction inspected held-out cases); the pre-review numbers are in git commit c229da7. Corrected v3: strict 80, verdict 96, sources 7B 91 / 3B 8 / 7b+polarity 1. H044 is no longer polarity-relabelled.
 
 Base prompt v3, BM25 top_k=5, year filtering. Three candidate conditions issued from qwen2.5:7b and qwen2.5:3b; deterministic/NLI verifier selects among those candidate answers and never rewrites answers. AI answer-correctness labels reused from the new 4-scorer base scoring. The original v3 was not tuned on this held-out set; the later review correction was informed by held-out cases.
 

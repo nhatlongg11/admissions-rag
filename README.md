@@ -36,7 +36,7 @@ Against qwen2.5:7b, v3 fixes 4 strict answers and breaks none. **This gain is no
 
 ## Limitations
 
-- **The held-out numbers for v3 are no longer a clean test.** Two rules were tightened after a review that inspected held-out cases. The numbers before that change are in commit `05643e8`. The rules are now frozen at tag `verifier-v3-frozen-2026-12-22`.
+- **The held-out numbers for v3 are no longer a clean test.** Two rules were tightened after a review that inspected held-out cases. The numbers before that change are in commit `c229da7`. The rules are now frozen at tag `verifier-v3-frozen-2026-12-22`.
 - One university and five documents. One scanned 2026 update is not indexed.
 - The held-out set has no unanswerable questions, so correct abstention is not measured.
 - Questions and answer scores were mostly produced or checked by AI. A person checked 30 of the 100 held-out questions, and audited 30 answer cards (all matched the AI labels). The cards were chosen for risk, not at random.
