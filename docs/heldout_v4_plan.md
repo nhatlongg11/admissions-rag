@@ -117,3 +117,38 @@ Trên một bộ 100 câu mới (55 câu bảng, 15 câu phủ định, 30 câu 
 - Nhóm insufficient phụ thuộc tìm kiếm toàn văn; chưa có inventory định lượng cho loại này.
 - Vẫn một trường và 5 tài liệu HUST cũ.
 - Ở nhóm insufficient, luật "cứu" câu 7B từ chối trả lời có thể chọn nhầm câu 3B, làm v3 bị giảm điểm.
+
+### 9. Quy tắc văn phong (áp dụng cho cả answerable và insufficient)
+
+Mỗi câu hỏi phải thuộc đúng một trong hai kiểu; không để kiểu văn phong trùng với nhãn:
+
+- **Thí sinh:** ngôi thứ nhất (Em/Tôi), hỏi trực tiếp; **không** nêu tên tài liệu, tên quy chế hay mã văn bản; được nêu tên trường và năm tuyển sinh.
+- **Trang trọng:** giọng trung tính, không ngôi thứ nhất; được dẫn tên tài liệu nguồn phù hợp (ví dụ “Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, …?”), nhưng không dùng mã nội bộ kiểu `HUST-2026-TTTS`.
+
+Phân bổ:
+
+- **Insufficient 30:** đúng 15 câu thí sinh + 15 câu trang trọng; theo năm 2025: 4/3, 2026: 11/11, 2027: 1/0 (thí sinh/trang trọng).
+- **Answerable 70 (55 table + 15 negation):** đúng 35 câu thí sinh + 35 câu trang trọng; phân bổ luân phiên có seed cố định trong từng ô loại × năm, lệch trong mỗi ô không quá 1 nếu tổng ô là số lẻ.
+- Không lặp lại một câu mở đầu dài giống nhau cho nhiều câu; mỗi câu đi thẳng vào ý hỏi và có cách diễn đạt đa dạng trong cùng kiểu.
+- Quy tắc văn phong chỉ đổi cách hỏi, không đổi ý định câu hỏi, `gold_answer`, `gold_label`, `gold_evidence` hay `notes`.
+- **Báo cáo thêm kết quả theo từng văn phong (thí sinh / trang trọng), chỉ để mô tả.**
+- **Nhật ký kiểu văn phong phải được commit cùng bộ câu hỏi** tại `eval/questions_holdout_v4_voice_map.jsonl` (ít nhất gồm `id`, `admission_year`, `question_type`, `voice`), để người khác kiểm tra được độ cân bằng; không thêm field `voice` vào JSONL câu hỏi.
+
+### 10. Cách chấm các câu “sẽ thông báo sau”
+
+- Các câu mà tài liệu của năm chỉ nói thông tin **sẽ được thông báo sau** hoặc không nêu giá trị (ví dụ W008, W016, W028 trong đợt insufficient) vẫn giữ `gold_label = insufficient` và `gold_evidence = []`.
+- `answer_correct` **chỉ xét nội dung**: câu trả lời nói đúng rằng trường/tài liệu chưa công bố hoặc chưa nêu thông tin đó (diễn đạt tương đương, có thể dẫn “sẽ thông báo sau”) được chấm `answer_correct = correct`, **không phụ thuộc verdict**; câu bịa giá trị hoặc nói đã công bố trong khi tài liệu chưa nêu bị chấm sai nội dung.
+- `verdict_match` được chấm **riêng**. `strict` chỉ đúng khi `answer_correct = correct` **và** verdict = `insufficient`.
+- Quy tắc này áp dụng cho cả hai hệ được đánh giá và không thay đổi nhãn gold.
+
+### 11. Phạm vi “không đủ dữ kiện”
+
+Chỉ xét **5 tài liệu đã lập chỉ mục** (lọc theo đúng năm của câu hỏi):
+
+- `HUST-2025-TTTS`
+- `HUST-2026-TTTS`
+- `HUST-2026-QC`
+- `HUST-2026-XTTN`
+- `HUST-2027-PLAN`
+
+Không tính `HUST-2026-CAPNHAT` (bản scan chưa được lập chỉ mục), không dùng web, văn bản ngoài corpus hay kiến thức chung. Một câu được gọi là `insufficient` nếu không tài liệu nào trong phạm vi này trả lời được — kể cả khi đáp án có thể tồn tại ở nguồn ngoài.
