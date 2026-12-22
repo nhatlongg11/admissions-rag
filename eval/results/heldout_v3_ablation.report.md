@@ -64,5 +64,5 @@ Base prompt v3, BM25 top_k=5, year filtering. Three candidate conditions issued 
 - Candidate selection (3B alternative) is an ensemble/reranker, not pure 7B self-verification.
 - v2 NLI threshold was fixed on seed v2 and is applied unchanged here; no held-out tuning. On this held-out set deterministic-only selection outperforms NLI v2 (80 vs 78 strict), so the NLI gate did not generalize.
 - Verifier v1 was not rerun in this clean ablation; its development result on seed v2 was strict 79. Rerunning v1 requires scoring newly generated verifier answers, which was outside this run.
-- AI scorers may differ from human judgments; human spot-check covered only question quality on 30 items, not answer correctness.
+- AI scorers may differ from human judgments. A later blind, risk-focused human audit of 30 answer cards matched all 30 AI labels; it is not a random sample.
 - Held-out v3 has no gold `insufficient` items; abstention recall is not measured here.
