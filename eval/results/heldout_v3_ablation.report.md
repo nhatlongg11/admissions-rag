@@ -1,8 +1,8 @@
-# Held-out seed v3 — clean ablation
+# Held-out seed v3 — ablation after review correction
 
-> **Verifier v3 decision:** condition `deterministic` in this report is frozen as verifier v3 (deterministic 3B/7B candidate selection). See `docs/verifier_v3_spec.md`.
+> **Post-review correction (22/12/2026):** condition `deterministic` is verifier v3 after the polarity-guard and whole-token number-grounding fixes. Its held-out result is now diagnostic (the correction inspected held-out cases); the pre-review numbers are in git commit 05643e8. Corrected v3: strict 80, verdict 96, sources 7B 91 / 3B 8 / 7b+polarity 1. H044 is no longer polarity-relabelled.
 
-Base prompt v3, BM25 top_k=5, year filtering. Three candidate conditions issued from qwen2.5:7b and qwen2.5:3b; deterministic/NLI verifier selects among those candidate answers and never rewrites answers. AI answer-correctness labels reused from the new 4-scorer base scoring; no threshold tuning on this held-out set.
+Base prompt v3, BM25 top_k=5, year filtering. Three candidate conditions issued from qwen2.5:7b and qwen2.5:3b; deterministic/NLI verifier selects among those candidate answers and never rewrites answers. AI answer-correctness labels reused from the new 4-scorer base scoring. The original v3 was not tuned on this held-out set; the later review correction was informed by held-out cases.
 
 ## Results
 
@@ -10,7 +10,7 @@ Base prompt v3, BM25 top_k=5, year filtering. Three candidate conditions issued 
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 3b | 59 | 12 | 29 | 85 | 59 | 98 | 0.6216 |
 | 7b | 77 | 6 | 17 | 89 | 76 | 100 | 0.678 |
-| deterministic | 80 | 4 | 16 | 97 | 80 | 100 | 0.6683 |
+| deterministic | 80 | 4 | 16 | 96 | 80 | 100 | 0.6683 |
 | v2 | 78 | 6 | 16 | 94 | 78 | 100 | 0.6667 |
 
 ## Comparison to 7B
@@ -21,8 +21,8 @@ Base prompt v3, BM25 top_k=5, year filtering. Three candidate conditions issued 
 - Strict regressed: (none)
 - Answer-correct improved: H063, H090, H093
 - Answer-correct regressed: (none)
-- Sources: {'7b': 90, '7b+polarity': 2, '3b': 8}
-- Triggers: {'none': 90, 'polarity': 2, 'deterministic_false_abstention_rescue': 7, 'deterministic_dangling_list_completion': 1}
+- Sources: {'7b': 91, '7b+polarity': 1, '3b': 8}
+- Triggers: {'none': 91, 'polarity': 1, 'false_abstention_rescue': 7, 'dangling_list_completion': 1}
 
 ### v2
 

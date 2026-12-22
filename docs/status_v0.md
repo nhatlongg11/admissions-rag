@@ -110,7 +110,7 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Hạn chế: held-out chưa có câu `insufficient`; 2027 chỉ 5 câu; cross-year counterparts là cố ý; `HUST-2026-CAPNHAT` vẫn chưa index.
 - Chi tiết: `eval/holdout_v3_review_summary.md`; review reports `eval/reviews/holdout_v3_review_1..4.md`.
 
-## Held-out seed v3 — clean ablation (100 câu)
+## Held-out seed v3 — ablation + review correction (100 câu)
 
 - Chạy đúng config: prompt v3, BM25 top_k=5, lọc năm; 3B/7B sinh câu trả lời mới; 4 AI scorer cho mỗi model; deterministic/NLI chỉ chọn giữa candidate 3B/7B đã sinh, không viết lại answer.
 - Kết quả: 3B strict 59 (answer correct 59, verdict 85, citation 0.6216); 7B strict 76 (answer correct 77, verdict 89, citation 0.678); **verifier v3 (deterministic candidate selection) strict 80 (+4 so với 7B, 0 regression)**; **v2/NLI strict 78 (+2, 0 regression)**. V3 citation 0.6683.
@@ -120,19 +120,19 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - v1 chưa rerun trên held-out; cần sinh/scoring answer mới.
 - Chi tiết: `eval/results/heldout_v3_ablation.report.md`; `heldout_v3_ablation.summary.json`; raw predictions `answer_holdout_v3_qwen2.5-3b/7b.jsonl`; scoring `answer_scoring_holdout_v3_3b/7b.jsonl`.
 - **Báo cáo tiếng Anh đầy đủ (22/12/2026):** `docs/verifier_v3_report_en.md` — phương pháp, kết quả dev/held-out, paired stats, human validation, error analysis 20 ca fail còn lại và limitations. Số liệu thống kê: `eval/results/verifier_v3_analysis.json`.
+- **Review correction 22/12/2026:** polarity guard được siết (chỉ đổi khi “Không” đứng riêng hoặc `không + predicate` trực tiếp của câu hỏi “có … không?”), number grounding so khớp token số nguyên; thêm test. Held-out post-review: strict 80 (giữ), verdict **96** (trước 97), answer correct 80; nguồn 7B 91 / 3B 8 / 7b+polarity 1 (trước 90/8/2). Dev giữ nguyên strict 81, verdict 95. Vì sửa dựa trên held-out, v3 post-review không còn là held-out tinh khiết; cần held-out mới cho công bố.
 
 ## Chưa có / cần làm
 
 - Đã có **100 câu seed v2** (Q001–Q100, human review 100/100) và **100 câu held-out seed v3** (H001–H100, AI review 100%, human spot-check 30/30 OK).
-- Verifier v2/NLI trên held-out chỉ +2 strict, thua v3 deterministic (+4); đã chốt v3 deterministic, đang chờ human answer scoring.
+- Verifier v2/NLI trên held-out chỉ +2 strict, thua v3 deterministic (+4); đã chốt v3 deterministic; human answer scoring đã hoàn tất 30/30 agreement.
 - Hybrid retrieval chưa vượt BM25; cần tinh chỉnh fusion / kiểm tra theo nhóm câu hỏi.
 - Dense/hybrid answer-level chưa chạy (mới chạy retrieval).
-- Human spot-check độc lập của answer scoring chưa có; hiện mới lead-agent spot-check các ca bất đồng/high-impact.
 - Văn bản Bộ GD&ĐT chưa có trong corpus; mới có văn bản HUST.
-- Human eval, báo cáo tiếng Anh, demo UI.
+- Chưa có held-out mới cho v3 post-review; chưa có human eval toàn bộ 100; chưa có demo UI.
 
 ## Việc tiếp theo
 
-1. Human answer-scoring spot-check đã hoàn tất 30/30 agreement; trước khi làm NLI mới, nên viết báo cáo tiếng Anh/error analysis. Không tune verifier v3/threshold trên held-out.
-2. Sau held-out: cải thiện citation selection cho v2 (đang giảm precision) và xử lý Q036/Q065/Q079; giữ 7B mạnh ở câu có/không.
-3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.
+1. Xin feedback cho `docs/verifier_v3_report_en.md`; không tune thêm v3 trên held-out v3 (post-review đã không còn tinh khiết).
+2. Nếu làm v4: tạo dev mới + held-out mới; ưu tiên table/list extraction (5 lỗi), multi-part (4), retrieval misses (4).
+3. Bổ sung văn bản Bộ GD&ĐT và OCR `HUST-2026-CAPNHAT` nếu muốn mở coverage.

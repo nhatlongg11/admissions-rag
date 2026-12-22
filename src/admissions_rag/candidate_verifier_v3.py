@@ -1,4 +1,4 @@
-"""Verifier v3: deterministic candidate selection (no NLI, no LLM rewriting).
+"""Verifier v3 (post-review): deterministic candidate selection (no NLI, no LLM rewriting).
 
 The verifier keeps the 7B answer by default and may select the 3B alternative only
 under deterministic, auditable constraints:
@@ -6,7 +6,9 @@ under deterministic, auditable constraints:
   list connector; and
 - the 3B candidate is valid, non-abstaining, all its numbers are grounded, and
   count questions contain an actual number (not just a table reference).
-A deterministic yes/no polarity guard may change only the verdict label.
+A narrowly scoped yes/no polarity guard may change only the verdict label when
+the answer directly negates the question's "có ... không?" predicate or starts
+with a standalone "Không"; an arbitrary occurrence of "không" is not enough.
 
 Gold labels/answers are never used at inference.
 """
@@ -20,6 +22,13 @@ from .constraint_verifier import extract_question_constraints
 
 NUM_RE = re.compile(r"\d+(?:[.,]\d+)?")
 DANGLING_RE = re.compile(r"(?:hoặc|và|;|\+)\s*[.;]?\s*$")
+YES_NO_PREDICATE_RE = re.compile(r"\bcó\s+(.+?)\s*(?:hay\s+)?không\s*\?*\s*$", re.IGNORECASE | re.DOTALL)
+LEADING_NEGATION_RE = re.compile(r"^không(?:\s*[,.;:!?]|\s*$)")
+
+
+def numeric_tokens(text: str | None) -> list[str]:
+    """Split text into whole numeric tokens; '5' is not a token of '2025'."""
+    return NUM_RE.findall(text or "")
 
 
 def parse_answer(record: dict[str, Any]) -> AnswerOut | None:
@@ -44,12 +53,39 @@ def dangling_answer(answer: str | None) -> bool:
     return bool(DANGLING_RE.search(text)) or text.endswith("+")
 
 
+def negates_yes_no_question(question: str, answer: str | None) -> bool:
+    """Return True only for a direct negative answer to a 'có ... không?' question.
+
+    Accepted patterns are deliberately narrow:
+    - the answer starts with a standalone "Không" (followed by punctuation/end), or
+    - the answer contains "không " followed by the first words of the predicate
+      after "có" in the question (e.g. "có kiểm tra ... không?" / "không kiểm tra ...").
+
+    This avoids flipping entailed answers such as "được đăng ký không quá 5
+    nguyện vọng", where "không" is part of a quantitative modifier rather than
+    a denial of the yes/no proposition.
+    """
+    text = re.sub(r"\s+", " ", (answer or "").strip().lower())
+    if not text:
+        return False
+    if LEADING_NEGATION_RE.search(text):
+        return True
+    match = YES_NO_PREDICATE_RE.search(question.strip())
+    if not match:
+        return False
+    predicate_words = re.findall(r"\w+", match.group(1).lower())[:4]
+    if not predicate_words:
+        return False
+    phrase = r"\bkhông\s+" + r"\s+".join(map(re.escape, predicate_words)) + r"\b"
+    return re.search(phrase, text) is not None
+
+
 def grounded_number_ratio(answer: str | None, evidence_texts: list[str]) -> float | None:
-    numbers = NUM_RE.findall(answer or "")
-    if not numbers:
+    answer_numbers = numeric_tokens(answer)
+    if not answer_numbers:
         return None
-    evidence = "\n".join(evidence_texts)
-    return sum(1 for n in numbers if n in evidence) / len(numbers)
+    evidence_numbers = {token for text in evidence_texts for token in numeric_tokens(text)}
+    return sum(1 for number in answer_numbers if number in evidence_numbers) / len(answer_numbers)
 
 
 def numbers_grounded(answer: str | None, evidence_texts: list[str]) -> bool:
@@ -108,13 +144,16 @@ def verify_candidate_v3(
             source = "3b"
             diagnostics["trigger"] = "dangling_list_completion"
 
-    if final is not None and constraints.get("is_yes_no") and final.verdict == "entailed":
-        normalized = (final.answer or "").strip().lower()
-        if "không" in normalized and not normalized.startswith(("có", "đúng")):
-            final = final.model_copy(update={"verdict": "contradicted"})
-            diagnostics["polarity_guard"] = True
-            if source == "7b":
-                source = "7b+polarity"
+    if (
+        final is not None
+        and constraints.get("is_yes_no")
+        and final.verdict == "entailed"
+        and negates_yes_no_question(question, final.answer)
+    ):
+        final = final.model_copy(update={"verdict": "contradicted"})
+        diagnostics["polarity_guard"] = True
+        if source == "7b":
+            source = "7b+polarity"
 
     diagnostics["final_source"] = source
     diagnostics["constraints"] = constraints

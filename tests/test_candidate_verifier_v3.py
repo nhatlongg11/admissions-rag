@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from admissions_rag.candidate_verifier_v3 import verify_candidate_v3
+from admissions_rag.candidate_verifier_v3 import numbers_grounded, verify_candidate_v3
 
 
 def pred(answer, verdict="entailed", valid=True, ids=None):
@@ -55,3 +55,37 @@ def test_v3_dangling_list_and_polarity_guard():
     result2 = verify_candidate_v3("A02 có nằm trong danh sách không?", 2026, yesno, pred("Khác"), evidence("A02 không nằm"))
     assert result2["final"]["verdict"] == "contradicted"
     assert result2["diagnostics"]["polarity_guard"] is True
+
+
+def test_v3_number_grounding_uses_whole_tokens_not_substrings():
+    assert numbers_grounded("5", ["Năm 2025 có 5 chỉ tiêu."])
+    assert not numbers_grounded("5", ["Năm 2025 có 20 chỉ tiêu."])
+    assert numbers_grounded("25", ["Năm 2025 có 25 chỉ tiêu."])
+
+
+def test_v3_polarity_guard_does_not_flip_a_quantifier_negation():
+    # "không quá 5" affirms an upper bound; it is not a "Không" answer.
+    base = pred("Thí sinh được đăng ký không quá 5 nguyện vọng.", ids=["E1"])
+    result = verify_candidate_v3(
+        "Thí sinh có được đăng ký không quá 5 nguyện vọng không?",
+        2026,
+        base,
+        pred("Khác"),
+        evidence("Thí sinh được đăng ký không quá 5 nguyện vọng."),
+    )
+    assert result["final"]["verdict"] == "entailed"
+    assert result["diagnostics"]["polarity_guard"] is False
+
+
+def test_v3_polarity_guard_catches_direct_predicate_negation():
+    # Non-leading "không" can still be a direct denial when it negates the question predicate.
+    base = pred("Nhằm đánh giá hiểu biết xã hội, không kiểm tra kiến thức học tập.", ids=["E1"])
+    result = verify_candidate_v3(
+        "Nội dung phỏng vấn có kiểm tra kiến thức học tập của thí sinh không?",
+        2026,
+        base,
+        pred("Khác"),
+        evidence("Không kiểm tra kiến thức học tập."),
+    )
+    assert result["final"]["verdict"] == "contradicted"
+    assert result["diagnostics"]["polarity_guard"] is True

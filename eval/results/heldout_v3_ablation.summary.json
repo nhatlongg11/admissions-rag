@@ -57,7 +57,7 @@
         "partial": 4,
         "incorrect": 16
       },
-      "verdict_match": 97,
+      "verdict_match": 96,
       "strict_correct": 80,
       "valid_json": 100,
       "citation_precision_avg": 0.6683,
@@ -65,7 +65,7 @@
         "wrong_fact": 8,
         "off_topic": 6,
         "incomplete": 5,
-        "wrong_verdict": 3,
+        "wrong_verdict": 4,
         "wrong_polarity": 2,
         "table_reading": 1,
         "abstention_error": 1
@@ -139,7 +139,7 @@
     },
     "deterministic": {
       "delta_answer_correct_incorrect": -1,
-      "delta_verdict_match": 8,
+      "delta_verdict_match": 7,
       "delta_strict": 4,
       "strict_fixed": [
         "H040",
@@ -155,15 +155,15 @@
       ],
       "answer_correct_regressed": [],
       "source_counts": {
-        "7b": 90,
-        "7b+polarity": 2,
+        "7b": 91,
+        "7b+polarity": 1,
         "3b": 8
       },
       "trigger_counts": {
-        "none": 90,
-        "polarity": 2,
-        "deterministic_false_abstention_rescue": 7,
-        "deterministic_dangling_list_completion": 1
+        "none": 91,
+        "polarity": 1,
+        "false_abstention_rescue": 7,
+        "dangling_list_completion": 1
       }
     },
     "v2": {
@@ -213,5 +213,15 @@
     "max_elapsed_s": 38.65,
     "nli_calls": 8
   },
-  "scoring_note": "Unchanged/selected candidate answer content reuses the 4-AI-scorer baseline labels of 3B and 7B. Selections only choose among existing candidate answers; strict/verdict are recomputed from the final selected verdict."
+  "scoring_note": "Unchanged/selected candidate answer content reuses the 4-AI-scorer baseline labels of 3B and 7B. Selections only choose among existing candidate answers; strict/verdict are recomputed from the final selected verdict.",
+  "review_correction": {
+    "date": "2026-12-22",
+    "note": "deterministic condition is v3 after narrowing the yes/no polarity guard and whole-token number grounding; held-out is post-review diagnostic rather than pristine. Pre-review numbers are in git commit 05643e8.",
+    "corrected_v3_verdict_match": 96,
+    "corrected_v3_sources": {
+      "7b": 91,
+      "3b": 8,
+      "7b+polarity": 1
+    }
+  }
 }

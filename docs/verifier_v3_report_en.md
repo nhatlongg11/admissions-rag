@@ -6,7 +6,9 @@
 
 Vietnamese university-admission regulations are multi-document, tabular, and revised frequently. We study answer verification in a constraint-aware retrieval-augmented question-answering pipeline over five official Hanoi University of Science and Technology (HUST) documents for the 2025–2027 admission cycles (306 indexed chunks). A qwen2.5:7b generator is a strong baseline, but LLM verifiers that rewrite its answers over-correct; a multilingual NLI gate also failed to improve a simpler policy on held-out data. We therefore freeze **Verifier v3**, a deterministic candidate selector over a qwen2.5:7b base answer and a qwen2.5:3b alternative. It never rewrites free text. It selects the alternative only when the base is invalid or abstains (or ends an open answer with a dangling list connector) and the alternative passes explicit number-grounding and count-answer constraints; one narrow yes/no polarity rule may change only the verdict label.
 
-On a new 100-question held-out set, v3 improves **strict accuracy from 76.0 to 80.0**, verdict match from 89 to 97, and answer correctness from 77 to 80, with no strict regressions. The same +4 strict and +3 answer-correct improvements appear on the 100-question development set (77→81 strict). A blind, risk-focused human audit of 30 answer cards agrees with **all 30 AI labels** (v3 22/22, 7B 8/8). The strict gain is nevertheless not statistically significant at n=100 (exact paired McNemar p = 0.125); it is consistent in direction across two sets but needs a larger evaluation. The remaining 20 held-out failures are concentrated in table/list extraction (5), entity/date/scope/condition confusion (6), incomplete multi-part answers (4), negation/polarity (3), one low-information alternative selection, and one residual abstention. Four of the 20 failures coincide with top-5 retrieval misses, whereas the gold evidence page was retrieved for the other 16.
+On a new 100-question held-out set, v3 improves **strict accuracy from 76.0 to 80.0**, verdict match from 89 to 96, and answer correctness from 77 to 80, with no strict regressions. The same +4 strict and +3 answer-correct improvements appear on the 100-question development set (77→81 strict). A blind, risk-focused human audit of 30 answer cards agrees with **all 30 AI labels** (v3 22/22, 7B 8/8). The strict gain is nevertheless not statistically significant at n=100 (exact paired McNemar p = 0.125); it is consistent in direction across two sets but needs a larger evaluation. The remaining 20 held-out failures are concentrated in table/list extraction (5), entity/date/scope/condition confusion (6), incomplete multi-part answers (4), negation/polarity (3), one low-information alternative selection, and one residual abstention. Four of the 20 failures coincide with top-5 retrieval misses, whereas the gold evidence page was retrieved for the other 16.
+
+> **Post-review correction (22 December 2026).** The first v3 release used an over-broad yes/no polarity rule (any "không" not at the start) and substring number grounding. The rule is now limited to a standalone leading "Không" or a direct `không + question-predicate` match, and numbers are compared as whole numeric tokens. Corrected held-out results: strict 80 (unchanged), verdict match 96 (was 97), answer correct 80, and 9 changed items (8 3B selections, one polarity relabel; 91 keep 7B). H044 is no longer relabelled (its answer was already wrong). Seed v2 is unchanged (strict 81, verdict 95). Because this correction was prompted by inspecting held-out errors, the corrected v3 no longer has a pristine held-out set; a fresh benchmark is needed for a clean evaluation. The original pre-review values are preserved in git commit 05643e8.
 
 ## 1. Introduction
 
@@ -20,7 +22,7 @@ The present report freezes **Verifier v3**, the current system of record. The gu
 - **RQ2:** Which failure modes remain, and are they retrieval failures, table-reading failures, or other reasoning/selection failures?
 - **RQ3:** Do earlier LLM and NLI verifiers add value compared with the simpler deterministic selector?
 
-**Contributions.** (i) A new AI-reviewed, human-spot-checked 100-question held-out set with verified source quotes and year/type metadata. (ii) A deterministic candidate-selection verifier that uses no NLI model and no LLM at verification time. (iii) A clean evaluation on held-out data with paired statistics and a blind human answer-scoring audit. (iv) A structured error analysis of the 20 remaining failures. (v) An explicit negative result: the NLI design tested here does not generalise better than deterministic selection.
+**Contributions.** (i) A new AI-reviewed, human-spot-checked 100-question held-out set with verified source quotes and year/type metadata. (ii) A deterministic candidate-selection verifier that uses no NLI model and no LLM at verification time. (iii) A held-out evaluation with paired statistics and a blind human answer-scoring audit. (iv) A structured error analysis of the 20 remaining failures. (v) An explicit negative result: the NLI design tested here does not generalise better than deterministic selection. (vi) A post-review correction log that separates the pre-review and corrected numbers.
 
 ## 2. Data and evaluation
 
@@ -38,7 +40,7 @@ Composition: 2025: 15, 2026: 68, 2027: 17. Question types: condition 45, numeric
 
 ### 2.3 Held-out set: seed v3
 
-The held-out set contains 100 new questions (H001–H100) written from the same five documents. It was authored after seed-v2 experiments and was not used to tune thresholds or prompts. Four AI reviewers independently reviewed all 100 items; their 7 findings were resolved before freezing (duplicate H018/H034, three question-type errors, one answer-leaking preamble, and one scope/evidence mismatch). The final set has **127 gold-evidence quotes**, all verified against their cited page. A 30-question human spot-check found 30/30 OK (one note on H098 was checked and documented). The other 70 items are AI-reviewed but were not individually human-reviewed.
+The held-out set contains 100 new questions (H001–H100) written from the same five documents. It was authored after seed-v2 experiments and was not used to design the original v3 rules or prompts. Four AI reviewers independently reviewed all 100 items; their 7 findings were resolved before freezing (duplicate H018/H034, three question-type errors, one answer-leaking preamble, and one scope/evidence mismatch). The final set has **127 gold-evidence quotes**, all verified against their cited page. A 30-question human spot-check found 30/30 OK (one note on H098 was checked and documented). The other 70 items are AI-reviewed but were not individually human-reviewed. Selected held-out cases were inspected during the 22 December polarity-guard correction, so the corrected v3 metrics are post-review rather than pristine.
 
 | Property | Held-out seed v3 |
 |---|---:|
@@ -92,10 +94,10 @@ The decision policy is:
 
 1. **False-abstention rescue:** if b is invalid or has `verdict = insufficient`, and `alt_ok(a)`, use a.
 2. **Dangling-list completion:** else, if q is not a yes/no question, b has answered, b.answer ends with a dangling connector (`hoặc`, `và`, `;`, `+`), and `alt_ok(a)`, use a.
-3. **Polarity label guard:** after selection, if the final question is yes/no, the final verdict is `entailed`, the answer contains "không", and the answer does not start with "có" or "đúng", set the verdict to `contradicted` without changing the answer text.
+3. **Narrow polarity label guard:** after selection, if the question is yes/no, the final verdict is `entailed`, and the answer directly negates the question — either it starts with a standalone "Không" followed by punctuation/end, or it contains "không" immediately followed by the first words of the predicate after "có" in the question — set the verdict to `contradicted` without changing the answer text. An arbitrary occurrence of "không" (for example "được đăng ký không quá 5 nguyện vọng") is not sufficient.
 4. Otherwise keep b.
 
-The rule changes 10/100 held-out items: 8 items switch to the 3B alternative (7 false-abstention rescues and 1 dangling-list completion) and 2 items keep the 7B answer but change its polarity label; 90 items remain 7B. The verifier reads no gold data, uses no NLI, does not call an LLM, and takes about 0.007 s per question excluding candidate generation. It is therefore cheap and fully auditable.
+The rule changes 9/100 held-out items: 8 items switch to the 3B alternative (7 false-abstention rescues and 1 dangling-list completion) and 1 item keeps the 7B answer but changes its polarity label; 91 items remain 7B. Number grounding was also corrected to compare whole numeric tokens rather than substrings; this did not change any selected candidate in the held-out or development predictions. The verifier reads no gold data, uses no NLI, does not call an LLM, and takes about 0.006 s per question excluding candidate generation. It is therefore cheap and fully auditable.
 
 **Important scope statement.** This is a **candidate selector / reranker over two generators**, not a pure self-verifier of the 7B answer. The alternative 3B generator is part of the system. Its cost and failure modes are part of the method.
 
@@ -108,16 +110,16 @@ The v2 NLI implementation is retained as an archive, not as the default. We do n
 
 ## 4. Results
 
-### 4.1 Held-out seed v3 (clean test)
+### 4.1 Held-out seed v3 (post-review results; see correction note)
 
 | System | Answer correct | Partial | Incorrect | Verdict match | Strict | Schema valid | Citation precision |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | qwen2.5:3b | 59 | 12 | 29 | 85 | 59 | 98 | 0.6216 |
 | qwen2.5:7b | 77 | 6 | 17 | 89 | 76 | 100 | 0.6780 |
-| **Verifier v3** | **80** | **4** | **16** | **97** | **80** | **100** | **0.6683** |
+| **Verifier v3 (post-review)** | **80** | **4** | **16** | **96** | **80** | **100** | **0.6683** |
 | v2 (NLI, reference) | 78 | 6 | 16 | 94 | 78 | 100 | 0.6667 |
 
-Verifier v3 adds four strict-correct answers to the 7B base (H040, H063, H090, H093) and changes no strict-correct answer to incorrect. It improves answer correctness by three items (77→80) and verdict match by eight (89→97). Citation precision decreases slightly (0.6780→0.6683), and schema validity is unchanged at 100.
+Verifier v3 adds four strict-correct answers to the 7B base (H040, H063, H090, H093) and changes no strict-correct answer to incorrect. It improves answer correctness by three items (77→80) and verdict match by seven (89→96). Citation precision decreases slightly (0.6780→0.6683), and schema validity is unchanged at 100.
 
 ### 4.2 Development seed v2 (design set)
 
@@ -137,7 +139,7 @@ On the development set, v3 fixes Q005, Q027, Q039, and Q049, with no strict regr
 | None (7B kept) | 90 | 75 | — |
 | False-abstention rescue | 7 | 3 | H063, H090, H093 |
 | Dangling-list completion | 1 | 1 | none (H064 was already strict-correct in 7B) |
-| Polarity label guard | 2 | 1 | H040 (H044 content remained wrong) |
+| Polarity label guard | 1 | 1 | H040 |
 | **Total** | **100** | **80** | **4** |
 
 The four strict gains are:
@@ -168,7 +170,7 @@ Paired exact McNemar tests for v3 versus 7B on held-out v3 give:
 
 - **Strict:** 4 wins, 0 losses, two-sided p = 0.125.
 - **Answer content:** 3 wins, 0 losses, p = 0.25.
-- **Verdict match:** 8 wins, 0 losses, p = 0.0078.
+- **Verdict match:** 7 wins, 0 losses, p = 0.0156.
 
 The strict gain is therefore suggestive but not statistically significant at n=100. The verdict improvement is statistically larger because label-only fixes accumulate more discordant pairs. The development set shows the same pattern (strict p = 0.125, verdict p = 0.031, content p = 0.25).
 
@@ -188,7 +190,7 @@ Verifier v3 leaves **20 non-strict held-out questions**: 16 answer-incorrect and
 | Table/list extraction | 5 | H003, H005, H006, H007, H078 | Requested table cell or row was not extracted; output was generic or a copied wrong-row fragment. |
 | Wrong entity / date / scope / condition | 6 | H002, H014, H016, H018, H092, H098 | Wrong decision number/date, wrong training track, wrong eligibility condition, wrong threshold, or K01 scope restricted to BKA. |
 | Incomplete multi-part answer | 4 | H023, H047, H052, H100 | Answered one part but omitted XTTN method, interview-score procedure, degree information, or the right participation criterion. |
-| Negation / polarity | 3 | H044, H079, H094 | Remaining yes/no polarity failures; H044 content was generic even after the polarity label was corrected. |
+| Negation / polarity | 3 | H044, H079, H094 | Remaining yes/no polarity failures; H044 is an irrelevant condition list and its 7B verdict is entailed. |
 | Low-information alternative selection | 1 | H046 | A 3B rescue produced only "Hình thức phỏng vấn" instead of the two interview formats. |
 | Residual abstention | 1 | H088 | 7B said the fee was not in evidence although it is in the documents. |
 
@@ -201,7 +203,7 @@ The top-5 page hit rate on held-out v3 is 96/100. The four misses (H002, H088, H
 - **Table and list extraction (5).** H003 asks for the full name of ME-GU from Bảng 2; the model returns a general statement about talent admission. H005, H006, and H007 ask for cells from the XTTN tables (bonus points, ACT formula, specialised-class score) and receive generic descriptions of XTTN instead. H078 copies a table fragment (`K01) 55 MS2 ...`) rather than the MS2 score requirement (top 25% in the combination and top 20% in Mathematics). These cases had the gold page in top-5, so the bottleneck is likely table-aware prompting/extraction rather than page retrieval. The structured "table hints" from our earlier verifier are not part of v3; this is the largest single error family.
 - **Entity / date / scope / condition confusion (6).** H002 gives Decision 2797/QĐ-ĐHBK instead of 3030/QĐ-ĐHBK, and H014 gives 5730/QĐ-ĐHBK (a 2025 regulation) instead of 2466/QĐ-ĐHBK. H016 answers the ĐHCQ general conditions instead of the ĐTTX conditions. H018 lists the units that organise/issue certificates instead of the rule that the student must be under the managing unit. H092 substitutes "11 điểm" for the ĐTTX entry requirement (completion of a college/university programme with a diploma or pending-diploma confirmation). H098 says K01 applies only to BKA rather than to all admission codes. These errors require checking the exact target entity and qualifier, not merely lexical overlap.
 - **Incomplete multi-part answers (4).** H023 gives only 2 of 3 ĐTTX admission methods (omits XTTN). H047 gives the maximum interview score (20) but not the averaging/rounding procedure. H052 gives the three programme models and durations but omits the degrees. H100 gives current graduation criteria rather than the criterion "participated in the 2026 THPT examination organised by the Ministry/Departments". The human audit agreed with the `partial` labels. These are likely best addressed with explicit required-slot decomposition rather than a tolerance relaxation.
-- **Negation / polarity (3).** H079 says PFIEV/EEEP uses D01, and H094 says students may apply directly to talent programmes; both gold answers are "Không". H044 is a "Rô bốt và máy thông minh/IT1" exclusion question; the polarity guard corrected its verdict, but its answer content remained an irrelevant condition list. The deterministic polarity guard only relabels answers that already contain "không"; it cannot repair a wrong positive claim emitted by the chosen candidate. Two of the three are among the 8 alternative selections made by v3.
+- **Negation / polarity (3).** H079 says PFIEV/EEEP uses D01, and H094 says students may apply directly to talent programmes; both gold answers are "Không". H044 is a "Rô bốt và máy thông minh/IT1" exclusion question; its answer is an irrelevant condition list and its 7B verdict remains entailed. The corrected polarity guard no longer relabels H044 because its "không" is part of "không quá 3 năm", not a direct denial of the question's predicate. The guard can only relabel direct negative answers; it cannot repair a wrong positive claim emitted by the chosen candidate. One of the three (H079) is among the 8 alternative selections made by v3.
 - **Selection artifacts and abstention (2).** H046 is a low-information 3B answer selected by false-abstention rescue. H088 is a residual false abstention with no alt selected (and a retrieval miss). The alternative-selection trigger is useful when the 3B answer is actually correct but has low precision: 3 of 7 false-abstention triggers fixed a strict error, while 4 selected incorrect alternatives (no strict regressions because the 7B candidate was already wrong).
 
 ### 5.3 Development-set residual errors
@@ -225,7 +227,7 @@ The NLI gate used maximum entailment over top-5 evidence with thresholds fixed o
 - **Scoring.** Each 100-answer set was judged by four AI scorer batches, 25 questions each; it is not four independent judges per item. The blind human audit agrees on 30/30 cards but is risk-focused and covers only 30 answer cards; there is no full human evaluation of all 100.
 - **Question human review.** Thirty held-out questions were human spot-checked; 70 were AI-reviewed only. The question-level human sample is separate from the answer-label audit.
 - **Coverage.** `HUST-2026-CAPNHAT` is an unindexed scan; all 2026 answers depend on the indexed TTTS/QC/XTTN texts. The 2027 plan is a draft. There are no Ministry of Education documents in the corpus.
-- **Benchmark composition.** Held-out v3 has no gold-insufficient items, so it tests false abstention but not true abstention recall. Cross-year parallel items exist by design. The held-out set was used for one clean ablation; no threshold tuning was performed on it.
+- **Benchmark composition.** Held-out v3 has no gold-insufficient items, so it tests false abstention but not true abstention recall. Cross-year parallel items exist by design. The pre-review v3 ablation used this set without tuning; the post-review polarity correction inspected held-out cases, so the corrected numbers are diagnostic rather than a pristine holdout.
 - **Cost.** Candidate generation dominates. In this local 4GB-VRAM setup, held-out 7B generation averaged 53.7 s/question (median 53.3 s) and 3B generation averaged 7.1 s; v3 verification was 0.007 s/question excluding generation. These times are hardware- and prompt-dependent.
 
 ### 6.4 Future work
@@ -234,7 +236,7 @@ The error analysis suggests concrete next steps: (i) table-aware retrieval and p
 
 ## 7. Conclusion
 
-Verifier v3 is frozen as the main system: a deterministic, NLI-free candidate selector that recovers grounded 3B answers when the 7B baseline abstains or leaves a dangling list, and applies a narrow polarity label rule. On held-out v3 it improves strict accuracy from 76 to 80, answer correctness from 77 to 80, and verdict match from 89 to 97, with no strict regressions. The same +4 strict improvement appears on seed v2. A blind human audit supports the AI labels on 30/30 answer cards. The gain is small and not statistically significant at n=100; the remaining errors are dominated by table/list extraction, entity/date/scope confusion, incomplete multi-part answers, and negation. V3 is a useful, auditable baseline for constraint-aware RAG, not a solved verifier.
+Verifier v3 is frozen as the main system: a deterministic, NLI-free candidate selector that recovers grounded 3B answers when the 7B baseline abstains or leaves a dangling list, and applies a narrow polarity label rule. On held-out v3 (post-review) it improves strict accuracy from 76 to 80, answer correctness from 77 to 80, and verdict match from 89 to 96, with no strict regressions. The same +4 strict improvement appears on seed v2. A blind human audit supports the AI labels on 30/30 answer cards. The gain is small and not statistically significant at n=100; the remaining errors are dominated by table/list extraction, entity/date/scope confusion, incomplete multi-part answers, and negation. V3 is a useful, auditable baseline for constraint-aware RAG, not a solved verifier.
 
 ---
 
@@ -251,7 +253,7 @@ Verifier v3 is frozen as the main system: a deterministic, NLI-free candidate se
 | H016 | condition | incorrect | scope/condition | Answers ĐHCQ conditions, not ĐTTX general conditions. |
 | H018 | condition | incorrect | scope/condition | Lists issuing units instead of certificate-validity rule. |
 | H023 | lookup | partial | incomplete | Omits XTTN from the three ĐTTX methods. |
-| H044 | negation | incorrect | negation/polarity | Verdict was corrected but answer remains an irrelevant condition list. |
+| H044 | negation | incorrect | negation/polarity | Answer is an irrelevant condition list; its 7B `entailed` verdict is wrong too. |
 | H046 | lookup | incorrect | low-info candidate | 3B rescue selected only "Hình thức phỏng vấn". |
 | H047 | numeric | partial | incomplete | Gives 20 points but not the averaging/rounding procedure. |
 | H052 | lookup | partial | incomplete | Three models/durations but no degree information. |
@@ -284,7 +286,7 @@ python tools\run_verifier_v3.py `
 - `tools/run_verifier_v3.py` — held-out/dev runner.
 - `docs/verifier_v3_spec.md` — short specification and result summary.
 - `eval/questions_holdout_v3.jsonl` — 100 held-out questions and evidence.
-- `eval/results/heldout_v3_ablation.report.md` — full clean ablation report.
+- `eval/results/heldout_v3_ablation.report.md` — full ablation report (pre-review numbers; see correction note).
 - `eval/results/verifier_v3_analysis.json` — report statistics, per-type/year breakdowns, paired tests, failure lists.
 - `eval/holdout_v3_human_answer_review_30.md` — blind human answer-label audit.
 - `eval/results/answer_scoring_spotcheck30_agreement.json` — AI/human agreement details.

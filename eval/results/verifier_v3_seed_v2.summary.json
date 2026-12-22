@@ -12,7 +12,7 @@
     "false_abstention_rescue": 5
   },
   "valid_json": 98,
-  "mean_elapsed_s": 0.008,
-  "max_elapsed_s": 0.035,
+  "mean_elapsed_s": 0.005,
+  "max_elapsed_s": 0.01,
   "verifier": "v3 deterministic candidate selection (3B/7B); no NLI, no LLM rewriting"
 }

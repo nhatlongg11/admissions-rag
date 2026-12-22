@@ -5,7 +5,7 @@
 > Tài liệu lộ trình: `F:\RAG_LEARNING.docx` (Impact Edition 2.0).
 > Báo cáo trạng thái: `docs/status_v0.md`.
 
-## Snapshot v0 (20/12/2026)
+## Snapshot hiện tại (cập nhật 22/12/2026)
 
 - **Dữ liệu:** Đại học Bách khoa Hà Nội (HUST), các năm 2025–2027; 5 tài liệu chính thức được index, **306 chunks**. HUST-2026-CAPNHAT là PDF scan nên tạm bỏ.
 - **Benchmark seed:** 100 câu hỏi (`eval/questions.jsonl`, seed v2), 99 câu có gold evidence + 1 câu `insufficient`. AI cross-review: 100/100 (`eval/review_seed_v2.md`). Human review: 100/100 (`eval/human_review_round2.md`); 98 OK, Q026 giữ `insufficient` có chủ đích, Q030 đã sửa theo nguồn; cả hai đã được xác nhận. Review sheet HTML: `eval/review_pack_seed_v2.html`. Cảnh báo: `HUST-2026-CAPNHAT` là PDF scan chưa index.
@@ -16,11 +16,12 @@
 - **Full 7B vs 3B (100 câu, seed v2):** 3B 70 correct / 6 partial / 24 incorrect, strict 69/100, verdict 86/100, citation 0.5104. 7B **78 correct / 8 partial / 14 incorrect, strict 77/100, verdict 89/100, citation 0.6646**. Schema: 3B 99/100, 7B 98/100. 7B latency mean 27.26s vs 3B 5.45s; peak VRAM 3560 MiB (đo ở lượt 69 câu). Fixed strict 14; regressed 6 (Q005, Q036, Q039, Q049, Q065, Q079). Báo cáo: `eval/results/answer_scoring_3b_vs_7b_full.report.md`; spot-check: `eval/results/answer_scoring_3b_vs_7b_full_spotcheck.md`.
 - **Constraint-aware verifier v1 (100 câu):** 3B verifier + guardrails; base 7B strict 77 → v1 **79** (Q027 label, Q049 false-abstention rescue; 0 regression); answer correct 78→79, verdict 89→91. Aggressive verifier sửa quá tay (nhiều câu đúng bị đổi); v1 vì vậy giữ base cho câu đã trả lời. Spec: `docs/verifier_v1_spec.md`; báo cáo: `eval/results/verifier_v1_ablation.report.md`.
 - **Constraint/NLI verifier v2 (100 câu):** deterministic constraints + multilingual mDeBERTa NLI trên candidate pool 3B/7B. Base 7B strict 77 → v2 **81** (+4), verdict 89→93, answer correct 78→81; strict fixed Q005/Q027/Q039/Q049, 0 regression; citation precision giảm 0.6646→0.6452. v2 chọn 3B cho Q005/Q039/Q049/Q088. Spec: `docs/verifier_v2_spec.md`; báo cáo: `eval/results/verifier_v2_ablation.report.md`.
-- **Verifier v3 — chốt hướng deterministic candidate selection:** bỏ NLI và LLM rewriting; chỉ chọn giữa 3B/7B bằng constraint gate. Held-out v3: strict **80** (+4 so với 7B), verdict 97, answer correct 80, citation 0.6683, 0 regression. Dev seed v2: strict 81 (bằng v2 NLI nhưng đơn giản hơn). Spec: `docs/verifier_v3_spec.md`; **báo cáo tiếng Anh đầy đủ + error analysis: `docs/verifier_v3_report_en.md`**; code: `src/admissions_rag/candidate_verifier_v3.py`, `tools/run_verifier_v3.py`.
+- **Verifier v3 — chốt hướng deterministic candidate selection:** bỏ NLI và LLM rewriting; chỉ chọn giữa 3B/7B bằng constraint gate. Held-out v3 (post-review): strict **80** (+4 so với 7B), verdict **96**, answer correct 80, citation 0.6683, 0 strict regression. Dev seed v2: strict 81, verdict 95 (bằng v2 NLI nhưng đơn giản hơn). Spec: `docs/verifier_v3_spec.md`; **báo cáo tiếng Anh đầy đủ + error analysis: `docs/verifier_v3_report_en.md`**; code: `src/admissions_rag/candidate_verifier_v3.py`, `tools/run_verifier_v3.py`.
+- **Review correction 22/12/2026:** đã siết polarity guard (chỉ đổi nhãn khi câu trả lời phủ định trực tiếp predicate của câu hỏi “có … không?” hoặc bắt đầu bằng “Không” đứng riêng; không đổi chỉ vì có chữ “không”) và sửa number grounding sang so khớp **token số nguyên** thay vì substring. Thêm test cho cả hai lỗi. Held-out sau sửa: strict **80** vẫn giữ, verdict **96** (trước 97), answer correct 80; nguồn: 7B 91, 3B 8, 7b+polarity 1 (trước: 90/8/2). Dev giữ nguyên strict 81, verdict 95. Vì bản sửa dùng quan sát held-out, v3 post-review không còn là held-out tinh khiết cho công bố; xem review note trong báo cáo.
 - **Held-out seed v3 (100 câu):** 25 câu 2025, 70 câu 2026, 5 câu 2027; 87 entailed / 13 contradicted. 4 AI reviewer độc lập review 100% (93 OK, 7 findings; đã sửa H018/H028/H030/H032/H034/H055/H100). **Human spot-check 30 câu: 30/30 OK** (H098 note đã kiểm tra link/page). File: `eval/questions_holdout_v3.jsonl`; review: `eval/holdout_v3_review_summary.md`; human: `eval/holdout_v3_human_review_30.md`; HTML: `eval/review_pack_holdout_v3_30.html`.
-- **Held-out v3 clean ablation (100 câu):** 3B strict 59; 7B strict 76 (answer correct 77, verdict 89, citation 0.678); **verifier v3 strict 80 (+4 over 7B); v2/NLI strict 78 (+2)**; không có strict regression. NLI threshold cố định từ seed v2 không generalize tốt hơn v3. Report: `eval/results/heldout_v3_ablation.report.md`; summary: `eval/results/heldout_v3_ablation.summary.json`.
+- **Held-out v3 ablation (bản pre-review; xem review correction ở trên):** 3B strict 59; 7B strict 76 (answer correct 77, verdict 89, citation 0.678); **verifier v3 strict 80 (+4 over 7B); v2/NLI strict 78 (+2)**; không có strict regression. NLI threshold cố định từ seed v2 không generalize tốt hơn v3. Report: `eval/results/heldout_v3_ablation.report.md`; summary: `eval/results/heldout_v3_ablation.summary.json`.
 - **Human answer-scoring spot-check:** **30/30 thẻ đồng thuận** với AI label (13 correct / 6 partial / 11 incorrect; v3 22/22, 7B 8/8). Mẫu risk-focused: tất cả câu v3 thay đổi, mọi câu partial, 8 câu random — không phải random toàn bộ 100. Chi tiết: `eval/holdout_v3_human_answer_review_30.md`; agreement: `eval/results/answer_scoring_spotcheck30_agreement.json`.
-- **Chưa có:** NLI mới chưa thử; v1 rerun trên held-out; human evaluation toàn bộ 100 câu; dense/hybrid answer-level; văn bản Bộ GD&ĐT; báo cáo tiếng Anh, demo UI.
+- **Chưa có:** NLI mới chưa thử; v1 rerun trên held-out; human evaluation toàn bộ 100 câu; dense/hybrid answer-level; văn bản Bộ GD&ĐT; held-out mới cho v3 post-review; demo UI.
 
 Lưu ý chất lượng dữ liệu: 2 PDF của HUST (Thông tin tuyển sinh 2026, Quy chế 2026) có trường ngày/ký hiệu để trống; cần xác minh bản ký khi trích dẫn. Năm 2027 là phương án dự kiến.
 
@@ -46,7 +47,7 @@ python tools\search.py "Năm 2027 tổng chỉ tiêu tuyển sinh là bao nhiêu
 python tools\evaluate_retrieval.py --filter-year --top-k 5
 python tools\evaluate_retrieval.py --no-filter-year --top-k 5
 
-# Hỏi–đáp khi đã cài Ollama (xem mục dưới)
+# Hỏi–đáp qua Ollama (đã cài trên máy này; xem mục dưới)
 python tools\ask.py "Năm 2027, chương trình liên kết quốc tế yêu cầu IELTS bao nhiêu?" --year 2027
 python tools\ask.py "..." --year 2027 --evidence-only
 
@@ -63,24 +64,30 @@ python tools\build_embeddings.py
 python tools\evaluate_retrieval.py --retriever dense --filter-year --top-k 5
 python tools\evaluate_retrieval.py --retriever hybrid --filter-year --top-k 5
 
-# Hỏi–đáp có kiểm chứng bằng NLI (verifier v2)
+# Verifier v2/NLI (archive — không phải hệ thống chính)
 python tools\run_verifier_v2.py
 python tools\score_verifier_v2.py
+
+# Verifier v3: chọn giữa prediction 7B/3B đã sinh (không gọi Ollama)
+python tools\run_verifier_v3.py --questions eval\questions_holdout_v3.jsonl --base eval\results\answer_holdout_v3_qwen2.5-7b.jsonl --alt eval\results\answer_holdout_v3_qwen2.5-3b.jsonl --out eval\results\verifier_v3_final_holdout_v3.jsonl --summary eval\results\verifier_v3_holdout_v3.summary.json
+
+# Kiểm tra sau khi sửa luật v3
+pytest -q
 ```
 
-Verifier v2 cần NLI dependency tùy chọn (`requirements-nli.txt`). Model NLI được tải từ Hugging Face ở lần chạy đầu tiên; nên chạy trên CUDA, vì CPU rất chậm. Xem `docs/verifier_v2_spec.md`.
+Verifier v3 không cần NLI dependency. Verifier v2 (archive) cần `requirements-nli.txt`; model NLI được tải từ Hugging Face ở lần chạy đầu tiên; xem `docs/verifier_v2_spec.md`.
 
 
 `answer.py` validate JSON của LLM bằng Pydantic (`AnswerOut`: verdict chỉ nhận
 `entailed | contradicted | insufficient`; `evidence_ids` phải có dạng `E1`, `E2`...; answer không rỗng).
-Nếu schema sai, chương trình thử sửa một lần qua `build_repair_prompt`. Kết quả được ghi vào
-`eval/results/answer_smoke_v1.jsonl` và `.summary.json`.
+Nếu schema sai, chương trình thử sửa một lần qua `build_repair_prompt`. `tools\ask.py` in kết quả ra màn hình;
+các lần chạy `tools\eval_answers.py` ghi prediction + summary vào `eval/results/`.
 
 > **PowerShell và tiếng Việt:** nếu câu hỏi truyền trực tiếp bị mất dấu (`t?ng ch? tiêu`), hãy dùng `--id Q...`
 > hoặc đổi console sang UTF-8 (`chcp 65001` và `[Console]::OutputEncoding = [System.Text.Encoding]::UTF8`).
 > Output JSON của model thường bọc trong ```json ... ```; `parse_json_response()` đã xử lý việc này.
 
-### Ollama (chưa cài trên máy này)
+### Ollama (đã cài và đã chạy thử trên máy này)
 
 ```powershell
 winget install --id Ollama.Ollama -e --accept-source-agreements --accept-package-agreements
@@ -89,7 +96,7 @@ ollama pull qwen2.5:7b
 ollama serve
 ```
 
-`tools\ask.py` sẽ gọi `http://localhost:11434`, model `qwen2.5:3b`, yêu cầu trả JSON có `verdict`, `answer`, `evidence_ids`. Nếu Ollama không chạy, script in các đoạn bằng chứng truy xuất được thay vì câu trả lời.
+`tools\ask.py` sẽ gọi `http://localhost:11434`; mặc định model `qwen2.5:3b` (truyền `--model qwen2.5:7b` cho bản 7B), yêu cầu trả JSON có `verdict`, `answer`, `evidence_ids`. Nếu Ollama không chạy, script in các đoạn bằng chứng truy xuất được thay vì câu trả lời.
 
 ## Cấu trúc thư mục
 
@@ -105,8 +112,11 @@ admissions-rag/
     annotation_guide.md
     lab_target.md        # thông tin lab, kế hoạch liên hệ (bạn trong lab: [removed])
     status_v0.md         # trạng thái + kết quả retrieval hiện tại
+    verifier_v3_spec.md  # luật v3 + kết quả post-review
+    verifier_v3_report_en.md  # báo cáo tiếng Anh + error analysis
   eval/
     questions.jsonl      # 100 câu seed + gold evidence
+    questions_holdout_v3.jsonl  # 100 câu held-out + gold evidence
     seed_questions.md    # 20 câu khung để viết tiếp
     sources.csv          # metadata tài liệu đã tải + hash
     results/             # kết quả eval retrieval (JSON)
@@ -117,6 +127,9 @@ admissions-rag/
     dense.py             # bge-m3 qua Ollama + RRF hybrid
     answer.py            # prompt v3 + Pydantic AnswerOut + retry + gọi Ollama
     verify.py            # semantic citation verifier
+    constraint_verifier.py      # verifier v1 + heuristic is_yes_no/asks_count
+    nli_verifier.py             # verifier v2/NLI (archive)
+    candidate_verifier_v3.py    # verifier v3 (hệ thống chính)
   tools/
     build_corpus.py
     build_embeddings.py
@@ -126,6 +139,8 @@ admissions-rag/
     search.py
     ask.py
     eval_answers.py
+    run_verifier_v3.py          # chạy v3 trên prediction 7B/3B đã lưu
+    analyze_verifier_v3.py      # thống kê báo cáo dev/held-out
   tests/
   requirements.txt
   pytest.ini
@@ -135,9 +150,9 @@ admissions-rag/
 
 ## Việc cần làm ngay
 
-1. Cài Ollama + pull `qwen2.5:3b`; chạy `tools\ask.py` trên 10 câu seed, lưu câu trả lời và lỗi.
-2. Bổ sung văn bản Bộ GD&ĐT vào corpus (Thông tư 08/2022, 06/2025, 06/2026 — kiểm tra hiệu lực trước).
-3. Mở rộng benchmark lên ~100 câu, gán nhãn kép 30–50 câu; thêm dense/hybrid baseline.
+1. Xin feedback cho `docs/verifier_v3_report_en.md`; không tune thêm v3 trên held-out v3 (sau review correction, nó không còn là test tinh khiết).
+2. Nếu làm v4: cần dev mới + held-out mới; ưu tiên table/list extraction (5 lỗi), multi-part answers (4), retrieval misses (4).
+3. Bổ sung văn bản Bộ GD&ĐT và `HUST-2026-CAPNHAT` (OCR) vào corpus nếu muốn mở coverage.
 
 ## Nguyên tắc
 

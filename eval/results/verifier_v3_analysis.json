@@ -8,7 +8,7 @@
         "partial": 4,
         "incorrect": 16
       },
-      "verdict_match": 97,
+      "verdict_match": 96,
       "strict": 80,
       "valid": 100,
       "citation_avg": 0.6683,
@@ -16,7 +16,7 @@
         "wrong_fact": 8,
         "off_topic": 6,
         "incomplete": 5,
-        "wrong_verdict": 3,
+        "wrong_verdict": 4,
         "wrong_polarity": 2,
         "table_reading": 1,
         "abstention_error": 1
@@ -82,7 +82,7 @@
         "n": 13,
         "strict": 10,
         "answer_correct": 10,
-        "verdict_match": 11
+        "verdict_match": 10
       },
       "numeric": {
         "n": 25,
@@ -108,7 +108,7 @@
         "n": 70,
         "strict": 51,
         "answer_correct": 51,
-        "verdict_match": 67
+        "verdict_match": 66
       },
       "2027": {
         "n": 5,
@@ -118,13 +118,13 @@
       }
     },
     "v3_sources": {
-      "7b": 90,
-      "7b+polarity": 2,
+      "7b": 91,
+      "7b+polarity": 1,
       "3b": 8
     },
     "v3_triggers": {
-      "none": 90,
-      "polarity": 2,
+      "none": 91,
+      "polarity": 1,
       "false_abstention_rescue": 7,
       "dangling_list_completion": 1
     },
@@ -171,12 +171,12 @@
         "answer_correct": 3
       },
       "none": {
-        "n": 90,
+        "n": 91,
         "strict": 75,
         "answer_correct": 75
       },
       "polarity": {
-        "n": 2,
+        "n": 1,
         "strict": 1,
         "answer_correct": 1
       }
@@ -188,9 +188,9 @@
         "mcnemar_exact_p": 0.125
       },
       "verdict_match": {
-        "v3_only": 8,
+        "v3_only": 7,
         "7b_only": 0,
-        "mcnemar_exact_p": 0.0078125
+        "mcnemar_exact_p": 0.015625
       },
       "answer_correct": {
         "v3_only": 3,
@@ -312,11 +312,12 @@
         "type": "negation",
         "answer_correct": "incorrect",
         "error_types": [
-          "off_topic"
+          "off_topic",
+          "wrong_verdict"
         ],
-        "source": "7b+polarity",
-        "trigger": "polarity",
-        "verdict_match": true,
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
         "reason": "Chép đoạn điều kiện đạt giải xét tuyển thẳng, không trả lời về IT1 cũng không nêu việc loại trừ IT1, IT2...; nhãn entailed sai so với contradicted."
       },
       {
