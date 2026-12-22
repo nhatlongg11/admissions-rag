@@ -121,6 +121,7 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Chi tiết: `eval/results/heldout_v3_ablation.report.md`; `heldout_v3_ablation.summary.json`; raw predictions `answer_holdout_v3_qwen2.5-3b/7b.jsonl`; scoring `answer_scoring_holdout_v3_3b/7b.jsonl`.
 - **Báo cáo tiếng Anh đầy đủ (22/12/2026):** `docs/verifier_v3_report_en.md` — phương pháp, kết quả dev/held-out, paired stats, human validation, error analysis 20 ca fail còn lại và limitations. Số liệu thống kê: `eval/results/verifier_v3_analysis.json`.
 - **Review correction 22/12/2026:** polarity guard được siết (chỉ đổi khi “Không” đứng riêng hoặc `không + predicate` trực tiếp của câu hỏi “có … không?”), number grounding so khớp token số nguyên; thêm test. Held-out post-review: strict 80 (giữ), verdict **96** (trước 97), answer correct 80; nguồn 7B 91 / 3B 8 / 7b+polarity 1 (trước 90/8/2). Dev giữ nguyên strict 81, verdict 95. Vì sửa dựa trên held-out, v3 post-review không còn là held-out tinh khiết; cần held-out mới cho công bố.
+- **Review lần 2:** chặn mọi answer mở đầu bằng “Có”/“Đúng” khỏi polarity guard (kể cả “Có, nhưng không…”), số nhiều dấu phân cách (`1.500.000`) giữ nguyên một token. Chạy lại 200 dòng: 0 thay đổi source/verdict; metrics giữ nguyên. Giới hạn chấp nhận: bỏ sót một số cách nói phủ định, không chuẩn hoá định dạng số. **Luật v3 đã đóng băng** — tag `verifier-v3-frozen-2026-12-22`; xem `docs/verifier_v3_freeze.md`.
 
 ## Chưa có / cần làm
 

@@ -18,6 +18,7 @@
 - **Constraint/NLI verifier v2 (100 câu):** deterministic constraints + multilingual mDeBERTa NLI trên candidate pool 3B/7B. Base 7B strict 77 → v2 **81** (+4), verdict 89→93, answer correct 78→81; strict fixed Q005/Q027/Q039/Q049, 0 regression; citation precision giảm 0.6646→0.6452. v2 chọn 3B cho Q005/Q039/Q049/Q088. Spec: `docs/verifier_v2_spec.md`; báo cáo: `eval/results/verifier_v2_ablation.report.md`.
 - **Verifier v3 — chốt hướng deterministic candidate selection:** bỏ NLI và LLM rewriting; chỉ chọn giữa 3B/7B bằng constraint gate. Held-out v3 (post-review): strict **80** (+4 so với 7B), verdict **96**, answer correct 80, citation 0.6683, 0 strict regression. Dev seed v2: strict 81, verdict 95 (bằng v2 NLI nhưng đơn giản hơn). Spec: `docs/verifier_v3_spec.md`; **báo cáo tiếng Anh đầy đủ + error analysis: `docs/verifier_v3_report_en.md`**; code: `src/admissions_rag/candidate_verifier_v3.py`, `tools/run_verifier_v3.py`.
 - **Review correction 22/12/2026:** đã siết polarity guard (chỉ đổi nhãn khi câu trả lời phủ định trực tiếp predicate của câu hỏi “có … không?” hoặc bắt đầu bằng “Không” đứng riêng; không đổi chỉ vì có chữ “không”) và sửa number grounding sang so khớp **token số nguyên** thay vì substring. Thêm test cho cả hai lỗi. Held-out sau sửa: strict **80** vẫn giữ, verdict **96** (trước 97), answer correct 80; nguồn: 7B 91, 3B 8, 7b+polarity 1 (trước: 90/8/2). Dev giữ nguyên strict 81, verdict 95. Vì bản sửa dùng quan sát held-out, v3 post-review không còn là held-out tinh khiết cho công bố; xem review note trong báo cáo.
+- **Second review fix (22/12/2026):** answer mở đầu bằng “Có”/“Đúng” không bao giờ bị đảo nhãn (kể cả có “không” ở mệnh đề sau); regex số giữ nguyên số nhiều dấu phân cách (`1.500.000` là một token). Đã thêm test cho cả hai. Chạy lại đủ 200 dòng dev + held-out: **không dòng nào đổi verdict/nguồn**; metrics giữ nguyên 80/96 (held-out) và 81/95 (dev). Giới hạn chấp nhận: bỏ sót cách diễn đạt phủ định khác (`không được phép…`), và không chuẩn hoá định dạng số. **Luật v3 đã đóng băng** theo tag `verifier-v3-frozen-2026-12-22` — xem `docs/verifier_v3_freeze.md`.
 - **Held-out seed v3 (100 câu):** 25 câu 2025, 70 câu 2026, 5 câu 2027; 87 entailed / 13 contradicted. 4 AI reviewer độc lập review 100% (93 OK, 7 findings; đã sửa H018/H028/H030/H032/H034/H055/H100). **Human spot-check 30 câu: 30/30 OK** (H098 note đã kiểm tra link/page). File: `eval/questions_holdout_v3.jsonl`; review: `eval/holdout_v3_review_summary.md`; human: `eval/holdout_v3_human_review_30.md`; HTML: `eval/review_pack_holdout_v3_30.html`.
 - **Held-out v3 ablation (bản pre-review; xem review correction ở trên):** 3B strict 59; 7B strict 76 (answer correct 77, verdict 89, citation 0.678); **verifier v3 strict 80 (+4 over 7B); v2/NLI strict 78 (+2)**; không có strict regression. NLI threshold cố định từ seed v2 không generalize tốt hơn v3. Report: `eval/results/heldout_v3_ablation.report.md`; summary: `eval/results/heldout_v3_ablation.summary.json`.
 - **Human answer-scoring spot-check:** **30/30 thẻ đồng thuận** với AI label (13 correct / 6 partial / 11 incorrect; v3 22/22, 7B 8/8). Mẫu risk-focused: tất cả câu v3 thay đổi, mọi câu partial, 8 câu random — không phải random toàn bộ 100. Chi tiết: `eval/holdout_v3_human_answer_review_30.md`; agreement: `eval/results/answer_scoring_spotcheck30_agreement.json`.
@@ -77,6 +78,8 @@ pytest -q
 
 Verifier v3 không cần NLI dependency. Verifier v2 (archive) cần `requirements-nli.txt`; model NLI được tải từ Hugging Face ở lần chạy đầu tiên; xem `docs/verifier_v2_spec.md`.
 
+`data/raw` và `data/processed` không được commit (tránh phát hành lại toàn văn). Để tái lập kết quả held-out v3: chạy `python tools\build_corpus.py` — script tải 5 PDF từ manifest nếu thiếu và tạo lại 306 chunks — rồi chạy lệnh `run_verifier_v3.py` ở trên và `python tools\analyze_verifier_v3.py`. Cần mạng tới các URL HUST trong manifest.
+
 
 `answer.py` validate JSON của LLM bằng Pydantic (`AnswerOut`: verdict chỉ nhận
 `entailed | contradicted | insufficient`; `evidence_ids` phải có dạng `E1`, `E2`...; answer không rỗng).
@@ -114,6 +117,7 @@ admissions-rag/
     status_v0.md         # trạng thái + kết quả retrieval hiện tại
     verifier_v3_spec.md  # luật v3 + kết quả post-review
     verifier_v3_report_en.md  # báo cáo tiếng Anh + error analysis
+    verifier_v3_freeze.md  # đóng băng luật + giới hạn đã chấp nhận
   eval/
     questions.jsonl      # 100 câu seed + gold evidence
     questions_holdout_v3.jsonl  # 100 câu held-out + gold evidence

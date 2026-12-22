@@ -4,6 +4,8 @@
 
 > **Sửa sau review 22/12/2026.** Bản v3 đầu tiên dùng polarity guard quá rộng (mọi answer yes/no `entailed` có chữ “không”) và number grounding dạng substring (`"5"` khớp trong `"2025"`). Đã sửa: number grounding tách token số nguyên; polarity guard chỉ bật khi answer bắt đầu bằng “Không” đứng riêng (theo sau là dấu câu/hết câu) hoặc chứa trực tiếp `không +` các từ đầu của predicate sau “có” trong câu hỏi “có … không?”. Đã thêm unit test. Kết quả held-out sau sửa: verdict **96** (trước 97), strict vẫn 80, answer correct 80; 7B 91 / 3B 8 / 7b+polarity 1 (trước 90 / 8 / 2). Dev unchanged: strict 81, verdict 95. Vì sửa dựa trên việc soi held-out, v3 post-review không còn là test tinh khiết — cần held-out mới nếu muốn claim sạch.
 
+> **Review lần 2 (22/12/2026).** Chặn thêm trường hợp answer mở đầu bằng “Có”/“Đúng” (không bao giờ đảo, kể cả có “không” ở mệnh đề sau); regex số đổi thành `\d+(?:[.,]\d+)*` để giữ `1.500.000` là một token. Chạy lại 200 dòng dev + held-out: không dòng nào đổi verdict/nguồn; metrics giữ nguyên 80/96 và 81/95. Giới hạn chấp nhận: bỏ sót phủ định diễn đạt khác và không chuẩn hoá định dạng số. **Luật đã đóng băng** — tag `verifier-v3-frozen-2026-12-22`, chi tiết `docs/verifier_v3_freeze.md`.
+
 ## Cấu hình
 
 - Base: qwen2.5:7b, prompt v3, BM25 top_k=5, lọc năm.
@@ -69,5 +71,6 @@ Không có NLI threshold, không có LLM rewriting. Bản pre-review không tune
 - Code: `src/admissions_rag/candidate_verifier_v3.py`, `tools/run_verifier_v3.py`
 - Held-out v3 final predictions: `eval/results/verifier_v3_final_holdout_v3.jsonl`
 - Held-out v3 run summary: `eval/results/verifier_v3_holdout_v3.summary.json`
-- Held-out v3 ablation (pre-review; condition `deterministic` = v3 bản cũ): `eval/results/heldout_v3_ablation.summary.json` / `.report.md`
+- Held-out v3 ablation (post-review; condition `deterministic` = v3 sau sửa): `eval/results/heldout_v3_ablation.summary.json` / `.report.md`
+- Rule freeze: `docs/verifier_v3_freeze.md`
 - Dev seed v2 final predictions: `eval/results/verifier_v3_final_seed_v2.jsonl`; summary: `eval/results/verifier_v3_seed_v2.summary.json`

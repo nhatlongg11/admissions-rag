@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from admissions_rag.candidate_verifier_v3 import numbers_grounded, verify_candidate_v3
+from admissions_rag.candidate_verifier_v3 import numeric_tokens, numbers_grounded, verify_candidate_v3
 
 
 def pred(answer, verdict="entailed", valid=True, ids=None):
@@ -89,3 +89,25 @@ def test_v3_polarity_guard_catches_direct_predicate_negation():
     )
     assert result["final"]["verdict"] == "contradicted"
     assert result["diagnostics"]["polarity_guard"] is True
+
+
+def test_v3_polarity_guard_never_flips_an_affirmative_opening():
+    # "Có, nhưng không ..." is an affirmative answer with a later exception,
+    # not a negative answer.  The "không" belongs to a subordinate clause.
+    base = pred("Có, nhưng không được đăng ký nhiều nguyện vọng trùng nhau.", ids=["E1"])
+    result = verify_candidate_v3(
+        "Thí sinh có được đăng ký nhiều nguyện vọng không?",
+        2026,
+        base,
+        pred("Khác"),
+        evidence("Có, nhưng không được đăng ký nhiều nguyện vọng trùng nhau."),
+    )
+    assert result["final"]["verdict"] == "entailed"
+    assert result["diagnostics"]["polarity_guard"] is False
+
+
+def test_v3_number_grounding_keeps_multiple_separators_in_one_token():
+    assert numeric_tokens("1.500.000 đồng") == ["1.500.000"]
+    assert numeric_tokens("12,34%") == ["12,34"]
+    assert numbers_grounded("1.500.000", ["Mức tối đa 1.500.000 đồng."])
+    assert not numbers_grounded("1.500.000", ["Mức tối đa 1.500 đồng."])

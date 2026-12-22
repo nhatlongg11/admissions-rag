@@ -20,7 +20,7 @@ from typing import Any
 from .answer import AnswerOut, check_grounding
 from .constraint_verifier import extract_question_constraints
 
-NUM_RE = re.compile(r"\d+(?:[.,]\d+)?")
+NUM_RE = re.compile(r"\d+(?:[.,]\d+)*")
 DANGLING_RE = re.compile(r"(?:hoặc|và|;|\+)\s*[.;]?\s*$")
 YES_NO_PREDICATE_RE = re.compile(r"\bcó\s+(.+?)\s*(?:hay\s+)?không\s*\?*\s*$", re.IGNORECASE | re.DOTALL)
 LEADING_NEGATION_RE = re.compile(r"^không(?:\s*[,.;:!?]|\s*$)")
@@ -64,9 +64,16 @@ def negates_yes_no_question(question: str, answer: str | None) -> bool:
     This avoids flipping entailed answers such as "được đăng ký không quá 5
     nguyện vọng", where "không" is part of a quantitative modifier rather than
     a denial of the yes/no proposition.
+
+    It is conservative by design: paraphrased negations (for example a question
+    about "được phép ..." answered with "không được phép ...", or "xét ..."
+    answered with "không sử dụng ...") are not relabelled.  Answers beginning
+    with an affirmative "có"/"đúng" are never relabelled either.
     """
     text = re.sub(r"\s+", " ", (answer or "").strip().lower())
     if not text:
+        return False
+    if text.startswith(("có", "đúng")):
         return False
     if LEADING_NEGATION_RE.search(text):
         return True

@@ -13,6 +13,6 @@
   },
   "valid_json": 98,
   "mean_elapsed_s": 0.005,
-  "max_elapsed_s": 0.01,
+  "max_elapsed_s": 0.009,
   "verifier": "v3 deterministic candidate selection (3B/7B); no NLI, no LLM rewriting"
 }
