@@ -62,6 +62,8 @@ Không có NLI threshold, không có LLM rewriting. Không tune luật/threshold
 
 ## Artifacts
 
+- **Full English report + error analysis:** `docs/verifier_v3_report_en.md`
+- Report statistics: `eval/results/verifier_v3_analysis.json`
 - Code: `src/admissions_rag/candidate_verifier_v3.py`, `tools/run_verifier_v3.py`
 - Held-out v3 final predictions: `eval/results/verifier_v3_final_holdout_v3.jsonl`
 - Held-out v3 run summary: `eval/results/verifier_v3_holdout_v3.summary.json`

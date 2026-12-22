@@ -119,6 +119,7 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - **Human answer-scoring spot-check: 30/30 agreement** (13 correct / 6 partial / 11 incorrect; v3 22/22, 7B 8/8). Mẫu risk-focused: tất cả câu thay đổi + partial + 8 random; không phải random toàn bộ 100. Chi tiết: `eval/holdout_v3_human_answer_review_30.md`; so khớp: `eval/results/answer_scoring_spotcheck30_agreement.json`.
 - v1 chưa rerun trên held-out; cần sinh/scoring answer mới.
 - Chi tiết: `eval/results/heldout_v3_ablation.report.md`; `heldout_v3_ablation.summary.json`; raw predictions `answer_holdout_v3_qwen2.5-3b/7b.jsonl`; scoring `answer_scoring_holdout_v3_3b/7b.jsonl`.
+- **Báo cáo tiếng Anh đầy đủ (22/12/2026):** `docs/verifier_v3_report_en.md` — phương pháp, kết quả dev/held-out, paired stats, human validation, error analysis 20 ca fail còn lại và limitations. Số liệu thống kê: `eval/results/verifier_v3_analysis.json`.
 
 ## Chưa có / cần làm
 

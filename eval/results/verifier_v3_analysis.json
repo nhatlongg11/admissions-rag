@@ -1,0 +1,892 @@
+{
+  "heldout_v3": {
+    "label": "heldout_v3",
+    "v3": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 80,
+        "partial": 4,
+        "incorrect": 16
+      },
+      "verdict_match": 97,
+      "strict": 80,
+      "valid": 100,
+      "citation_avg": 0.6683,
+      "error_types": {
+        "wrong_fact": 8,
+        "off_topic": 6,
+        "incomplete": 5,
+        "wrong_verdict": 3,
+        "wrong_polarity": 2,
+        "table_reading": 1,
+        "abstention_error": 1
+      }
+    },
+    "base_7b": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 77,
+        "partial": 6,
+        "incorrect": 17
+      },
+      "verdict_match": 89,
+      "strict": 76,
+      "valid": 100,
+      "citation_avg": 0.678,
+      "error_types": {
+        "wrong_verdict": 11,
+        "abstention_error": 8,
+        "off_topic": 6,
+        "incomplete": 6,
+        "wrong_fact": 5,
+        "table_reading": 1,
+        "wrong_polarity": 1
+      }
+    },
+    "base_3b": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 59,
+        "partial": 12,
+        "incorrect": 29
+      },
+      "verdict_match": 85,
+      "strict": 59,
+      "valid": 98,
+      "citation_avg": 0.6216,
+      "error_types": {
+        "wrong_fact": 15,
+        "wrong_verdict": 14,
+        "incomplete": 12,
+        "off_topic": 7,
+        "abstention_error": 5,
+        "wrong_polarity": 3,
+        "schema": 2,
+        "hallucination": 1
+      }
+    },
+    "by_type_v3": {
+      "condition": {
+        "n": 25,
+        "strict": 22,
+        "answer_correct": 22,
+        "verdict_match": 25
+      },
+      "lookup": {
+        "n": 27,
+        "strict": 20,
+        "answer_correct": 20,
+        "verdict_match": 27
+      },
+      "negation": {
+        "n": 13,
+        "strict": 10,
+        "answer_correct": 10,
+        "verdict_match": 11
+      },
+      "numeric": {
+        "n": 25,
+        "strict": 20,
+        "answer_correct": 20,
+        "verdict_match": 24
+      },
+      "version": {
+        "n": 10,
+        "strict": 8,
+        "answer_correct": 8,
+        "verdict_match": 10
+      }
+    },
+    "by_year_v3": {
+      "2025": {
+        "n": 25,
+        "strict": 24,
+        "answer_correct": 24,
+        "verdict_match": 25
+      },
+      "2026": {
+        "n": 70,
+        "strict": 51,
+        "answer_correct": 51,
+        "verdict_match": 67
+      },
+      "2027": {
+        "n": 5,
+        "strict": 5,
+        "answer_correct": 5,
+        "verdict_match": 5
+      }
+    },
+    "v3_sources": {
+      "7b": 90,
+      "7b+polarity": 2,
+      "3b": 8
+    },
+    "v3_triggers": {
+      "none": 90,
+      "polarity": 2,
+      "false_abstention_rescue": 7,
+      "dangling_list_completion": 1
+    },
+    "strict_fixed": [
+      "H040",
+      "H063",
+      "H090",
+      "H093"
+    ],
+    "strict_regressed": [],
+    "answer_correct_improved": [
+      "H063",
+      "H090",
+      "H093"
+    ],
+    "answer_correct_regressed": [],
+    "union_3b_7b_strict": 84,
+    "v3_of_union": 80,
+    "3b_only_strict_ids": [
+      "H016",
+      "H018",
+      "H023",
+      "H047",
+      "H052",
+      "H063",
+      "H090",
+      "H093"
+    ],
+    "v3_fixed_ids": [
+      "H040",
+      "H063",
+      "H090",
+      "H093"
+    ],
+    "trigger_perf": {
+      "dangling_list_completion": {
+        "n": 1,
+        "strict": 1,
+        "answer_correct": 1
+      },
+      "false_abstention_rescue": {
+        "n": 7,
+        "strict": 3,
+        "answer_correct": 3
+      },
+      "none": {
+        "n": 90,
+        "strict": 75,
+        "answer_correct": 75
+      },
+      "polarity": {
+        "n": 2,
+        "strict": 1,
+        "answer_correct": 1
+      }
+    },
+    "discordance_vs_7b": {
+      "strict": {
+        "v3_only": 4,
+        "7b_only": 0,
+        "mcnemar_exact_p": 0.125
+      },
+      "verdict_match": {
+        "v3_only": 8,
+        "7b_only": 0,
+        "mcnemar_exact_p": 0.0078125
+      },
+      "answer_correct": {
+        "v3_only": 3,
+        "7b_only": 0,
+        "mcnemar_exact_p": 0.25
+      }
+    },
+    "nonstrict": [
+      {
+        "id": "H002",
+        "type": "lookup",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Sai quyết định: nêu 2797/QĐ-ĐHBK ngày 11/3/2026 thay vì 3030/QĐ-ĐHBK ngày 17/03/2026."
+      },
+      {
+        "id": "H003",
+        "type": "lookup",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Không nêu tên chương trình ME-GU-Cơ khí Chế tạo máy-Griffith (Úc), chỉ nói chung về điều kiện xét tuyển thẳng."
+      },
+      {
+        "id": "H005",
+        "type": "numeric",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Không đưa ra mức điểm thưởng 48 cho IELTS 6.0, chỉ mô tả chung về quy định xét tuyển tài năng."
+      },
+      {
+        "id": "H006",
+        "type": "numeric",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Không nêu công thức XTTN = (ACT + ĐTNN)*100/37,8, chỉ trả lời chung chung."
+      },
+      {
+        "id": "H007",
+        "type": "numeric",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Không nêu 20 điểm cho thành tích học hệ chuyên, lạc sang quy định khác về minh chứng."
+      },
+      {
+        "id": "H014",
+        "type": "version",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Sai quyết định: nêu 5730/QĐ-ĐHBK ngày 05/6/2025 thay vì 2466/QĐ-ĐHBK ngày 03/3/2026."
+      },
+      {
+        "id": "H016",
+        "type": "condition",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Đưa điều kiện tuyển sinh ĐHCQ (tốt nghiệp THPT, ngưỡng điểm...) thay vì điều kiện chung của ĐTTX (đang làm việc, đủ sức khỏe, không bị tạm giữ...)."
+      },
+      {
+        "id": "H018",
+        "type": "condition",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Nêu danh sách đơn vị chủ trì/cấp thay vì điều kiện giấy được cấp cho học sinh thuộc quản lý của đơn vị chủ trì tổ chức kỳ thi."
+      },
+      {
+        "id": "H023",
+        "type": "lookup",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Chỉ nêu 2/3 phương thức, thiếu phương thức XTTN."
+      },
+      {
+        "id": "H044",
+        "type": "negation",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic"
+        ],
+        "source": "7b+polarity",
+        "trigger": "polarity",
+        "verdict_match": true,
+        "reason": "Chép đoạn điều kiện đạt giải xét tuyển thẳng, không trả lời về IT1 cũng không nêu việc loại trừ IT1, IT2...; nhãn entailed sai so với contradicted."
+      },
+      {
+        "id": "H046",
+        "type": "lookup",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "3b",
+        "trigger": "false_abstention_rescue",
+        "verdict_match": true,
+        "reason": "Trả lời 'Hình thức phỏng vấn' không nêu hai hình thức cụ thể: trực tiếp hoặc trực tuyến qua mạng Internet."
+      },
+      {
+        "id": "H047",
+        "type": "numeric",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Chỉ nêu điểm tối đa 20, thiếu cách xác định: trung bình cộng điểm các thành viên Tiểu ban, làm tròn 2 chữ số sau dấu phẩy."
+      },
+      {
+        "id": "H052",
+        "type": "lookup",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Nêu đúng 3 mô hình và thời gian đào tạo (4 năm; 5,5 năm; 5,5 năm) nhưng thiếu thông tin văn bằng (bằng Cử nhân; Cử nhân và Kỹ sư bậc 7; Cử nhân và Thạc sĩ) mà câu hỏi yêu cầu."
+      },
+      {
+        "id": "H078",
+        "type": "version",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic",
+          "table_reading"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Câu trả lời chỉ là mảnh bảng (mã K01/MS2, chỉ tiêu), không nêu yêu cầu điểm nhóm 25% tổ hợp và 20% môn Toán."
+      },
+      {
+        "id": "H079",
+        "type": "negation",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_polarity",
+          "wrong_fact",
+          "wrong_verdict"
+        ],
+        "source": "3b",
+        "trigger": "false_abstention_rescue",
+        "verdict_match": false,
+        "reason": "Khẳng định sai rằng PFIEV xét tuyển tổ hợp D01; gold là Không, chỉ A00, A01 và K01."
+      },
+      {
+        "id": "H088",
+        "type": "numeric",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "abstention_error",
+          "wrong_verdict"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
+        "reason": "Bằng chứng có lệ phí 150.000 đồng/thí sinh, không hoàn lại; model lại nói không đề cập."
+      },
+      {
+        "id": "H092",
+        "type": "condition",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "3b",
+        "trigger": "false_abstention_rescue",
+        "verdict_match": true,
+        "reason": "Sai ngưỡng đầu vào: trả lời 11 điểm thay vì điều kiện tốt nghiệp cao đẳng/đại học."
+      },
+      {
+        "id": "H094",
+        "type": "negation",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_polarity",
+          "wrong_verdict"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
+        "reason": "Trả lời 'Có' trong khi bằng chứng nói không được đăng ký trực tiếp (tuyển chọn sau khi trúng tuyển/nhập học)."
+      },
+      {
+        "id": "H098",
+        "type": "lookup",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "3b",
+        "trigger": "false_abstention_rescue",
+        "verdict_match": true,
+        "reason": "Sai phạm vi: K01 dùng cho tất cả mã tuyển sinh, không chỉ BKA."
+      },
+      {
+        "id": "H100",
+        "type": "lookup",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete",
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Thiếu tiêu chí tham dự kỳ thi tốt nghiệp THPT năm 2026 do Bộ GDĐT và các Sở GDĐT tổ chức; thay bằng điều kiện 'đã tốt nghiệp THPT'."
+      }
+    ]
+  },
+  "seed_v2": {
+    "label": "seed_v2",
+    "v3": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 81,
+        "partial": 8,
+        "incorrect": 11
+      },
+      "verdict_match": 95,
+      "strict": 81,
+      "valid": 98,
+      "citation_avg": 0.6338,
+      "error_types": {
+        "incomplete": 9,
+        "wrong_fact": 6,
+        "wrong_verdict": 5,
+        "schema": 2,
+        "off_topic": 2,
+        "abstention_error": 1,
+        "wrong_polarity": 1
+      }
+    },
+    "base_7b": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 78,
+        "partial": 8,
+        "incorrect": 14
+      },
+      "verdict_match": 89,
+      "strict": 77,
+      "valid": 98,
+      "citation_avg": 0.6646,
+      "error_types": {
+        "wrong_verdict": 11,
+        "incomplete": 8,
+        "abstention_error": 5,
+        "wrong_fact": 5,
+        "schema": 2,
+        "off_topic": 2,
+        "wrong_polarity": 1
+      }
+    },
+    "base_3b": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 70,
+        "partial": 6,
+        "incorrect": 24
+      },
+      "verdict_match": 86,
+      "strict": 69,
+      "valid": 99,
+      "citation_avg": 0.5104,
+      "error_types": {
+        "wrong_verdict": 14,
+        "incomplete": 12,
+        "wrong_fact": 6,
+        "wrong_polarity": 5,
+        "off_topic": 5,
+        "abstention_error": 5,
+        "table_reading": 3,
+        "hallucination": 1,
+        "schema": 1
+      }
+    },
+    "by_type_v3": {
+      "condition": {
+        "n": 45,
+        "strict": 35,
+        "answer_correct": 35,
+        "verdict_match": 45
+      },
+      "lookup": {
+        "n": 15,
+        "strict": 12,
+        "answer_correct": 12,
+        "verdict_match": 14
+      },
+      "missing_info": {
+        "n": 1,
+        "strict": 1,
+        "answer_correct": 1,
+        "verdict_match": 1
+      },
+      "negation": {
+        "n": 5,
+        "strict": 4,
+        "answer_correct": 4,
+        "verdict_match": 4
+      },
+      "numeric": {
+        "n": 25,
+        "strict": 22,
+        "answer_correct": 22,
+        "verdict_match": 23
+      },
+      "version": {
+        "n": 9,
+        "strict": 7,
+        "answer_correct": 7,
+        "verdict_match": 8
+      }
+    },
+    "by_year_v3": {
+      "2025": {
+        "n": 15,
+        "strict": 11,
+        "answer_correct": 11,
+        "verdict_match": 15
+      },
+      "2026": {
+        "n": 68,
+        "strict": 55,
+        "answer_correct": 55,
+        "verdict_match": 65
+      },
+      "2027": {
+        "n": 17,
+        "strict": 15,
+        "answer_correct": 15,
+        "verdict_match": 15
+      }
+    },
+    "v3_sources": {
+      "7b": 93,
+      "3b": 6,
+      "7b+polarity": 1
+    },
+    "v3_triggers": {
+      "none": 93,
+      "dangling_list_completion": 1,
+      "polarity": 1,
+      "false_abstention_rescue": 5
+    },
+    "strict_fixed": [
+      "Q005",
+      "Q027",
+      "Q039",
+      "Q049"
+    ],
+    "strict_regressed": [],
+    "answer_correct_improved": [
+      "Q005",
+      "Q039",
+      "Q049"
+    ],
+    "answer_correct_regressed": [],
+    "union_3b_7b_strict": 83,
+    "v3_of_union": 81,
+    "3b_only_strict_ids": [
+      "Q005",
+      "Q036",
+      "Q039",
+      "Q049",
+      "Q065",
+      "Q079"
+    ],
+    "v3_fixed_ids": [
+      "Q005",
+      "Q027",
+      "Q039",
+      "Q049"
+    ],
+    "trigger_perf": {
+      "dangling_list_completion": {
+        "n": 1,
+        "strict": 1,
+        "answer_correct": 1
+      },
+      "false_abstention_rescue": {
+        "n": 5,
+        "strict": 2,
+        "answer_correct": 2
+      },
+      "none": {
+        "n": 93,
+        "strict": 77,
+        "answer_correct": 77
+      },
+      "polarity": {
+        "n": 1,
+        "strict": 1,
+        "answer_correct": 1
+      }
+    },
+    "discordance_vs_7b": {
+      "strict": {
+        "v3_only": 4,
+        "7b_only": 0,
+        "mcnemar_exact_p": 0.125
+      },
+      "verdict_match": {
+        "v3_only": 6,
+        "7b_only": 0,
+        "mcnemar_exact_p": 0.03125
+      },
+      "answer_correct": {
+        "v3_only": 3,
+        "7b_only": 0,
+        "mcnemar_exact_p": 0.25
+      }
+    },
+    "nonstrict": [
+      {
+        "id": "Q004",
+        "type": "version",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "abstention_error",
+          "wrong_verdict"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
+        "reason": "Không trả lời 'không'; nói phương án không nêu rõ, trong khi quy định chỉ nhận TSA 2026/2027 nên TSA 2025 bị loại."
+      },
+      {
+        "id": "Q013",
+        "type": "negation",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "incomplete",
+          "wrong_verdict"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
+        "reason": "Không trả lời 'không'; chỉ nêu quy định chung về giải Ba trở lên, bỏ qua việc môn Toán bị loại khỏi 4 chương trình FL1-FL4."
+      },
+      {
+        "id": "Q036",
+        "type": "condition",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Nêu đúng nhóm môn Toán và Lý/Hóa/Sinh/Tin/Khoa học/tiếng Anh nhưng thiếu điều kiện '2 trong số' và cách tính lấy 2 môn điểm cao nhất."
+      },
+      {
+        "id": "Q052",
+        "type": "lookup",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_polarity",
+          "wrong_verdict"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
+        "reason": "Đảo ngược ý: IT-E15-CTTN là chương trình được xét tuyển từ Hệ thống, không phải 'không được xét tuyển từ Hệ thống'."
+      },
+      {
+        "id": "Q056",
+        "type": "numeric",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "schema",
+          "wrong_verdict"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
+        "reason": "Schema thất bại (valid_json=false), answer rỗng; không đưa ra số chương trình (18)."
+      },
+      {
+        "id": "Q057",
+        "type": "numeric",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "schema",
+          "wrong_verdict"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": false,
+        "reason": "Schema thất bại (valid_json=false), answer rỗng; không đưa ra số chương trình (12)."
+      },
+      {
+        "id": "Q058",
+        "type": "lookup",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Không nêu nhóm ngành được hỏi (Ngôn ngữ, Kinh tế quản lý, Khoa học giáo dục); chỉ trả lời chung về quy định trong Bảng 1."
+      },
+      {
+        "id": "Q065",
+        "type": "condition",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Nêu đúng đối tượng nhưng thiếu điều kiện thời gian đạt giải không quá 3 năm; phần 'điều kiện' trả lời bằng quy định khác."
+      },
+      {
+        "id": "Q066",
+        "type": "condition",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic",
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Không nêu các môn (Toán, Lý, Hóa, Sinh, Tin học, Ngoại ngữ) mà trả lời về thời gian học THPT lớp 10–12."
+      },
+      {
+        "id": "Q073",
+        "type": "condition",
+        "answer_correct": "partial",
+        "error_types": [
+          "wrong_fact",
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Thiếu lựa chọn thứ ba (điểm THPT môn tiếng Anh/Trung/Hàn từ 6.5) và sai ngưỡng IELTS (nêu 5.5 thay vì 5.0)."
+      },
+      {
+        "id": "Q074",
+        "type": "numeric",
+        "answer_correct": "partial",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Spot-check: công thức chính đúng nhưng thêm câu sai \"Điểm thi ĐGTD x 40/60\"; đây là công thức ĐGM khác (TSA x 40/60), nên câu trả lời chỉ đạt partial."
+      },
+      {
+        "id": "Q079",
+        "type": "condition",
+        "answer_correct": "partial",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Nêu đúng XTTN diện 1.2, 1.3 và ĐGTD, nhưng thêm sai rằng cộng điểm thưởng cũng áp dụng cho xét tuyển THPT (A01, D01, D07); ở THPT chứng chỉ chỉ được quy đổi thành điểm môn tiếng Anh."
+      },
+      {
+        "id": "Q080",
+        "type": "version",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Chỉ nói thay thế quy chế tuyển sinh đại học năm 2025 của HUST (gần như lặp lại câu hỏi), thiếu thông tin định danh thay thế là Quyết định số 5730/QĐ-ĐHBK ngày 05/6/2025."
+      },
+      {
+        "id": "Q088",
+        "type": "condition",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "3b",
+        "trigger": "false_abstention_rescue",
+        "verdict_match": true,
+        "reason": "Chỉ nêu điểm bài thi ĐGTD và điểm ưu tiên đối tượng/khu vực; thiếu thành phần điểm thưởng quy đổi theo thang điểm ĐGTD."
+      },
+      {
+        "id": "Q089",
+        "type": "condition",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Trả lời sai trọng tâm: nói dùng để quy đổi điểm tiếng Anh cho tổ hợp có môn tiếng Anh, trong khi xét tuyển ĐGTD chứng chỉ được dùng để xác định điểm thưởng quy đổi theo thang điểm ĐGTD."
+      },
+      {
+        "id": "Q091",
+        "type": "condition",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Đưa ra lịch các đợt xét tuyển năm 2025 thay vì mức điểm TBC 8.0 trở lên cho từng năm lớp 10, 11, 12 của diện 1.3."
+      },
+      {
+        "id": "Q096",
+        "type": "condition",
+        "answer_correct": "partial",
+        "error_types": [
+          "incomplete"
+        ],
+        "source": "3b",
+        "trigger": "false_abstention_rescue",
+        "verdict_match": true,
+        "reason": "Nêu mốc 75 điểm nhưng không nói rõ giảm dần khi [Điểm thi ĐGTD + Điểm thưởng CCNN (nếu có)] từ 75 điểm trở lên, nên thiếu điều kiện làm rõ mốc."
+      },
+      {
+        "id": "Q098",
+        "type": "condition",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "3b",
+        "trigger": "false_abstention_rescue",
+        "verdict_match": true,
+        "reason": "Sai: thời gian tính thành tích là thời gian học THPT của thí sinh (lớp 10, 11, 12), không phải từ khi tốt nghiệp THPT đến thời điểm xét tuyển."
+      },
+      {
+        "id": "Q099",
+        "type": "lookup",
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "source": "7b",
+        "trigger": "none",
+        "verdict_match": true,
+        "reason": "Nêu sai phương thức khác: nói xét tuyển theo kết quả ĐGTD năm 2024 (vốn đã thuộc ĐGTD), trong khi đáp án đúng là phương thức xét tuyển khác cho diện cử tuyển, lưu học sinh hiệp định và học sinh THPT ở nước ngoài."
+      }
+    ]
+  }
+}
