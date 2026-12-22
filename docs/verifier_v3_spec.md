@@ -54,7 +54,8 @@ Không có NLI threshold, không có LLM rewriting. Không tune luật/threshold
 
 - Đây là **candidate selection/reranker 3B+7B**, không phải self-verification thuần 7B. Kết quả phải được đọc trong setup đó.
 - v1 chưa rerun trên held-out; cần sinh/scoring câu trả lời mới.
-- **Human spot-check answer scoring độc lập chưa có** (mới có AI scorer). Cần chấm thử trước khi làm NLI mới hoặc claim mạnh hơn.
+- **Human answer-scoring spot-check đã làm (2026-12-22):** 30/30 thẻ đồng thuận với AI scorer (v3 22/22, 7B 8/8; 13 correct / 6 partial / 11 incorrect). Mẫu risk-focused gồm tất cả câu v3 thay đổi, mọi câu partial và 8 câu random; không phải random toàn bộ 100. Chi tiết: `eval/holdout_v3_human_answer_review_30.md`.
+- Human evaluation toàn bộ 100 câu / human eval độc lập vẫn chưa có.
 - Held-out v3 không có câu `insufficient`; không đo được abstention recall.
 - Citation precision của v3 giảm nhẹ; cần cải thiện citation selection nếu muốn báo cáo citation.
 - Luật được thiết kế trên seed v2; không tune trên held-out v3.

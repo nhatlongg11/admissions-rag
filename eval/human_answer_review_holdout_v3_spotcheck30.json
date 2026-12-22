@@ -1,0 +1,130 @@
+{
+  "benchmark": "admissions-rag holdout_v3_answer_spotcheck30",
+  "exported_at": "2026-12-22T01:14:54.414Z",
+  "counts": {
+    "total": 30,
+    "reviewed": 30,
+    "decisions": {
+      "S01": {
+        "decision": "reject",
+        "note": ""
+      },
+      "S02": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S03": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S04": {
+        "decision": "reject",
+        "note": "BKA là mã cơ sở đào tạo; đúng là tất cả mã tuyển sinh"
+      },
+      "S05": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S06": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S07": {
+        "decision": "reject",
+        "note": "EEEP chỉ có A00, A01, K01"
+      },
+      "S08": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S09": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S10": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S11": {
+        "decision": "reject",
+        "note": "Chép một đoạn bảng, không nêu yêu cầu 25% và 20%"
+      },
+      "S12": {
+        "decision": "reject",
+        "note": "Tài liệu ghi rõ dùng cho tất cả mã"
+      },
+      "S13": {
+        "decision": "fix",
+        "note": "Thiếu XTTN"
+      },
+      "S14": {
+        "decision": "reject",
+        "note": ""
+      },
+      "S15": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S16": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S17": {
+        "decision": "reject",
+        "note": "Báo không đề cập, trong khi mục III có ghi"
+      },
+      "S18": {
+        "decision": "reject",
+        "note": "Lạc đề; đúng là không được đăng ký IT1"
+      },
+      "S19": {
+        "decision": "reject",
+        "note": "Chỉ lặp lại cụm \"Hình thức phỏng vấn\""
+      },
+      "S20": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S21": {
+        "decision": "fix",
+        "note": "Thiếu \"cuối\" năm 3, tự mâu thuẫn, trả lời bằng tiếng Anh"
+      },
+      "S22": {
+        "decision": "ok",
+        "note": "Xem lưu ý về tên ban"
+      },
+      "S23": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S24": {
+        "decision": "fix",
+        "note": "Có 20 điểm, thiếu cách tính"
+      },
+      "S25": {
+        "decision": "ok",
+        "note": ""
+      },
+      "S26": {
+        "decision": "fix",
+        "note": "Đúng 5 tỷ, nhưng bỏ sót mức tối đa 30 triệu"
+      },
+      "S27": {
+        "decision": "fix",
+        "note": "Nêu điều kiện dự tuyển, thiếu ý \"tham dự kỳ thi THPT 2026\""
+      },
+      "S28": {
+        "decision": "reject",
+        "note": "Quy định có ghi trực tiếp hoặc trực tuyến"
+      },
+      "S29": {
+        "decision": "reject",
+        "note": "11 điểm không phải ngưỡng trong đáp án chuẩn (xem lưu ý)"
+      },
+      "S30": {
+        "decision": "fix",
+        "note": "Đủ 3 mô hình, thiếu văn bằng"
+      }
+    }
+  }
+}

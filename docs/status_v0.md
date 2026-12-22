@@ -116,7 +116,7 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 - Kết quả: 3B strict 59 (answer correct 59, verdict 85, citation 0.6216); 7B strict 76 (answer correct 77, verdict 89, citation 0.678); **verifier v3 (deterministic candidate selection) strict 80 (+4 so với 7B, 0 regression)**; **v2/NLI strict 78 (+2, 0 regression)**. V3 citation 0.6683.
 - Chốt hướng: **v3 deterministic candidate selection** — bỏ NLI, không LLM rewriting; spec `docs/verifier_v3_spec.md`; code `src/admissions_rag/candidate_verifier_v3.py`, `tools/run_verifier_v3.py`. Seed v2 dev: v3 strict 81 (7B 77), verdict 95, citation 0.6338.
 - Strict fixed v3: H040, H063, H090, H093; v2: H040, H090. NLI bị loại ở H063/H093 do ngưỡng cố định từ seed v2 → không generalize.
-- **Human answer-scoring spot-check độc lập chưa làm**; pack 30 thẻ đã tạo: `eval/review_pack_answer_holdout_v3_30.html` (ẩn model/AI label), manifest `eval/answer_scoring_spotcheck_30_manifest.md`, key `eval/answer_scoring_spotcheck_30_key.jsonl` (không mở trước khi chấm).
+- **Human answer-scoring spot-check: 30/30 agreement** (13 correct / 6 partial / 11 incorrect; v3 22/22, 7B 8/8). Mẫu risk-focused: tất cả câu thay đổi + partial + 8 random; không phải random toàn bộ 100. Chi tiết: `eval/holdout_v3_human_answer_review_30.md`; so khớp: `eval/results/answer_scoring_spotcheck30_agreement.json`.
 - v1 chưa rerun trên held-out; cần sinh/scoring answer mới.
 - Chi tiết: `eval/results/heldout_v3_ablation.report.md`; `heldout_v3_ablation.summary.json`; raw predictions `answer_holdout_v3_qwen2.5-3b/7b.jsonl`; scoring `answer_scoring_holdout_v3_3b/7b.jsonl`.
 
@@ -132,7 +132,6 @@ Kết quả: `eval/results/answer_smoke_v3.jsonl` + `answer_smoke_v3.summary.jso
 
 ## Việc tiếp theo
 
-1. Human answer-scoring spot-check 30 thẻ (`eval/review_pack_answer_holdout_v3_30.html`, key `eval/answer_scoring_spotcheck_30_key.jsonl`); so khớp AI label, adjudicate bất đồng trước khi claim.
-2. Chỉ sau đó mới thử NLI ở dạng mới (nếu muốn); không tune verifier v3/threshold trên held-out. Có thể chạy v1 generic trên held-out nếu cần hoàn tất ablation.
+1. Human answer-scoring spot-check đã hoàn tất 30/30 agreement; trước khi làm NLI mới, nên viết báo cáo tiếng Anh/error analysis. Không tune verifier v3/threshold trên held-out.
 2. Sau held-out: cải thiện citation selection cho v2 (đang giảm precision) và xử lý Q036/Q065/Q079; giữ 7B mạnh ở câu có/không.
 3. Đánh giá lại hybrid và dense với trọng số/embedding khác; dùng BM25 làm baseline chính.

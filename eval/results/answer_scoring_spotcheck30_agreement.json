@@ -1,0 +1,50 @@
+{
+  "n": 30,
+  "agreement_count": 30,
+  "agreement_rate": 1.0,
+  "ai_label_counts": {
+    "incorrect": 11,
+    "correct": 13,
+    "partial": 6
+  },
+  "human_label_counts": {
+    "incorrect": 11,
+    "correct": 13,
+    "partial": 6
+  },
+  "by_model": {
+    "7b": {
+      "n": 8,
+      "agreement": 8,
+      "ai_labels": {
+        "incorrect": 5,
+        "correct": 1,
+        "partial": 2
+      }
+    },
+    "v3": {
+      "n": 22,
+      "agreement": 22,
+      "ai_labels": {
+        "correct": 12,
+        "incorrect": 6,
+        "partial": 4
+      }
+    }
+  },
+  "confusion_ai_rows_human_cols": {
+    "incorrect": {
+      "incorrect": 11
+    },
+    "correct": {
+      "correct": 13
+    },
+    "partial": {
+      "partial": 6
+    }
+  },
+  "disagreements": [],
+  "selection_note": "Risk-focused non-random sample: all 10 v3 changed items (8 base 7B + 10 v3 answer cards), 4 v3 partials, 8 random v3 answers.",
+  "human_file": "human_answer_review_holdout_v3_spotcheck30.json",
+  "exported_at": "2026-12-22T01:14:54.414Z"
+}
