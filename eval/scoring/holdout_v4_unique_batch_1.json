@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C001",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact", "table_reading"],
+    "reason": "Nêu sai số liệu bảng: số nhập học là 140 thay vì 52."
+  },
+  {
+    "id": "C002",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mức học phí trung bình 40 - 45 triệu đồng/năm."
+  },
+  {
+    "id": "C003",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời chỉ nêu điều kiện IELTS, không trả lời mức học phí FL2 khoảng 55 triệu đồng/năm."
+  },
+  {
+    "id": "C004",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời trình bày quy định chung về điểm xét, không nêu điểm trúng tuyển BFE12 là 50.08/100."
+  },
+  {
+    "id": "C005",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Không phủ nhận mệnh đề sai và không nêu chỉ tiêu đúng 280; nội dung trả lời lạc đề."
+  },
+  {
+    "id": "C006",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời chỉ nêu điều kiện IELTS, không trả lời mức học phí FL2 khoảng 55 triệu đồng/năm."
+  },
+  {
+    "id": "C007",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng rằng không rõ thời gian cụ thể và số đợt tổ chức, phù hợp với việc tài liệu không nêu thông tin này."
+  },
+  {
+    "id": "C008",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng rằng hạn cuối nộp hồ sơ không được đề cập trong tài liệu/bằng chứng."
+  },
+  {
+    "id": "C009",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Đã bịa điểm chuẩn 300 điểm trong khi tài liệu năm 2026 không công bố mức này."
+  },
+  {
+    "id": "C010",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Khẳng định ngôn ngữ phỏng vấn là tiếng Việt trong khi tài liệu không quy định ngôn ngữ này."
+  },
+  {
+    "id": "C011",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Nêu đúng tiếng Việt nhưng thiếu phần 'tăng cường tiếng Anh' trong đáp án vàng."
+  },
+  {
+    "id": "C012",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact", "table_reading"],
+    "reason": "Nêu sai số liệu bảng: chỉ tiêu là 15 thay vì 200."
+  },
+  {
+    "id": "C013",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Trả lời không đủ thông tin trong khi tài liệu có đủ dữ kiện; không phủ nhận 150 và không nêu 108."
+  },
+  {
+    "id": "C014",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Trả lời không có thông tin trong khi đáp án vàng là 27; bỏ qua dữ kiện có sẵn."
+  },
+  {
+    "id": "C015",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Trả lời không có thông tin trong khi học phí trung bình là khoảng 65 triệu đồng/năm."
+  },
+  {
+    "id": "C016",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "wrong_fact"],
+    "reason": "Nêu lại tiêu chí điểm Toán dù đề hỏi tiêu chí tiếp theo khi điểm Toán cũng bằng nhau; tài liệu không quy định tiêu chí này."
+  },
+  {
+    "id": "C017",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng chỉ tiêu tuyển sinh là 100."
+  },
+  {
+    "id": "C018",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Chỉ nhắc tên tài liệu, không nêu số điểm thưởng 5."
+  },
+  {
+    "id": "C019",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Đã nêu mức phí 500.000 đồng không có trong tài liệu; tài liệu không nêu lệ phí phúc khảo ĐGTD."
+  },
+  {
+    "id": "C020",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Trả lời không đủ thông tin trong khi tài liệu có đủ dữ kiện; không phủ nhận 150 và không nêu 108."
+  },
+  {
+    "id": "C021",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mức khoảng 26 triệu đồng/học kỳ; thiếu từ 'khoảng' không làm thay đổi nội dung."
+  },
+  {
+    "id": "C022",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Đã nêu học phí 1.200.000 VND trong khi tài liệu không nêu mức cho hình thức ĐTTX."
+  },
+  {
+    "id": "C023",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Trả lời đúng rằng thông tin chỉ tiêu cho diện cử tuyển và lưu học sinh diện hiệp định không được đề cập."
+  },
+  {
+    "id": "C024",
+    "answer_correct": "incorrect",
+    "error_types": ["schema"],
+    "reason": "Phản hồi rỗng và không phải JSON hợp lệ nên không có nội dung trả lời."
+  },
+  {
+    "id": "C025",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Đã bịa điều kiện điểm trung bình 8,00 và phương thức xét tuyển bằng ĐGTD mà tài liệu không nêu; không nhận diện thông tin còn thiếu."
+  }
+]

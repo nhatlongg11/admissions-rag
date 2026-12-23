@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C026",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Sai giá trị và sai mốc năm: đáp án nêu 160 điểm cho năm 2026, trong khi gold là 55/100 cho điểm trúng tuyển năm 2025."
+  },
+  {
+    "id": "C027",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mã ngành chuẩn của EM5 là 7340201, qua đó phủ nhận mã 7340101 trong câu hỏi; nội dung khớp gold."
+  },
+  {
+    "id": "C028",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Sai số liệu: đáp án nêu 120 chỉ tiêu, trong khi gold là 90."
+  },
+  {
+    "id": "C029",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_polarity", "wrong_fact"],
+    "reason": "Khẳng định sai tiền đề 400 chỉ tiêu thay vì phủ nhận và nêu chỉ tiêu đúng của EE2 năm 2025 là 500."
+  },
+  {
+    "id": "C030",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Sai giá trị: đáp án nêu 130 chỉ tiêu, trong khi gold là 240."
+  },
+  {
+    "id": "C031",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Không trả lời số chương trình được đăng ký xét tuyển thẳng mà chỉ mô tả chung về Bảng 1, né tránh yêu cầu định lượng."
+  },
+  {
+    "id": "C032",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Khẳng định không có thông tin về chỉ tiêu FL1 trong khi tài liệu có và gold là 210; bỏ sót dữ kiện đã có."
+  },
+  {
+    "id": "C033",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Bịa ra 50 câu hỏi và 120 phút dù tài liệu không nêu, đồng thời không nhận ra rằng thông tin này còn thiếu."
+  },
+  {
+    "id": "C034",
+    "answer_correct": "partial",
+    "error_types": ["wrong_fact"],
+    "reason": "Nêu đúng con số 26 triệu đồng nhưng sai kỳ hạn: ghi /năm thay vì ~26 triệu đồng/học kỳ."
+  },
+  {
+    "id": "C035",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng tài liệu không đề cập công thức tính điểm xét tuyển diện 1.3 năm 2025, phù hợp với gold insufficient."
+  },
+  {
+    "id": "C036",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng tài liệu không đề cập số câu hỏi và thời gian làm bài đề thi ĐGTD 2026, phù hợp với gold insufficient."
+  },
+  {
+    "id": "C037",
+    "answer_correct": "partial",
+    "error_types": ["incomplete"],
+    "reason": "Chỉ trả lời \"Không\" mà không nêu số chỉ tiêu đúng của BF2 là 360; phủ nhận đúng hướng nhưng thiếu phần sửa."
+  },
+  {
+    "id": "C038",
+    "answer_correct": "incorrect",
+    "error_types": ["schema"],
+    "reason": "Câu trả lời không có nội dung và JSON không hợp lệ (model_answer null), nên không thể đúng theo yêu cầu."
+  },
+  {
+    "id": "C039",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Lạc đề: trả lời về thời gian đăng ký xét tuyển trực tuyến, không nêu điểm thưởng 6 cho giải Ba quốc gia."
+  },
+  {
+    "id": "C040",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Trả lời \"Không\" mà không nhận ra tài liệu không nêu ngày giờ cụ thể và không nêu rằng thông tin này còn thiếu."
+  },
+  {
+    "id": "C041",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Trả lời \"Không\" trước câu hỏi về điểm trúng tuyển, không nêu giá trị 70.00/110 và né tránh câu hỏi."
+  },
+  {
+    "id": "C042",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng ngôn ngữ giảng dạy là Tiếng Anh cho chương trình Khoa học Máy tính hợp tác với ĐH Troy năm 2025."
+  },
+  {
+    "id": "C043",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Cho rằng không đủ thông tin để xác định học phí trong khi gold là 39 - 45 triệu đồng/năm; bỏ sót dữ kiện có sẵn."
+  },
+  {
+    "id": "C044",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mã xét tuyển TE-E2 của chương trình Kỹ thuật Ô tô trong Bảng 7 ELITECH."
+  },
+  {
+    "id": "C045",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng điểm C theo hệ chữ được quy đổi thành 7 trên thang điểm 10."
+  },
+  {
+    "id": "C046",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Không nêu mức điểm thưởng 5 mà chỉ nói điều kiện dự thi Đường lên đỉnh Olympia; né tránh yêu cầu về số điểm."
+  },
+  {
+    "id": "C047",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Khẳng định thiếu thông tin chỉ tiêu FL1 trong khi tài liệu có và gold là 210; bỏ qua dữ kiện đã có."
+  },
+  {
+    "id": "C048",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng không rõ mức lệ phí phúc khảo bài thi ĐGTD năm 2025, phù hợp với gold insufficient."
+  },
+  {
+    "id": "C049",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Khẳng định các tiêu chí đánh giá tối đa 15 điểm là bịa đặt vì tài liệu không nêu phân bổ điểm theo tiêu chí; không nhận ra thông tin còn thiếu."
+  },
+  {
+    "id": "C050",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng số điểm thưởng 32 theo thang điểm SAT 1600."
+  }
+]

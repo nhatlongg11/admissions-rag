@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C151",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng mã xét tuyển TE-E2 của chương trình Kỹ thuật Ô tô thuộc Bảng 7 ELITECH năm 2025."
+  },
+  {
+    "id": "C152",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Câu trả lời nói không rõ chỉ tiêu trong khi thông tin tuyển sinh cung cấp giá trị 130; đây là bỏ qua đáp án có sẵn."
+  },
+  {
+    "id": "C153",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Tài liệu không quy định số nguyện vọng tối đa cho phương thức này, nhưng câu trả lời tự nêu con số 5 và không nhận ra thông tin còn thiếu."
+  },
+  {
+    "id": "C154",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tài liệu có chỉ tiêu 70 nhưng câu trả lời lại nói không được cung cấp, tức bỏ qua đáp án có sẵn."
+  },
+  {
+    "id": "C155",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng hạn cuối không rõ trong tài liệu; đây là cách nói tương đương với việc thông tin không được nêu."
+  },
+  {
+    "id": "C156",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng bằng chứng không đề cập giấy tờ cần thiết để xin học bổng, phù hợp với thông tin còn thiếu trong tài liệu."
+  },
+  {
+    "id": "C157",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng chỉ tiêu tuyển sinh 480 của chương trình ET1 Kỹ thuật Điện tử - Viễn thông năm 2026."
+  },
+  {
+    "id": "C158",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Xác nhận đúng rằng tài liệu không nêu hình thức thi Kỳ thi Đánh giá tư duy năm 2026."
+  },
+  {
+    "id": "C159",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng không đủ thông tin để xác định ngưỡng điểm TSA tối thiểu năm 2027, khớp với việc tài liệu không nêu giá trị ngưỡng."
+  },
+  {
+    "id": "C160",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Tài liệu không nêu công thức tính điểm cho diện 1.3, nhưng câu trả lời tự đưa ra một công thức không có trong nguồn và không nhận ra thông tin còn thiếu."
+  },
+  {
+    "id": "C161",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Nêu sai số nhập học năm 2023: câu trả lời ghi 70 trong khi giá trị đúng là 78."
+  },
+  {
+    "id": "C162",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Nêu sai chỉ tiêu năm 2026 của chương trình ET1: câu trả lời ghi 120 trong khi giá trị đúng là 480."
+  },
+  {
+    "id": "C163",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng hạn cuối đăng ký dự thi không được đề cập trong các tài liệu về tuyển sinh năm 2026."
+  },
+  {
+    "id": "C164",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mã xét tuyển BF-E12 của chương trình Kỹ thuật Thực phẩm nhóm ELITECH năm 2025."
+  },
+  {
+    "id": "C165",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng mức học phí trung bình 39 - 45 triệu đồng/năm cho chương trình Hệ thống nhúng thông minh và IoT."
+  },
+  {
+    "id": "C166",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Thông tin có sẵn là 36 nhưng câu trả lời nói không được cung cấp, nên bỏ qua đáp án đúng."
+  },
+  {
+    "id": "C167",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời nêu một quy tắc tính điểm không liên quan và không đưa ra điểm trúng tuyển 50.08/100 được hỏi."
+  },
+  {
+    "id": "C168",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Thông tin có sẵn là 36 nhưng câu trả lời chỉ nói không rõ số nhập học năm 2023, nên bỏ qua đáp án đúng."
+  },
+  {
+    "id": "C169",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Mức học phí trung bình khoảng 29 triệu đồng/học kỳ có trong tài liệu, nhưng câu trả lời lại nói không được cung cấp."
+  },
+  {
+    "id": "C170",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Tài liệu không nêu hạn cuối đăng ký dự thi, nhưng câu trả lời tự nêu ngày giờ cụ thể 17h00 ngày 13/08/2026 và không nhận ra thông tin còn thiếu."
+  },
+  {
+    "id": "C171",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_polarity"],
+    "reason": "Trả lời khẳng định chỉ tiêu 400, tức đồng ý với tiền đề sai; cần phủ định và nêu đúng chỉ tiêu 500."
+  },
+  {
+    "id": "C172",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Thông tin có sẵn là chỉ tiêu 200 nhưng câu trả lời nói không đủ để xác định, nên bỏ qua đáp án đúng."
+  },
+  {
+    "id": "C173",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Đưa ra tên một chương trình khác, không phủ định tiền đề 80 chỉ tiêu cũng không nêu đúng mức 60 của BF-E19."
+  },
+  {
+    "id": "C174",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng điểm tối thiểu SAT chưa được đề cập trong các bằng chứng, phù hợp với việc tài liệu không quy định ngưỡng SAT."
+  },
+  {
+    "id": "C175",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Tài liệu không liệt kê hồ sơ giấy tờ, nhưng câu trả lời tự nêu danh sách giấy báo trúng tuyển, hồ sơ y tế và các giấy tờ khác không có trong nguồn."
+  }
+]

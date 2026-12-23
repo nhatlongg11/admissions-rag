@@ -1,0 +1,122 @@
+{
+  "unique_cards": 198,
+  "label_counts": {
+    "incorrect": 134,
+    "correct": 57,
+    "partial": 7
+  },
+  "schema_normalizations": [],
+  "lead_calibrations": [
+    {
+      "card_id": "C034",
+      "before": {
+        "answer_correct": "partial",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "reason": "Nêu đúng con số 26 triệu đồng nhưng sai kỳ hạn: ghi /năm thay vì ~26 triệu đồng/học kỳ."
+      },
+      "after": {
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "reason": "Sai kỳ hạn học phí: ghi 26 triệu đồng/năm trong khi gold là khoảng 26 triệu đồng/học kỳ; kỳ hạn là một phần của giá trị học phí."
+      },
+      "note": "Raw scorer used partial for right number/wrong period; aligned with C061 (same error, incorrect) because the unit is part of the fee fact."
+    },
+    {
+      "card_id": "C081",
+      "before": {
+        "answer_correct": "incorrect",
+        "error_types": [
+          "wrong_fact"
+        ],
+        "reason": "Câu trả lời nêu ngôn ngữ giảng dạy là tiếng Anh, trái với đáp án chuẩn là tiếng Việt (tăng cường tiếng Pháp)."
+      },
+      "after": {
+        "answer_correct": "incorrect",
+        "error_types": [
+          "off_topic"
+        ],
+        "reason": "Câu trả lời nêu ngôn ngữ giảng dạy là tiếng Anh, trái với đáp án chuẩn là tiếng Việt (tăng cường tiếng Pháp)."
+      },
+      "note": "Clarified error tag: generic list of program categories, not an answer about the asked PFIEV program."
+    }
+  ],
+  "by_system": {
+    "3b": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 19,
+        "partial": 3,
+        "incorrect": 78
+      },
+      "verdict_match": 49,
+      "strict_correct": 18,
+      "valid_json": 95,
+      "citation_precision_avg": 0.2362,
+      "grounding_warning_rows": 10,
+      "error_types": {
+        "wrong_verdict": 51,
+        "abstention_error": 39,
+        "wrong_fact": 20,
+        "hallucination": 19,
+        "off_topic": 13,
+        "schema": 5,
+        "wrong_polarity": 3,
+        "incomplete": 3,
+        "table_reading": 2
+      }
+    },
+    "7b": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 39,
+        "partial": 4,
+        "incorrect": 57
+      },
+      "verdict_match": 61,
+      "strict_correct": 39,
+      "valid_json": 99,
+      "citation_precision_avg": 0.3768,
+      "grounding_warning_rows": 25,
+      "error_types": {
+        "wrong_verdict": 39,
+        "abstention_error": 32,
+        "off_topic": 17,
+        "wrong_fact": 11,
+        "hallucination": 4,
+        "incomplete": 2,
+        "wrong_polarity": 1,
+        "schema": 1
+      }
+    },
+    "v3": {
+      "n": 100,
+      "answer_correct": {
+        "correct": 28,
+        "partial": 4,
+        "incorrect": 68
+      },
+      "verdict_match": 60,
+      "strict_correct": 28,
+      "valid_json": 99,
+      "citation_precision_avg": 0.3364,
+      "grounding_warning_rows": 16,
+      "error_types": {
+        "wrong_verdict": 40,
+        "abstention_error": 31,
+        "wrong_fact": 22,
+        "off_topic": 16,
+        "hallucination": 14,
+        "wrong_polarity": 3,
+        "incomplete": 3,
+        "table_reading": 1,
+        "schema": 1
+      }
+    }
+  },
+  "unique_labels_path": "eval/results/answer_scoring_holdout_v4_unique.jsonl",
+  "note": "answer_correct was assigned once per unique (question, verdict, answer) triple. verdict_match and strict_correct are recomputed per system; wrong_verdict is added only when the separate verdict comparison fails."
+}

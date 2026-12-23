@@ -1,0 +1,24 @@
+{
+  "n": 100,
+  "answer_correct": {
+    "correct": 19,
+    "partial": 3,
+    "incorrect": 78
+  },
+  "verdict_match": 49,
+  "strict_correct": 18,
+  "valid_json": 95,
+  "citation_precision_avg": 0.2362,
+  "grounding_warning_rows": 10,
+  "error_types": {
+    "wrong_verdict": 51,
+    "abstention_error": 39,
+    "wrong_fact": 20,
+    "hallucination": 19,
+    "off_topic": 13,
+    "schema": 5,
+    "wrong_polarity": 3,
+    "incomplete": 3,
+    "table_reading": 2
+  }
+}

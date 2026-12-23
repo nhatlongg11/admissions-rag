@@ -1,0 +1,116 @@
+{
+  "review_seed": 20261223,
+  "random_cards_requested": 30,
+  "selection": {
+    "score_diff_dimensions": [
+      "strict_correct",
+      "answer_correct",
+      "verdict_match"
+    ],
+    "score_diff_question_ids": [
+      "W002",
+      "W006",
+      "W008",
+      "W009",
+      "W011",
+      "W012",
+      "W014",
+      "W016",
+      "W019",
+      "W021",
+      "W022",
+      "W024",
+      "W026",
+      "W029",
+      "W030",
+      "W046",
+      "W054",
+      "W057",
+      "W063",
+      "W070",
+      "W071",
+      "W077",
+      "W078",
+      "W083",
+      "W084",
+      "W087",
+      "W096",
+      "W097",
+      "W098"
+    ],
+    "score_diff_dimension_counts": {
+      "strict_correct": 17,
+      "answer_correct": 19,
+      "verdict_match": 29
+    },
+    "forced_unique_answer_cards": 58,
+    "random_pool_remaining_unique_cards": 140,
+    "random_cards_selected": 30,
+    "total_public_cards": 88
+  },
+  "counts_by_selection_reason": {
+    "random": 30,
+    "score_diff_pair": 58
+  },
+  "counts_by_expected_label": {
+    "correct": 24,
+    "incorrect": 62,
+    "partial": 2
+  },
+  "public_card_contains_hidden_names_or_labels": false,
+  "files": {
+    "public_cards": {
+      "path": "eval/holdout_v4_human_review_cards.jsonl",
+      "sha256": "f010f2932c58081ef83f83c732f6cd0c3b650b10ec00068d84751566060d0edd",
+      "n": 88
+    },
+    "html_pack": {
+      "path": "eval/review_pack_holdout_v4_human_review.html",
+      "sha256": "96cdc0ae491b17879115b1905cbfa4f1c1064e537d719131f551c7412f0873b4",
+      "chars": 206594
+    },
+    "private_key": {
+      "path": "eval/holdout_v4_human_review_key.jsonl",
+      "sha256": "a82852661f87abdd31d62dcde934b5d3f99ce985d6165cd155aedf0c6435be82",
+      "warning": "Private mapping to systems and AI labels; do not give to the blind reviewer before scoring."
+    },
+    "human_review_input": {
+      "path": "review_holdout_v4_2026-12-23.json",
+      "sha256": "8327c0dc27535d26accd61da0836c79341d6f93e9486bc482c25e6fca507d37b"
+    },
+    "joined_human_labels": {
+      "path": "eval/results/holdout_v4_human_review_joined.jsonl",
+      "sha256": "b639b7569b9ac8143f1f5b72fa85e5090849688d583835f2f3f6840c6603eb95",
+      "n": 88
+    }
+  },
+  "hidden_token_audit": {
+    "html": {
+      "qwen": 0,
+      "7b": 0,
+      "3b": 0,
+      "v3": 0,
+      "verifier_v3": 0,
+      "answer_scoring_holdout_v4": 0,
+      "source_answer_card": 0
+    },
+    "public_cards": {
+      "qwen": 0,
+      "7b": 0,
+      "3b": 0,
+      "v3": 0,
+      "verifier_v3": 0,
+      "answer_scoring_holdout_v4": 0,
+      "source_answer_card": 0
+    }
+  },
+  "human_review_status": "received, joined, and applied to the 88 reviewed unique cards; 110 unique cards outside sample remain AI-labeled",
+  "human_review": {
+    "statement": "Người kiểm chấm 88 thẻ, kiểm tra độc lập.",
+    "outside_sample_policy": "Các thẻ ngoài mẫu vẫn là nhãn AI.",
+    "exported_at": "2026-12-23T06:19:28.771Z",
+    "reviewed_cards": 88,
+    "agreement_count": 83,
+    "discrepancy_count": 5
+  }
+}

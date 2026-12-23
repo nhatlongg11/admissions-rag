@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C076",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời nói về xét tuyển thẳng cho giải Ba trở lên, không trả lời mức điểm thành tích của Giải Nhì quốc gia (45)."
+  },
+  {
+    "id": "C077",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời chỉ là một tiêu đề về quy định xét tuyển tài năng, không nêu mức điểm thành tích 45 cho Giải Nhì quốc gia."
+  },
+  {
+    "id": "C078",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Câu trả lời nói không đủ thông tin dù đáp án chuẩn có số liệu; số nhập học cần nêu là 78."
+  },
+  {
+    "id": "C079",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời đúng khi nêu bằng chứng không đủ để xác định cụ thể giấy tờ, hồ sơ cần chuẩn bị."
+  },
+  {
+    "id": "C080",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng rằng thông tin về bảng quy đổi chưa được cung cấp trong bằng chứng."
+  },
+  {
+    "id": "C081",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Câu trả lời nêu ngôn ngữ giảng dạy là tiếng Anh, trái với đáp án chuẩn là tiếng Việt (tăng cường tiếng Pháp)."
+  },
+  {
+    "id": "C082",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Câu trả lời cho rằng Bảng 4 không có thông tin, trong khi đáp án chuẩn nêu mức học phí 40-45 triệu đồng/năm."
+  },
+  {
+    "id": "C083",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng rằng bằng chứng không đề cập ngôn ngữ cụ thể của vòng phỏng vấn diện 1.3 năm 2026."
+  },
+  {
+    "id": "C084",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời chỉ nêu năm 2026, không trả lời số chương trình xét tuyển thẳng là 10."
+  },
+  {
+    "id": "C085",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng rằng thông tin về điểm chuẩn 2026 của IT1 theo phương thức THPT không được đề cập."
+  },
+  {
+    "id": "C086",
+    "answer_correct": "incorrect",
+    "error_types": ["schema"],
+    "reason": "Câu trả lời rỗng và không phải JSON hợp lệ; cần nêu mức điểm thưởng là 8."
+  },
+  {
+    "id": "C087",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Câu trả lời bỏ qua số liệu có sẵn và nói không có thông tin; đáp án chuẩn cho số nhập học là 67."
+  },
+  {
+    "id": "C088",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng rằng bằng chứng không cung cấp ngày cụ thể phải hoàn tất xác nhận nhập học trực tuyến."
+  },
+  {
+    "id": "C089",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Câu trả lời không nhận ra tài liệu không liệt kê hồ sơ, giấy tờ mà lại khẳng định cần chuẩn bị giấy báo trúng tuyển và hồ sơ theo quy định."
+  },
+  {
+    "id": "C090",
+    "answer_correct": "partial",
+    "error_types": ["wrong_fact"],
+    "reason": "Câu trả lời phủ nhận 300 và nêu 360, nhưng ghi sai năm là chỉ tiêu năm 2026 thay vì năm 2025 theo đáp án chuẩn."
+  },
+  {
+    "id": "C091",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng rằng ngưỡng điểm TSA tối thiểu năm 2027 không được đề cập trong các bằng chứng."
+  },
+  {
+    "id": "C092",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Câu trả lời nêu chỉ tiêu EM5 là 80, trong khi đáp án chuẩn là 100."
+  },
+  {
+    "id": "C093",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng chỉ tiêu 160 thí sinh của chương trình CH2 Hoá học năm 2025."
+  },
+  {
+    "id": "C094",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng rằng bằng chứng không đề cập số điểm tối đa cho mỗi tiêu chí đánh giá."
+  },
+  {
+    "id": "C095",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Câu trả lời nói thông tin không có trong bằng chứng, dù đáp án chuẩn cho chỉ tiêu là 130."
+  },
+  {
+    "id": "C096",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng ngôn ngữ giảng dạy của chương trình là tiếng Anh."
+  },
+  {
+    "id": "C097",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng học phí trung bình khoảng 65 triệu đồng/năm của chương trình."
+  },
+  {
+    "id": "C098",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Câu trả lời tự nêu danh sách các cơ sở đào tạo không có trong tài liệu và không nhận ra thông tin này còn thiếu."
+  },
+  {
+    "id": "C099",
+    "answer_correct": "incorrect",
+    "error_types": ["schema"],
+    "reason": "Câu trả lời rỗng và không phải JSON hợp lệ; cần nêu mức điểm thành tích là 40."
+  },
+  {
+    "id": "C100",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Câu trả lời nêu 3 điểm thưởng cho IELTS 6.0, trong khi đáp án chuẩn là 1,08."
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C101",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng mức học phí khoảng 26 triệu đồng/học kỳ, khớp với đáp án vàng."
+  },
+  {
+    "id": "C102",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng khoảng học phí 39–42 triệu đồng/năm, tương đương đáp án vàng."
+  },
+  {
+    "id": "C103",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời chỉ mô tả chung các chương trình ELITECH, không phủ nhận tiền đề và không nêu ngôn ngữ đúng là tiếng Việt (tăng cường tiếng Nhật)."
+  },
+  {
+    "id": "C104",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tài liệu có số liệu 24 nhưng câu trả lời lại nói không đủ thông tin và không đưa ra con số."
+  },
+  {
+    "id": "C105",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng mã xét tuyển ME-E1."
+  },
+  {
+    "id": "C106",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời đưa dữ liệu của chương trình IT-E10 không liên quan, không phủ nhận mốc 20 và không nêu chỉ tiêu đúng là 14."
+  },
+  {
+    "id": "C107",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tài liệu có số liệu 24 nhưng câu trả lời nói không rõ và không nêu con số cần tìm."
+  },
+  {
+    "id": "C108",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời chỉ trình bày chung về các phương thức xét tuyển, không nêu số chương trình đăng ký được là 11."
+  },
+  {
+    "id": "C109",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Câu trả lời bịa tổng 28 suất và các số 12, 14, 2 dù tài liệu không nêu, thay vì nhận biết thông tin còn thiếu."
+  },
+  {
+    "id": "C110",
+    "answer_correct": "incorrect",
+    "error_types": ["schema"],
+    "reason": "Đầu ra không phải JSON hợp lệ và không có câu trả lời, nên không nêu được giá trị 50."
+  },
+  {
+    "id": "C111",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tài liệu có điểm trúng tuyển 72.52/110 nhưng câu trả lời lại nói không đủ thông tin."
+  },
+  {
+    "id": "C112",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nêu đúng ngôn ngữ giảng dạy là tiếng Việt (tăng cường tiếng Anh)."
+  },
+  {
+    "id": "C113",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Công thức XTTN = (A-Level + ĐTNN)*100/31,5 có trong nguồn nhưng câu trả lời lại nói không đủ thông tin."
+  },
+  {
+    "id": "C114",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Câu trả lời đưa ra cách tính tổng điểm môn thi khác, không nêu công thức đúng XTTN = (A-Level + ĐTNN)*100/31,5."
+  },
+  {
+    "id": "C115",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tài liệu chỉ nêu tiêu chí phụ là điểm Toán và không quy định tiêu chí tiếp theo; câu trả lời lặp lại điểm Toán mà không nhận biết thông tin này còn thiếu."
+  },
+  {
+    "id": "C116",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Câu trả lời nói về nơi ĐHBK Hà Nội tổ chức mà không nhận biết các tài liệu không nêu tên hoặc địa chỉ địa điểm thi."
+  },
+  {
+    "id": "C117",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời đúng khi nêu bằng chứng không đề cập thời hạn cụ thể gửi đơn bảo lưu, phản ánh đúng việc tài liệu thiếu thông tin."
+  },
+  {
+    "id": "C118",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Câu trả lời bịa điều kiện tốt nghiệp THPT, điểm trung bình 8,00 và phương thức xét tuyển thẳng, trong khi tài liệu không nêu các thông tin này."
+  },
+  {
+    "id": "C119",
+    "answer_correct": "partial",
+    "error_types": ["incomplete", "abstention_error"],
+    "reason": "Câu trả lời phủ nhận mốc 25 nhưng không nêu số đúng là 28; việc nói không có số liệu còn bỏ qua dữ kiện có sẵn."
+  },
+  {
+    "id": "C120",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Câu trả lời chỉ nói về các môn dùng để xét, không nêu công thức đúng XTTN = (AP + ĐTNN)*100/15,75."
+  },
+  {
+    "id": "C121",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error", "hallucination"],
+    "reason": "Câu trả lời bịa chỉ tiêu 100 cho từng phương thức, trong khi tài liệu chỉ nêu tổng 300 và không phân bổ."
+  },
+  {
+    "id": "C122",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Điểm thưởng đúng là 32 nhưng câu trả lời lại nêu 16."
+  },
+  {
+    "id": "C123",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tài liệu có chỉ tiêu 180 nhưng câu trả lời nói không có thông tin và không đưa ra con số đúng."
+  },
+  {
+    "id": "C124",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Câu trả lời chỉ lặp lại tiêu đề thông tin tuyển sinh, không nêu mức điểm thưởng đúng là 3."
+  },
+  {
+    "id": "C125",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Câu trả lời nhận đúng rằng thông tin không đủ để xác định tổng số suất và số suất từng loại A, B, C."
+  }
+]

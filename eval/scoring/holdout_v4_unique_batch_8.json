@@ -1,0 +1,140 @@
+[
+  {
+    "id": "C176",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Bịa ra hạn gửi đơn là ngày nhận giấy báo trúng tuyển dù tài liệu không quy định thời hạn; không nhận ra thông tin còn thiếu."
+  },
+  {
+    "id": "C177",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tuyên bố không đủ thông tin để xác định học phí dù mức đúng 33-35 triệu đồng/năm được nêu; không phủ định mệnh đề 30 triệu."
+  },
+  {
+    "id": "C178",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Nêu số nhập học năm 2023 là 50 thay vì 27."
+  },
+  {
+    "id": "C179",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng chỉ tiêu CH1 Kỹ thuật Hoá học là 680."
+  },
+  {
+    "id": "C180",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Đưa ra mức cộng 2 điểm khu vực không được tài liệu nêu; không nhận ra thông tin còn thiếu."
+  },
+  {
+    "id": "C181",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng công thức XTTN = (IB + ĐTNN)*100/47,25."
+  },
+  {
+    "id": "C182",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tuyên bố không đủ thông tin dù tài liệu có điểm trúng tuyển CH1 theo Đánh giá tư duy là 56,86/100."
+  },
+  {
+    "id": "C183",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Bịa ngưỡng đảm bảo chất lượng 3 điểm không có trong tài liệu; không nhận ra ngưỡng sẽ được thông báo sau."
+  },
+  {
+    "id": "C184",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact", "off_topic"],
+    "reason": "Trình bày lạc đề về các chương trình PFIEV và khả năng đào tạo bằng tiếng Đức/ngoại ngữ; không phủ định hay nêu đúng rằng chương trình ELITECH được dạy bằng tiếng Việt (tăng cường tiếng Nhật)."
+  },
+  {
+    "id": "C185",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_fact"],
+    "reason": "Nêu chỉ tiêu năm 2023 là 28 người thay vì 204."
+  },
+  {
+    "id": "C186",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng chỉ tiêu CH2 Hoá học là 160."
+  },
+  {
+    "id": "C187",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tuyên bố không đủ thông tin dù chỉ tiêu MS2 năm 2026 là 180; không phủ định mốc 190."
+  },
+  {
+    "id": "C188",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tuyên bố tài liệu không có số nhập học dù số đúng của ED2 năm 2025 là 123; không phủ định mốc 125."
+  },
+  {
+    "id": "C189",
+    "answer_correct": "incorrect",
+    "error_types": ["wrong_polarity"],
+    "reason": "Trả lời 'Đúng' với mệnh đề sai; học phí trung bình thực tế là 33-35 triệu đồng/năm."
+  },
+  {
+    "id": "C190",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Chỉ nêu điều kiện TBC 8,0 mà không nhận ra/không nêu rằng tài liệu không quy định ngưỡng SAT tối thiểu."
+  },
+  {
+    "id": "C191",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng không rõ hình thức thi từ các bằng chứng cung cấp."
+  },
+  {
+    "id": "C192",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Trả lời bằng chính sách xét tuyển thẳng, không nêu mức điểm thành tích 50."
+  },
+  {
+    "id": "C193",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Trả lời về chỉ tiêu năm 2026 bằng tiếng Trung, không phủ định mốc 125 hay nêu số nhập học đúng 123 của năm 2025."
+  },
+  {
+    "id": "C194",
+    "answer_correct": "incorrect",
+    "error_types": ["hallucination", "abstention_error"],
+    "reason": "Bịa con số tối đa 10 nguyện vọng không được quy định trong tài liệu; không nhận ra thông tin còn thiếu."
+  },
+  {
+    "id": "C195",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Trả lời bằng quy định chung về xét tuyển thẳng, không nêu số 16 chương trình được yêu cầu."
+  },
+  {
+    "id": "C196",
+    "answer_correct": "correct",
+    "error_types": [],
+    "reason": "Nêu đúng rằng thông tin địa điểm thi không được đề cập trong các bằng chứng."
+  },
+  {
+    "id": "C197",
+    "answer_correct": "incorrect",
+    "error_types": ["off_topic"],
+    "reason": "Chỉ liệt kê tên chương trình, không phủ định mốc 250 hay nêu chỉ tiêu đúng 280."
+  },
+  {
+    "id": "C198",
+    "answer_correct": "incorrect",
+    "error_types": ["abstention_error"],
+    "reason": "Tuyên bố không đủ thông tin dù chỉ tiêu CH1 năm 2023 theo Đánh giá tư duy là 204."
+  }
+]
