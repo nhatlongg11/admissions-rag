@@ -26,6 +26,12 @@ Given a question and an admission year, the system retrieves passages from offic
 
 Against qwen2.5:7b, v3 fixes 4 strict answers and breaks none. **This gain is not statistically significant** (exact McNemar, p = 0.125).
 
+### Held-out v4 (100 questions)
+
+On the separate held-out v4 diagnostic set, **strict correct is 18/100 for qwen2.5:3b, 40/100 for qwen2.5:7b, and 28/100 for verifier v3**. The whole net deficit comes from the insufficient group (strict: v3 10/30, 7B 25/30): in all 15 lost questions, the rescue rule replaced 7B's correct refusal with a wrong 3B answer. On the other 70 table and negation questions, v3 is slightly ahead (18 vs. 15).
+
+This set is deliberately constructed (55 table, 15 negation, 30 insufficient; one 2027 question), not a random sample; the counts are descriptive and no statistical significance testing was performed. Of the 198 unique answer cards, 88 were checked by a person; most of those checks referenced suggestions from an AI assistant (Claude), so the review was not independent. The remaining 110 cards retain AI labels. See the [held-out v4 report](eval/results/heldout_v4_ablation.report.md).
+
 ### Retrieval (development set, 99 questions with evidence)
 
 | Retriever | Page hit@5 | Quote hit@5 | MRR |
