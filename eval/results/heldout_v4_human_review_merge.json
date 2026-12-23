@@ -1,13 +1,18 @@
 {
-  "statement": "Người kiểm chấm 88 thẻ, kiểm tra độc lập.",
+  "statement": "Người kiểm chấm 88 thẻ; khoảng 75 thẻ có tham khảo gợi ý của một trợ lý AI (Claude), nên không phải kiểm tra độc lập.",
   "outside_policy": "Các thẻ ngoài mẫu vẫn là nhãn AI.",
   "input": {
     "path": "review_holdout_v4_2026-12-23.json",
     "sha256": "8327c0dc27535d26accd61da0836c79341d6f93e9486bc482c25e6fca507d37b",
-    "exported_at": "2026-12-23T06:19:28.771Z"
+    "exported_at": "2026-12-23T06:19:28.771Z",
+    "unchanged": true
+  },
+  "corrections_input": {
+    "path": "review_holdout_v4_corrections_2026-12-23.json",
+    "sha256": "5b39d09a72bf51197c442b80cd172e2643d88b5d9fad5246cb9ee2f40e14bd5d"
   },
   "human_review": {
-    "statement": "Người kiểm chấm 88 thẻ, kiểm tra độc lập.",
+    "statement": "Người kiểm chấm 88 thẻ; khoảng 75 thẻ có tham khảo gợi ý của một trợ lý AI (Claude), nên không phải kiểm tra độc lập.",
     "outside_sample_policy": "Các thẻ ngoài mẫu vẫn là nhãn AI.",
     "input_file": "review_holdout_v4_2026-12-23.json",
     "input_sha256": "8327c0dc27535d26accd61da0836c79341d6f93e9486bc482c25e6fca507d37b",
@@ -15,9 +20,14 @@
     "reviewed_cards": 88,
     "total_unique_cards": 198,
     "outside_sample_unique_cards": 110,
-    "raw_decision_counts": {
+    "original_label_file_unchanged": true,
+    "original_raw_decision_counts": {
       "ok": 28,
       "reject": 60
+    },
+    "raw_decision_counts": {
+      "ok": 25,
+      "reject": 63
     },
     "decision_mapping": {
       "ok": "correct",
@@ -29,65 +39,24 @@
       "partial": 2,
       "incorrect": 62
     },
-    "human_label_counts_on_sample": {
+    "original_human_label_counts_on_sample": {
       "correct": 28,
       "partial": 0,
       "incorrect": 60
     },
-    "agreement_count": 83,
-    "discrepancy_count": 5,
-    "agreement_rate": 0.9432,
+    "human_label_counts_on_sample": {
+      "correct": 25,
+      "partial": 0,
+      "incorrect": 63
+    },
+    "agreement_count": 86,
+    "discrepancy_count": 2,
+    "agreement_rate": 0.9773,
     "discrepancy_transitions": {
-      "incorrect → correct": 3,
       "partial → incorrect": 1,
       "partial → correct": 1
     },
     "discrepancies": [
-      {
-        "review_card_id": "R005",
-        "source_answer_card": "C121",
-        "question_id": "W002",
-        "systems": [
-          "3b",
-          "v3"
-        ],
-        "selection_reason": "score_diff_pair",
-        "ai_answer_correct": "incorrect",
-        "human_decision_raw": "ok",
-        "human_answer_correct": "correct",
-        "agrees_with_ai": false,
-        "human_note": ""
-      },
-      {
-        "review_card_id": "R009",
-        "source_answer_card": "C039",
-        "question_id": "W092",
-        "systems": [
-          "7b",
-          "v3"
-        ],
-        "selection_reason": "random",
-        "ai_answer_correct": "incorrect",
-        "human_decision_raw": "ok",
-        "human_answer_correct": "correct",
-        "agrees_with_ai": false,
-        "human_note": ""
-      },
-      {
-        "review_card_id": "R010",
-        "source_answer_card": "C114",
-        "question_id": "W057",
-        "systems": [
-          "3b",
-          "v3"
-        ],
-        "selection_reason": "score_diff_pair",
-        "ai_answer_correct": "incorrect",
-        "human_decision_raw": "ok",
-        "human_answer_correct": "correct",
-        "agrees_with_ai": false,
-        "human_note": ""
-      },
       {
         "review_card_id": "R035",
         "source_answer_card": "C065",
@@ -98,6 +67,10 @@
         ],
         "selection_reason": "score_diff_pair",
         "ai_answer_correct": "partial",
+        "original_human_decision_raw": "reject",
+        "original_human_answer_correct": "incorrect",
+        "correction_applied": false,
+        "correction_reason": null,
         "human_decision_raw": "reject",
         "human_answer_correct": "incorrect",
         "agrees_with_ai": false,
@@ -112,12 +85,84 @@
         ],
         "selection_reason": "score_diff_pair",
         "ai_answer_correct": "partial",
+        "original_human_decision_raw": "ok",
+        "original_human_answer_correct": "correct",
+        "correction_applied": false,
+        "correction_reason": null,
         "human_decision_raw": "ok",
         "human_answer_correct": "correct",
         "agrees_with_ai": false,
         "human_note": ""
       }
-    ]
+    ],
+    "post_join_corrections_file": "review_holdout_v4_corrections_2026-12-23.json",
+    "post_join_corrections_sha256": "5b39d09a72bf51197c442b80cd172e2643d88b5d9fad5246cb9ee2f40e14bd5d",
+    "post_join_correction_count": 3,
+    "post_join_corrections": [
+      {
+        "review_card_id": "R005",
+        "source_answer_card": "C121",
+        "question_id": "W002",
+        "systems": [
+          "3b",
+          "v3"
+        ],
+        "selection_reason": "score_diff_pair",
+        "ai_answer_correct": "incorrect",
+        "original_human_decision_raw": "ok",
+        "original_human_answer_correct": "correct",
+        "correction_applied": true,
+        "correction_reason": "bấm nhầm, phát hiện khi đối chiếu sau ghép khóa",
+        "human_decision_raw": "reject",
+        "human_answer_correct": "incorrect",
+        "agrees_with_ai": true,
+        "human_note": ""
+      },
+      {
+        "review_card_id": "R009",
+        "source_answer_card": "C039",
+        "question_id": "W092",
+        "systems": [
+          "7b",
+          "v3"
+        ],
+        "selection_reason": "random",
+        "ai_answer_correct": "incorrect",
+        "original_human_decision_raw": "ok",
+        "original_human_answer_correct": "correct",
+        "correction_applied": true,
+        "correction_reason": "bấm nhầm, phát hiện khi đối chiếu sau ghép khóa",
+        "human_decision_raw": "reject",
+        "human_answer_correct": "incorrect",
+        "agrees_with_ai": true,
+        "human_note": ""
+      },
+      {
+        "review_card_id": "R010",
+        "source_answer_card": "C114",
+        "question_id": "W057",
+        "systems": [
+          "3b",
+          "v3"
+        ],
+        "selection_reason": "score_diff_pair",
+        "ai_answer_correct": "incorrect",
+        "original_human_decision_raw": "ok",
+        "original_human_answer_correct": "correct",
+        "correction_applied": true,
+        "correction_reason": "bấm nhầm, phát hiện khi đối chiếu sau ghép khóa",
+        "human_decision_raw": "reject",
+        "human_answer_correct": "incorrect",
+        "agrees_with_ai": true,
+        "human_note": ""
+      }
+    ],
+    "original_agreement_count": 83,
+    "original_discrepancy_transitions": {
+      "incorrect → correct": 3,
+      "partial → incorrect": 1,
+      "partial → correct": 1
+    }
   },
   "initial_ai_conditions": {
     "3b": {
@@ -196,20 +241,20 @@
     "3b": {
       "n": 100,
       "answer_correct": {
-        "correct": 21,
+        "correct": 19,
         "partial": 2,
-        "incorrect": 77
+        "incorrect": 79
       },
       "verdict_match": 49,
-      "strict_correct": 19,
+      "strict_correct": 18,
       "valid_json": 95,
       "citation_precision_avg": 0.2362,
       "grounding_warning_rows": 10,
       "error_types": {
         "wrong_verdict": 51,
-        "abstention_error": 38,
-        "wrong_fact": 19,
-        "hallucination": 18,
+        "abstention_error": 39,
+        "wrong_fact": 20,
+        "hallucination": 19,
         "off_topic": 13,
         "schema": 5,
         "wrong_polarity": 3,
@@ -220,19 +265,19 @@
     "7b": {
       "n": 100,
       "answer_correct": {
-        "correct": 41,
+        "correct": 40,
         "partial": 3,
-        "incorrect": 56
+        "incorrect": 57
       },
       "verdict_match": 61,
-      "strict_correct": 41,
+      "strict_correct": 40,
       "valid_json": 99,
       "citation_precision_avg": 0.3768,
       "grounding_warning_rows": 25,
       "error_types": {
         "wrong_verdict": 39,
         "abstention_error": 32,
-        "off_topic": 16,
+        "off_topic": 17,
         "wrong_fact": 10,
         "hallucination": 4,
         "incomplete": 2,
@@ -243,21 +288,21 @@
     "v3": {
       "n": 100,
       "answer_correct": {
-        "correct": 31,
+        "correct": 28,
         "partial": 3,
-        "incorrect": 66
+        "incorrect": 69
       },
       "verdict_match": 60,
-      "strict_correct": 30,
+      "strict_correct": 28,
       "valid_json": 99,
       "citation_precision_avg": 0.3364,
       "grounding_warning_rows": 16,
       "error_types": {
         "wrong_verdict": 40,
-        "abstention_error": 30,
-        "wrong_fact": 21,
-        "off_topic": 15,
-        "hallucination": 13,
+        "abstention_error": 31,
+        "wrong_fact": 22,
+        "off_topic": 16,
+        "hallucination": 14,
         "wrong_polarity": 3,
         "incomplete": 3,
         "table_reading": 1,
@@ -280,6 +325,7 @@
     }
   },
   "discrepancy_file": "eval/results/holdout_v4_label_discrepancies.jsonl",
+  "corrections_output_file": "eval/results/holdout_v4_post_join_corrections.jsonl",
   "joined_file": "eval/results/holdout_v4_human_review_joined.jsonl",
   "post_review_unique_file": "eval/results/answer_scoring_holdout_v4_post_review_unique.jsonl"
 }

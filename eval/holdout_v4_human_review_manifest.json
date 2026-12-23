@@ -66,8 +66,8 @@
     },
     "html_pack": {
       "path": "eval/review_pack_holdout_v4_human_review.html",
-      "sha256": "96cdc0ae491b17879115b1905cbfa4f1c1064e537d719131f551c7412f0873b4",
-      "chars": 206594
+      "sha256": "9c93f8c2e94cccb13f24c0bbdf083a539c3955adf537b6a5771e04b186bc0d04",
+      "chars": 206592
     },
     "private_key": {
       "path": "eval/holdout_v4_human_review_key.jsonl",
@@ -78,9 +78,20 @@
       "path": "review_holdout_v4_2026-12-23.json",
       "sha256": "8327c0dc27535d26accd61da0836c79341d6f93e9486bc482c25e6fca507d37b"
     },
+    "human_review_corrections": {
+      "path": "review_holdout_v4_corrections_2026-12-23.json",
+      "sha256": "5b39d09a72bf51197c442b80cd172e2643d88b5d9fad5246cb9ee2f40e14bd5d",
+      "n": 3,
+      "note": "Separate post-join corrections; the original human review JSON was not edited."
+    },
+    "post_join_corrections_applied": {
+      "path": "eval/results/holdout_v4_post_join_corrections.jsonl",
+      "sha256": "83368e81cd0ace3a6b41051847f57697e9c2847ebba283f90d9d41bcec662808",
+      "n": 3
+    },
     "joined_human_labels": {
       "path": "eval/results/holdout_v4_human_review_joined.jsonl",
-      "sha256": "b639b7569b9ac8143f1f5b72fa85e5090849688d583835f2f3f6840c6603eb95",
+      "sha256": "8d5a452ea2832d83abce952e37a6c02d5696405afc5b1ed3a74ccb21aac4778e",
       "n": 88
     }
   },
@@ -104,13 +115,18 @@
       "source_answer_card": 0
     }
   },
-  "human_review_status": "received, joined, and applied to the 88 reviewed unique cards; 110 unique cards outside sample remain AI-labeled",
+  "human_review_status": "received, joined with a separate post-join corrections record, and applied to the 88 reviewed unique cards; 110 unique cards outside sample remain AI-labeled",
   "human_review": {
-    "statement": "Người kiểm chấm 88 thẻ, kiểm tra độc lập.",
+    "statement": "Người kiểm chấm 88 thẻ; khoảng 75 thẻ có tham khảo gợi ý của một trợ lý AI (Claude), nên không phải kiểm tra độc lập.",
     "outside_sample_policy": "Các thẻ ngoài mẫu vẫn là nhãn AI.",
     "exported_at": "2026-12-23T06:19:28.771Z",
     "reviewed_cards": 88,
-    "agreement_count": 83,
-    "discrepancy_count": 5
+    "agreement_count": 86,
+    "discrepancy_count": 2,
+    "original_label_file_unchanged": true,
+    "original_label_file_sha256": "8327c0dc27535d26accd61da0836c79341d6f93e9486bc482c25e6fca507d37b",
+    "post_join_correction_count": 3,
+    "post_join_corrections_file": "review_holdout_v4_corrections_2026-12-23.json",
+    "post_join_correction_reason": "bấm nhầm, phát hiện khi đối chiếu sau ghép khóa"
   }
 }

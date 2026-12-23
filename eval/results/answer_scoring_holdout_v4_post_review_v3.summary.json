@@ -1,21 +1,21 @@
 {
   "n": 100,
   "answer_correct": {
-    "correct": 31,
+    "correct": 28,
     "partial": 3,
-    "incorrect": 66
+    "incorrect": 69
   },
   "verdict_match": 60,
-  "strict_correct": 30,
+  "strict_correct": 28,
   "valid_json": 99,
   "citation_precision_avg": 0.3364,
   "grounding_warning_rows": 16,
   "error_types": {
     "wrong_verdict": 40,
-    "abstention_error": 30,
-    "wrong_fact": 21,
-    "off_topic": 15,
-    "hallucination": 13,
+    "abstention_error": 31,
+    "wrong_fact": 22,
+    "off_topic": 16,
+    "hallucination": 14,
     "wrong_polarity": 3,
     "incomplete": 3,
     "table_reading": 1,

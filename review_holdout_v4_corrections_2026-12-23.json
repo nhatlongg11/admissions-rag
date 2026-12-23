@@ -1,0 +1,35 @@
+{
+  "benchmark": "admissions-rag holdout_v4_human_review",
+  "original_review_file": "review_holdout_v4_2026-12-23.json",
+  "original_review_file_sha256": "8327c0dc27535d26accd61da0836c79341d6f93e9486bc482c25e6fca507d37b",
+  "note": "File nhãn gốc được giữ nguyên. Đây là mục sửa riêng, áp dụng sau khi ghép khóa.",
+  "corrections": [
+    {
+      "card_id": "R005",
+      "question_id": "W002",
+      "from_decision": "ok",
+      "to_decision": "reject",
+      "from_answer_correct": "correct",
+      "to_answer_correct": "incorrect",
+      "reason": "bấm nhầm, phát hiện khi đối chiếu sau ghép khóa"
+    },
+    {
+      "card_id": "R009",
+      "question_id": "W092",
+      "from_decision": "ok",
+      "to_decision": "reject",
+      "from_answer_correct": "correct",
+      "to_answer_correct": "incorrect",
+      "reason": "bấm nhầm, phát hiện khi đối chiếu sau ghép khóa"
+    },
+    {
+      "card_id": "R010",
+      "question_id": "W057",
+      "from_decision": "ok",
+      "to_decision": "reject",
+      "from_answer_correct": "correct",
+      "to_answer_correct": "incorrect",
+      "reason": "bấm nhầm, phát hiện khi đối chiếu sau ghép khóa"
+    }
+  ]
+}
