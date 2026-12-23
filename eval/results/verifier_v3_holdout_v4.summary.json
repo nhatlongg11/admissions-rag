@@ -1,0 +1,16 @@
+{
+  "n": 100,
+  "source_counts": {
+    "7b": 67,
+    "3b": 33
+  },
+  "trigger_counts": {
+    "none": 67,
+    "false_abstention_rescue": 31,
+    "dangling_list_completion": 2
+  },
+  "valid_json": 99,
+  "mean_elapsed_s": 0.007,
+  "max_elapsed_s": 0.031,
+  "verifier": "v3 deterministic candidate selection (3B/7B); no NLI, no LLM rewriting"
+}

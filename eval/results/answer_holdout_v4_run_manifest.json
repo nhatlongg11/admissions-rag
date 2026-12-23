@@ -1,0 +1,61 @@
+{
+  "phase": "pre_run",
+  "recorded_at": "2026-12-23T09:56:24+07:00",
+  "repository": "F:\\admissions-rag-public",
+  "git_commit": "5317d79c5ae4087ab999157e678d579dfe0cfde8",
+  "git_tag": "heldout-v4-frozen-2026-12-23",
+  "tag_points_to_commit": true,
+  "questions_path": "eval/questions_holdout_v4.jsonl",
+  "questions_sha256": "9776ca2021433824cf50c7bb58ef2a33c31c1eceb4cef7c6a996e1ea0b2a5f63",
+  "questions_n": 100,
+  "ollama_version": "0.40.25",
+  "ollama_api_version": "0.40.25",
+  "ollama_models": {
+    "qwen2.5:3b": {
+      "id": "357c53fb659c",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 1929912432,
+      "modified_at": "2026-12-21T09:01:57.9900269+07:00"
+    },
+    "qwen2.5:7b": {
+      "id": "845dbda0ea48",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "size": 4683087332,
+      "modified_at": "2026-12-21T11:33:14.2412883+07:00"
+    }
+  },
+  "chunks_path": "data/processed/chunks.jsonl",
+  "chunks_sha256": "058656b5456aeaa92c558de73afdcf6abdd3e90c548e68fcaa5f81d319864033",
+  "chunks_bytes": 477790,
+  "chunks_lines": 306,
+  "prompt": "v3 (build_prompt in src/admissions_rag/answer.py; no prompt-version flag)",
+  "prompt_source_sha256": "3b23b5f2e1d0312b6e1150f6d998aeb2bc512d7377c4a8eb4cf3e6e8c248c61a",
+  "generation_parameters": {
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_predict": 256,
+    "stream": false,
+    "timeout_s": 180,
+    "seed": null,
+    "max_retries": 1,
+    "attempts_include_initial": true
+  },
+  "eval_flags": {
+    "retriever": "bm25",
+    "top_k": 5,
+    "year_filter": true,
+    "verify_citations": false,
+    "ids": null
+  },
+  "commands": {
+    "3b": "F:\\admissions-rag\\.venv\\Scripts\\python.exe tools/eval_answers.py --questions eval/questions_holdout_v4.jsonl --retriever bm25 --top-k 5 --model qwen2.5:3b --out eval/results/answer_holdout_v4_qwen2.5-3b.jsonl",
+    "7b": "F:\\admissions-rag\\.venv\\Scripts\\python.exe tools/eval_answers.py --questions eval/questions_holdout_v4.jsonl --retriever bm25 --top-k 5 --model qwen2.5:7b --out eval/results/answer_holdout_v4_qwen2.5-7b.jsonl",
+    "verifier_v3": "F:\\admissions-rag\\.venv\\Scripts\\python.exe tools/run_verifier_v3.py --questions eval/questions_holdout_v4.jsonl --base eval/results/answer_holdout_v4_qwen2.5-7b.jsonl --alt eval/results/answer_holdout_v4_qwen2.5-3b.jsonl --out eval/results/verifier_v3_final_holdout_v4.jsonl --summary eval/results/verifier_v3_holdout_v4.summary.json --top-k 5"
+  },
+  "verifier": {
+    "tag": "verifier-v3-frozen-2026-12-22",
+    "commit": "f83bf0c8558977d0fdbaa07311fb1557d5547d97",
+    "script": "tools/run_verifier_v3.py",
+    "script_sha256": "dc573294780ad8d0932aea553bcfa989775e5ab20b5af79e575aa466f379281a"
+  }
+}
