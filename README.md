@@ -13,7 +13,7 @@ Given a question and an admission year, the system retrieves passages from offic
 
 ## Results
 
-### Held-out set (100 questions)
+### Held-out v3 (100 questions)
 
 | System | Strict | Answer correct | Verdict match | Citation precision |
 |---|---:|---:|---:|---:|
@@ -44,16 +44,16 @@ This set is deliberately constructed (55 table, 15 negation, 30 insufficient; on
 
 - **The held-out numbers for v3 are no longer a clean test.** Two rules were tightened after a review that inspected held-out cases. The numbers before that change are in commit `c229da7`. The rules are now frozen at tag `verifier-v3-frozen-2026-12-22`.
 - One university and five documents. One scanned 2026 update is not indexed.
-- The held-out set has no unanswerable questions, so correct abstention is not measured.
-- Questions and answer scores were mostly produced or checked by AI. A person checked 30 of the 100 held-out questions, and audited 30 answer cards (all matched the AI labels). The cards were chosen for risk, not at random.
+- Held-out v3 has no unanswerable questions; abstention is only measured on v4.
+- For v3, questions and answer scores were mostly produced or checked by AI. A person checked 30 of the 100 held-out questions, and audited 30 answer cards (all matched the AI labels). The cards were chosen for risk, not at random. For v4, a person reviewed all 100 questions by reading them; see the v4 section for answer scoring.
 - v3 needs answers from both models, so it costs more to run than 7B alone.
 - Code was written with AI assistance.
 
-## Error analysis
+## Error analysis (v3)
 
 The 20 remaining held-out failures: wrong entity, date or scope (6), table or list extraction (5), incomplete multi-part answers (4), negation (3), and selection or abstention errors (2). Details are in the [full report](docs/verifier_v3_report_en.md).
 
-**Next:** evaluate the frozen verifier on new questions, including unanswerable ones, and improve table reading.
+**Next:** improve table reading and abstention, then evaluate on a new question set; v4 has now been inspected and should be treated as a development set.
 
 ## Reproduce
 
