@@ -13,29 +13,35 @@ Given a question and an admission year, the system retrieves passages from offic
 
 ## Results
 
-Known issue (2026-12-25): with num_ctx=4096, Ollama truncated 8/100
-(v3) and 19/100 (v4) prompts, dropping the question (confirmed by logs
-for v4, inferred for v3). Reports under docs/ and eval/results/ also
-contain the affected numbers. They will be re-measured.
-
-### Held-out v3 (100 questions)
-
-| System | Strict | Answer correct | Verdict match | Citation precision |
-|---|---:|---:|---:|---:|
-| qwen2.5:3b | 59 | 59 | 85 | 0.622 |
-| qwen2.5:7b | 76 | 77 | 89 | 0.678 |
-| Verifier v2 (multilingual NLI) | 78 | 78 | 94 | 0.667 |
-| **Verifier v3 (rules)** | **80** | **80** | **96** | 0.668 |
+**These numbers replace the earlier ones (2026-12-25).** With `num_ctx=4096`, Ollama truncated 8/100 (v3) and 19/100 (v4) prompts and dropped the question (confirmed by logs for v4, inferred for v3). All 400 answers were generated again with `num_ctx=8192`, with the same models, prompt, retrieval and frozen verifier; no prompt was truncated. This was done after the first results were known, so it is a post-hoc correction, not a new test.
 
 *Strict* means the answer content is correct **and** the verdict matches.
 
-Against qwen2.5:7b, v3 fixes 4 strict answers and breaks none. **This gain is not statistically significant** (exact McNemar, p = 0.125).
+| Strict | Held-out v3, old | Held-out v3, new | Held-out v4, old | Held-out v4, new |
+|---|---:|---:|---:|---:|
+| qwen2.5:3b | 59 | **65** | 18 | **27** |
+| qwen2.5:7b | 76 | **82** | 40 | **50** |
+| Verifier v3 (rules) | 80 | **85** | 28 | **39** |
 
-### Held-out v4 (100 questions)
+Each set has 100 questions. Verifier v2 and the other metrics were not re-measured. Reports under `docs/` and `eval/results/` still contain the old numbers.
 
-On the separate held-out v4 diagnostic set, **strict correct is 18/100 for qwen2.5:3b, 40/100 for qwen2.5:7b, and 28/100 for verifier v3**. The whole net deficit comes from the insufficient group (strict: v3 10/30, 7B 25/30): in all 15 lost questions, the rescue rule replaced 7B's correct refusal with a wrong 3B answer. On the other 70 table and negation questions, v3 is slightly ahead (18 vs. 15).
+### Held-out v3 (100 questions, all answerable)
 
-This set is deliberately constructed (55 table, 15 negation, 30 insufficient; one 2027 question), not a random sample; the counts are descriptive and no statistical significance testing was performed. Of the 198 unique answer cards, 88 were checked by a person; most of those checks referenced suggestions from an AI assistant (Claude), so the review was not independent. The remaining 110 cards retain AI labels. See the [held-out v4 report](eval/results/heldout_v4_ablation.report.md).
+Against qwen2.5:7b, v3 fixes 3 strict answers and breaks none. **This gain is not statistically significant** (exact McNemar, p = 0.25, post-hoc).
+
+### Held-out v4 (100 questions, 30 unanswerable)
+
+| Group | qwen2.5:3b | qwen2.5:7b | Verifier v3 |
+|---|---:|---:|---:|
+| Unanswerable /30 | 5 | **25** | 10 |
+| Negation /15 | 0 | 3 | 3 |
+| Table /55 | 22 | 22 | 26 |
+
+**Verifier v3 is worse than 7B on this set.** It fixes 4 answers and breaks 15. In all 15, its rescue rule replaced 7B's correct refusal with a wrong 3B answer. The rule checks that the numbers in the answer appear in the evidence, not that the evidence answers the question. 7B is not a perfect reference either: it also refuses 33 of the 70 answerable questions.
+
+This set is deliberately constructed (55 table, 15 negation, 30 insufficient; one 2027 question), not a random sample. The counts are descriptive and no significance test was performed.
+
+**Scoring of the new run:** answers identical to the old run kept their old label, and most of those labels come from AI. The author scored the other 82 answer cards without system names. Five cards that only said "Không" ("No") were changed from correct to partial after unblinding, to follow the written rubric; without that change v4 is 31 / 50 / 41 and 3B on held-out v3 is 66. The author is not an independent scorer. The rerun outputs and labels are not yet in this repository.
 
 ### Retrieval (development set, 99 questions with evidence)
 
@@ -50,13 +56,14 @@ This set is deliberately constructed (55 table, 15 negation, 30 insufficient; on
 - **The held-out numbers for v3 are no longer a clean test.** Two rules were tightened after a review that inspected held-out cases. The numbers before that change are in commit `c229da7`. The rules are now frozen at tag `verifier-v3-frozen-2026-12-22`.
 - One university and five documents. One scanned 2026 update is not indexed.
 - Held-out v3 has no unanswerable questions; abstention is only measured on v4.
-- For v3, questions and answer scores were mostly produced or checked by AI. A person checked 30 of the 100 held-out questions, and audited 30 answer cards (all matched the AI labels). The cards were chosen for risk, not at random. For v4, a person reviewed all 100 questions by reading them; see the v4 section for answer scoring.
+- `src/admissions_rag/answer.py` still sets `num_ctx=4096`, so long prompts can still be truncated when you run the system yourself. The rerun set 8192 from a separate script.
+- For the original v3 run, questions and answer scores were mostly produced or checked by AI. A person checked 30 of the 100 held-out questions, and audited 30 answer cards (all matched the AI labels). The cards were chosen for risk, not at random. For v4, a person reviewed all 100 questions by reading them. In the original v4 run, 88 of 198 answer cards were checked by a person, mostly with AI suggestions in view; the other 110 kept AI labels.
 - v3 needs answers from both models, so it costs more to run than 7B alone.
 - Code was written with AI assistance.
 
-## Error analysis (v3)
+## Error analysis (v3, original run)
 
-The 20 remaining held-out failures: wrong entity, date or scope (6), table or list extraction (5), incomplete multi-part answers (4), negation (3), and selection or abstention errors (2). Details are in the [full report](docs/verifier_v3_report_en.md).
+This analysis was not repeated for the new run. The 20 held-out failures at that time: wrong entity, date or scope (6), table or list extraction (5), incomplete multi-part answers (4), negation (3), and selection or abstention errors (2). Details are in the [full report](docs/verifier_v3_report_en.md).
 
 **Next:** improve table reading and abstention, then evaluate on a new question set; v4 has now been inspected and should be treated as a development set.
 
