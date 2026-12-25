@@ -56,7 +56,7 @@ This set is deliberately constructed (55 table, 15 negation, 30 insufficient; on
 - **The held-out numbers for v3 are no longer a clean test.** Two rules were tightened after a review that inspected held-out cases. The numbers before that change are in commit `c229da7`. The rules are now frozen at tag `verifier-v3-frozen-2026-12-22`.
 - One university and five documents. One scanned 2026 update is not indexed.
 - Held-out v3 has no unanswerable questions; abstention is only measured on v4.
-- `src/admissions_rag/answer.py` still sets `num_ctx=4096`, so long prompts can still be truncated when you run the system yourself. The rerun set 8192 from a separate script.
+- `src/admissions_rag/answer.py` now sets `num_ctx=8192` (it was 4096 up to commit `32f4d90`, which the old numbers used). The longest prompt in both held-out sets is 5,219 tokens, but the code does not check prompt length, so a much longer prompt could still be truncated. The larger window needs more memory.
 - For the original v3 run, questions and answer scores were mostly produced or checked by AI. A person checked 30 of the 100 held-out questions, and audited 30 answer cards (all matched the AI labels). The cards were chosen for risk, not at random. For v4, a person reviewed all 100 questions by reading them. In the original v4 run, 88 of 198 answer cards were checked by a person, mostly with AI suggestions in view; the other 110 kept AI labels.
 - v3 needs answers from both models, so it costs more to run than 7B alone.
 - Code was written with AI assistance.

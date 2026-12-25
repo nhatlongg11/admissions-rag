@@ -214,7 +214,7 @@ def call_ollama(prompt: str, model: str = DEFAULT_MODEL, host: str = OLLAMA_HOST
             "model": model,
             "prompt": prompt,
             "stream": False,
-            "options": {"temperature": 0, "num_ctx": 4096, "num_predict": 256},
+            "options": {"temperature": 0, "num_ctx": 8192, "num_predict": 256},
         },
         timeout=timeout,
     )
