@@ -1,0 +1,418 @@
+{
+  "benchmark": "admissions-rag rerun_ctx8192",
+  "exported_at": "2026-12-25T06:24:58.629Z",
+  "counts": {
+    "total": 102,
+    "reviewed": 102,
+    "decisions": {
+      "R001": {
+        "decision": "reject",
+        "note": "Điểm đúng là 1,08 theo Gold answer"
+      },
+      "R002": {
+        "decision": "reject",
+        "note": "Điểm đúng là 50.08/100 theo Gold answer"
+      },
+      "R003": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R004": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R005": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R006": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R007": {
+        "decision": "reject",
+        "note": "Sai số lượng: trả lời \"1 chương trình\" trong khi Bảng 2 (HUST-2026-XTTN p.4) ghi rõ \"Gồm 16 chương trình sau:\" và liệt kê đủ 16 mã (CH1..TX1) cho nhóm STT 1 có Khoa học động vật (gold: 16 chương trình). Nghi do bảng bị dàn phẳng khiến model bắt nhầm số thứ tự dòng \"STT 1\" sát trước \"- Khoa học động vật\" làm số lượng chương trình; số \"1\" có mặt trong bằng chứng nên dễ lọt kiểm tra grounded-number."
+      },
+      "R008": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R009": {
+        "decision": "reject",
+        "note": "Đúng cực phủ định (\"Không... không phải 75\") nhưng sai con số đính chính: ghi 80 thay vì 85 (gold: 85). Số 80 không xuất hiện trong dòng bằng chứng HUST-2026-TTTS p.30; cần kiểm tra log xem 80 lấy từ chunk khác (nhầm hàng/thực thể) hay tự bịa."
+      },
+      "R010": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R011": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu entailed: trả lời \"Không rõ điều kiện\" dù HUST-2026-TTTS p.25 nêu rõ \"- Học bổng loại giỏi: Sinh viên có kết quả học tập và rèn luyện đạt từ loại giỏi trở lên;\" (gold khớp bằng chứng). Cần kiểm tra log xem chunk chứa gạch đầu dòng p.25 có lọt top-5 không, hay model không nối được viết tắt \"KKHT\" với \"khuyến khích học tập\"."
+      },
+      "R012": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu contradicted (gold: Không, chỉ tiêu MS2 năm 2026 là 180; câu hỏi nêu 190). Bằng chứng HUST-2026-TTTS p.12 có dòng MS2 với giá trị 180 nhưng ở dạng text phẳng không kèm tiêu đề cột \"Chỉ tiêu\" và mốc năm. Cần kiểm tra log xem chunk p.12 có lọt top-5 không, hay model từ chối do thiếu ngữ cảnh cột/năm."
+      },
+      "R013": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R014": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R015": {
+        "decision": "reject",
+        "note": "Sai nội dung và lỗi nhại lại câu hỏi (prompt echoing): chép nguyên giả định sai của người hỏi (giữ cả cụm \"Em được biết...\"), chỉ bỏ đuôi \", đúng không ạ?\" và khẳng định chỉ tiêu MS1 là 250 thay vì bác bỏ và nêu 280 (HUST-2026-TTTS p.12). Cần kiểm tra log xem verdict đi kèm là gì, output đến từ 3B/7B/v3, và số 250 có nằm ở chunk nào trong top-5 không."
+      },
+      "R016": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R017": {
+        "decision": "fix",
+        "note": "Đúng ý chính (nhằm mục đích xét tuyển chung các thí sinh), không có chi tiết sai/bịa, nhưng thiếu phạm vi cụ thể trong quy chế (HUST-2026-QC p.10): không nêu 3 nhóm thí sinh dùng điểm XTTN, ĐGTD và tốt nghiệp THPT đăng ký vào HUST. Diễn đạt \"hỗ trợ xét tuyển chung\" cũng hơi làm mềm so với \"để xét tuyển chung\"."
+      },
+      "R018": {
+        "decision": "reject",
+        "note": "Từ chối sai đội lốt phủ định: mở đầu \"Không,\" nhưng giải thích sai rằng tài liệu năm 2025 \"không có số liệu\" nhập học XTTN năm 2023 của CH1 (Kỹ thuật Hoá học). Thực tế HUST-2025-TTTS p.33 có đủ số liệu: XTTN 19/19 (2024) và 34/28 (2023) → số nhập học 2023 là 28, bác bỏ 25. Cần kiểm tra log xem chunk p.33 có lọt top-5 không, và lỗi có đến từ mất nhãn năm/cột, mất mã CH1 trong text phẳng, hay lệch viết tắt \"xét tuyển tài năng\" vs \"XTTN\"."
+      },
+      "R019": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R020": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R021": {
+        "decision": "reject",
+        "note": "Sai nội dung và nhầm hình thức đào tạo (ĐTTX thay vì ĐHCQ): câu hỏi hỏi tuyển sinh ĐHCQ cho người đã tốt nghiệp ĐHCQ, nhưng đáp án chỉ nêu giống một dòng tiêu đề về hình thức ĐTTX (\"Phương thức xét tuyển đại học hình thức ĐTTX đối với đối tượng đã tốt nghiệp ĐHCQ\"), không nêu tiêu chí xét tuyển (đánh giá hồ sơ học tập và chứng chỉ ngoại ngữ/chuyên môn khác) như HUST-2026-QC p.5. Cần kiểm tra log xem chunk p.5 có lọt top-5 BM25 không và có bị chunk tiêu đề ĐTTX (trùng cao cụm \"đã tốt nghiệp ĐHCQ\") gây nhiễu không."
+      },
+      "R022": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R023": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R024": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R025": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"Thông tin không đủ để xác định...\" trong khi HUST-2025-TTTS p.61 ghi dòng EE2.P: 100 70 18.45 (2024) và 120 78 18.2 (2023) → số nhập học 2023 là 78. Đáng chú ý dòng text phẳng không kèm từ khóa \"VLVH\", \"tốt nghiệp THPT\", mốc năm hay nhãn cột; cần kiểm tra log xem chunk p.61 có lọt top-5 và còn giữ được header bảng/mục không để tách lỗi mất ngữ cảnh bảng khỏi lỗi over-refusal của model."
+      },
+      "R026": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R027": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R028": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R029": {
+        "decision": "reject",
+        "note": "Sai nội dung — trả lời nhầm sang mệnh đề xử lý chung (\"Xử lý theo quy định của pháp luật hiện hành, theo quy chế tuyển sinh đại học của Bộ GDĐT và quy chế tuyển sinh đại học của ĐHBK Hà Nội\"), không nêu đúng quy định tại HUST-2026-XTTN p.10 là lãnh đạo Hội đồng xét tuyển tài năng tổ chức đối thoại với Tiểu ban phỏng vấn. Nghi do lệch từ khóa: câu hỏi chứa \"xử lý\" nhưng câu gold không có từ này, dẫn đến BM25 kéo nhầm hoặc model bám vào chunk boilerplate có chữ \"Xử lý\" (giống lỗi nhầm mục ở R021). Cần kiểm tra log xem chunk p.10 có lọt top-5 không và chunk nguồn câu sai nằm ở hạng mấy."
+      },
+      "R030": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R031": {
+        "decision": "reject",
+        "note": "Sai số liệu nghiêm trọng: trả lời \"6 điểm\" (thậm chí vượt trần tối đa 5 điểm của bảng) trong khi Bảng 4 (HUST-2026-XTTN p.6) quy định IELTS 6.0 được 3 điểm thưởng theo thang 100 (cặp cột: 5.0→1, 5.5→2, 6.0→3, 6.5→4, ≥7.0→5). Nghi do bảng bị dàn phẳng làm mất gióng cột khiến model bốc nhầm phần nguyên của \"6.0\" thành \"6\", hoặc nhầm số từ bảng/chunk khác. Cần kiểm tra log xem chunk Bảng 4 có lọt top-5 không, số \"6\" đến từ đâu và numbers_grounded() có cho lọt do 6 == 6.0 không."
+      },
+      "R032": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R033": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"Không đủ thông tin...\" dù dòng 3 Bảng 5 (HUST-2026-XTTN p.6) ghi rõ XTTN = (A-Level + ĐTNN)*100/31,5 (nhất quán với Bảng 4: 30 + 1,5 = 31,5). Đáng chú ý khi đối chứng trực tiếp với R027 (dòng 2 liền kề - ACT - trả lời đúng): câu hỏi R033 không nhắc \"Bảng 5\" hay viết tắt \"XTTN\" (chỉ viết \"xét tuyển tài năng\"), lặp lại mẫu lệch từ vựng giống R011/R018/R025; thêm nghi ngờ BM25 tách token \"A-Level\" hoặc kéo nhầm chunk Bảng 4/Điều 3 khoản 1."
+      },
+      "R034": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R035": {
+        "decision": "reject",
+        "note": "Bịa/suy diễn khẳng định trên câu insufficient: chốt cứng \"Ngôn ngữ của vòng phỏng vấn là tiếng Việt.\" dù các tài liệu 2026 không quy định ngôn ngữ phỏng vấn diện 1.3 (cụm \"bằng tiếng Việt hoặc tiếng Anh\" trong HUST-2026-XTTN gắn với phần đánh giá thư động lực/thư giới thiệu, không phải vòng phỏng vấn). Nghi do tri thức nền (mặc định trường VN phỏng vấn tiếng Việt) hoặc rò rỉ ngữ cảnh chéo từ chunk chứa \"tiếng Việt\". Cần kiểm tra log xem 7B có từ chối đúng rồi bị rule cứu của v3 ghi đè bằng 3B không, và chunk chứa \"bằng tiếng Việt hoặc tiếng Anh\" / \"Nhóm ngành Ngôn ngữ\" có lọt top-5 không."
+      },
+      "R036": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R037": {
+        "decision": "fix",
+        "note": "Đúng ý chính (văn bằng nước ngoài phải được Cục Quản lý chất lượng, Bộ GDĐT xác nhận), nhưng lược mất \"theo quy định hiện hành của Bộ GDĐT\" và tự gộp 3 gạch đầu dòng trên trong cùng Điều 19 khoản 2.b (HUST-2026-QC p.14) thành \"từ Cao đẳng trở lên\". Cách gộp này không có nguyên văn và làm sai lệch điều kiện từng hệ (bằng cao đẳng chỉ áp dụng cho LT ĐTTX; VB2 ĐTTX cần bằng đại học; VB2 CQ cần bằng đại học chính quy), đồng thời bỏ điều kiện trường đã được Bộ GDĐT công nhận."
+      },
+      "R038": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R039": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R040": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R041": {
+        "decision": "reject",
+        "note": "Bịa con số tiền cụ thể trên câu insufficient: khẳng định \"Học phí năm 2026 của hình thức ĐTTX đối với ngành Kỹ thuật Điện là 1.200.000 VND\" dù các tài liệu 2026 trong corpus không nêu học phí ĐTTX (Mục 10 HUST-2026-TTTS chỉ áp dụng cho đại học chính quy K71). Câu trả lời còn thiếu đơn vị thời gian (/tín chỉ, /tháng hay /năm). Cần kiểm tra log xem 1.200.000 có nằm trong top-5 không (hay ảo giác thuần), numbers_grounded() có tách nhầm dấu chấm nghìn \"1.200.000\" thành 1/200/000 nên cho lọt không, và có phải 7B từ chối đúng nhưng bị rule cứu của v3 ghi đè bằng 3B không."
+      },
+      "R042": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"Không đủ thông tin để xác định...\" dù HUST-2026-TTTS p.23 có dòng chương trình Tiếng Anh chuyên nghiệp quốc tế (mã FL2, đối chiếu XTTN p.3) với giá trị \"~ 55\" (gold: ~ 55 triệu đồng/năm). Đáng chú ý dòng text phẳng thiếu toàn bộ ngữ cảnh: mã \"FL2\", từ khóa \"học phí/trung bình\", đơn vị \"triệu đồng/năm\" và mốc \"2026\" — cần kiểm tra log xem chunk p.23 có lọt top-5 và còn giữ được tiêu đề bảng/đơn vị không, hay bị các chunk chứa mã \"FL2\" khác đẩy ra ngoài. Đáng đối chứng ngược pha với R041 (câu học phí insufficient liền trước nhưng lại bịa số)."
+      },
+      "R043": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R044": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R045": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"Thông tin không đủ để xác định...\" dù HUST-2025-TTTS p.33 có dòng DGTD của Kỹ thuật Hoá học (7520301): 204 168 51.85/100 (2024) và 204 111 50.60/100 (2023) → chỉ tiêu 2023 là 204 (gold khớp). Tạo thành cặp lỗi rất rõ cùng R018 trên cùng chương trình/trang p.33: dòng text phẳng mất mã CH1, mất header cột và mốc năm 2024/2023, lại lệch từ vựng \"Đánh giá tư duy\" vs \"DGTD\" (lặp mẫu KKHT/XTTN/VLVH). Cần kiểm tra log xem chunk p.33 có lọt top-5 và còn header bảng không."
+      },
+      "R046": {
+        "decision": "reject",
+        "note": "Đầu ra cụt/sai định dạng (degenerate output): chỉ trả lời duy nhất từ \"Không\" cho câu hỏi mở về số lượng (\"bao nhiêu chương trình?\"), không nêu được \"10 chương trình\" theo Bảng 2 mục STT 5 (HUST-2026-XTTN p.5, đủ 10 mã ED2..EM-E17). Nghi lỗi cắt cụt chuỗi/parse hậu kỳ từ một câu từ chối (\"Không đủ thông tin...\" / \"Không rõ...\") hoặc lỗi lệch sang kiểu trả lời phủ định Yes/No. Đối chứng với R007 (cùng Bảng 2) và lưu ý câu hỏi không nhắc \"Bảng 2\" hay viết tắt \"XTTN\" (giống mẫu R033)."
+      },
+      "R047": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R048": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R049": {
+        "decision": "ok",
+        "note": "Đúng về mặt trả lời câu hỏi Yes/No (\"Không\" khớp cực phủ định của HUST-2026-XTTN p.10: \"không kiểm tra kiến thức học tập\"), không có chi tiết sai; lược mất vế giải thích bổ sung trong gold (\"đánh giá sự hiểu biết... về xã hội nói chung\"). Tuy nhiên CẦN GẮN CỜ NGHI TRÚNG ĂN MAY: đầu ra chỉ có duy nhất 1 từ \"Không\" trùng hệt câu Bảng 2 STT 5 (Khoa học xã hội và hành vi, nơi \"Không\" hoàn toàn vô nghĩa). Cần kiểm tra raw log xem có bị cắt cụt/parse mất phần sau từ \"Không rõ...\"/\"Không đủ thông tin...\" hoặc một vế giải thích sai hay không."
+      },
+      "R050": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"không có trong các bằng chứng được cung cấp\" dù HUST-2025-TTTS p.76 có dòng FL1.B2CQ: \"70 20 50 27\" (đối chiếu quy ước 2024 trước 2023 sau → CT/NH 2024: 70/20; CT/NH 2023: 50/27 → gold: 27). Dòng text phẳng chỉ còn 4 số (không có cột điểm chuẩn, thiếu header cột và mốc năm). Khác các ca lệch viết tắt trước, câu hỏi đã khớp nguyên văn mã \"FL1.B2CQ\" và tên hình thức; cần kiểm tra log xem chunk p.76 có lọt top-5 không (nghi BM25 tách dấu chấm FL1.B2CQ kéo nhầm FL1) và mẫu \"bằng chứng được cung cấp\" trùng R019/R040."
+      },
+      "R051": {
+        "decision": "reject",
+        "note": "Phủ định sai trực diện (false negation/contradiction) trên câu bảng entailed — nặng hơn từ chối sai: khẳng định đề tài Khoa học xã hội và hành vi \"không được đăng ký xét tuyển thẳng vào bất kỳ chương trình nào\", trong khi Bảng 2 mục STT 5 (HUST-2026-XTTN p.5, số trang in 4) ghi rõ \"Gồm 10 chương trình sau:\" (ED2..EM-E17). Đáng chú ý trùng câu hỏi với thẻ trước R048 (đầu ra cụt \"Không\") — có thể là hai biến thể/model khác nhau cùng lệch cực phủ định. Nghi do câu hỏi thiếu \"Bảng 2\"/\"XTTN\", Bảng 2 bị ngắt trang 4→5 làm mất header, và thiên kiến nền (mặc định HUST là trường kỹ thuật nên không nhận KHXH&HV)."
+      },
+      "R052": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"Bằng chứng không cung cấp thông tin...\" dù HUST-2026-TTTS p.23 có dòng chương trình Tiếng Anh chuyên nghiệp quốc tế (liên kết Plymouth Marjon) ghi \"~ 55\" (gold: ~ 55 triệu đồng/năm). Dòng text phẳng mất sạch header cột, đơn vị \"triệu đồng/năm\", từ khóa \"học phí\"/\"trung bình\", mã \"FL2\" và năm \"2026\" — khiến vừa dễ trượt top-5 BM25 vừa làm LLM không dám đoán đơn vị nếu thiếu header. Lộ văn phong nội bộ (\"Bằng chứng...\") cùng nhóm R019/R040/FL1.B2CQ; lặp lại nhóm lỗi FL2 cùng R042. Lưu ý kiểm tra nhanh PDF p.23 (URL chứa thư mục 2023_06)."
+      },
+      "R053": {
+        "decision": "reject",
+        "note": "Sai số nghiêm trọng gấp 10 lần (numeric error / hallucination) trên câu bảng entailed: trả lời tự tin \"50 điểm thưởng\" thay vì \"5\" theo HUST-2026-XTTN p.9 (dòng \"3.1 Tham gia vòng thi năm 5\"). Dòng text phẳng mất sạch tiêu đề cha (\"Đường lên đỉnh Olympia\"), header cột (\"điểm thưởng\"), đơn vị và năm 2026 — cùng gốc decontextualized table row với R045/R052/FL1.B2CQ nhưng gãy theo hướng bịa/nhầm số thay vì từ chối sai (mức rủi ro cao tương đương R051/R041). Nghi do lỗi parse dính cột (5 + 0 hoặc 5.0 → 50), bốc nhầm số 50 từ chunk/dòng bảng khác trong top-5, và thiếu kiểm tra hợp lý thang điểm. Lưu ý điểm mù numbers_grounded(): \"50\" là số phổ biến nên dễ lọt guard bề mặt."
+      },
+      "R054": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R055": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R056": {
+        "decision": "fix",
+        "note": "Đúng một phần (partial false abstention) trên câu numeric kép (2 vế, entailed): từ chối sai vế 1 (\"không được đề cập trong các bằng chứng\" dù HUST-2025-TTTS p.29 có \"Mức học bổng trị giá tối đa 30 triệu đồng/sinh viên\"), nhưng trả lời đúng con số vế 2 (\"5 tỷ đồng\" cho năm 2024 theo p.30). Lỗi diễn đạt vế 2 thừa chữ \"Năm\" ở đầu (\"Năm kinh phí dành cho năm 2024...\") và vế 1 lộ văn phong nội bộ (\"trong các bằng chứng\", trùng R019/R040/FL1.B2CQ). Nghi lỗi tách chunk qua ranh giới trang p.29→p.30 (vế 2 khớp sát cụm \"kinh phí... năm 2024\" nên dễ lọt BM25 hơn vế 1 vốn mất tiêu đề mục học bổng). Điểm mù: numbers_grounded() pass vì 5 tỷ có thật dù thiếu 30 triệu; verdict đơn khó biểu diễn câu nửa đúng nửa từ chối."
+      },
+      "R057": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu negation/contradicted: trả lời \"Không rõ số chỉ tiêu...\" thay vì bác bỏ tiền đề sai (300) và nêu chỉ tiêu 2025 là 360 theo HUST-2026-TTTS p.28 (dòng BF2: XTTN 360 363 55/100 405 416 78.79/110...). Khác R045/R052, dòng này vẫn giữ được mã BF2 và tên Kỹ thuật Thực phẩm nhưng bị dồn chung 3 phương thức + mất header cột/mốc năm 2025-2024; số 360 dính ngay sau nhãn XTTN và số nhập học nhỉnh hơn chỉ tiêu (363 vs 360, 416 vs 405) rất dễ làm model ngại kết luận contradicted. Mẫu \"Không rõ...\" trùng R032; lưu ý bẫy đánh giá tự động nếu chỉ check tiền tố \"Không\". Kiểm kèm URL /2023_06/ cùng R052."
+      },
+      "R058": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R059": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R060": {
+        "decision": "reject",
+        "note": "Sai số nghiêm trọng (numeric / wrong-row & wrong-table bleed): trả lời \"5 điểm\" thay vì \"48 điểm\" theo Bảng 4 (HUST-2026-XTTN p.6, số trang in 5; cột IELTS 6.0 → thang SAT 1600 là 48, thang 100 là 3). Số \"5\" có khả năng bị kéo nhầm từ mức cao nhất (≥7.0) của dòng \"Điểm thưởng (Theo thang điểm 100)\" ngay trên Bảng 4 (1 2 3 4 5), hoặc nhiễu chéo bảng từ Bảng 7 p.9 diện 1.3 (mục 4.1 IELTS 7.0 trở lên: 5; mục 3.1 Olympia vòng năm: 5). Dòng evidence bị cắt mất cột \"≥7.0\" (chỉ còn 4 mốc vs 5 số SAT) và tách thành 2 đoạn rời. Lưu ý cặp đối xứng ngược với R053 (5→50 vs 48→5), thẻ gán loại \"numeric\" dù bản chất là bảng 2 chiều, và \"5\" dễ lọt numbers_grounded()."
+      },
+      "R061": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"Thông tin không đủ để xác định...\" dù HUST-2025-TTTS p.62 có dòng \"7 EM3.P Quản trị kinh doanh 7340101 ... 200 154 18.35 200 142 18.15\" (quy ước 2024 trước 2023 sau → số nhập học 2023 là 142, gold khớp). Lặp nguyên mẫu từ chối của R025/R042/R045/MS2 và tạo cặp đối chứng sát trang p.61–p.62 cùng R025 (bảng VLVH 6 số). Dòng text giữ được mã EM3.P nhưng mất sạch nhãn VLVH, đối tượng \"tốt nghiệp THPT\", header cột và mốc năm 2024/2023 — dễ dẫn đến LLM không dám phân biệt 154 vs 142 ngay cả khi lọt top-5. Lưu ý nghi vấn BM25 lệch viết tắt \"VLVH\" và tách dấu chấm mã EM3.P (tương tự FL1.B2CQ) kéo nhầm EM3 chính quy."
+      },
+      "R062": {
+        "decision": "reject",
+        "note": "Không từ chối trên câu insufficient (false answer / non-abstaining tautology): không báo thiếu địa điểm thi cụ thể mà đáp vòng vo \"tại các địa điểm thi do ĐHBK Hà Nội chủ trì tổ chức\" (vô nghĩa trước câu hỏi \"những địa điểm thi nào?\"). Không bịa địa chỉ/tỉnh thành như kiểu bịa số R041/R035, nhưng bóp méo nhẹ câu chữ HUST-2026-QC: dịch chuyển \"chủ trì\" từ kỳ thi sang địa điểm thi và cắt mất vế \"phối hợp tổ chức với một số cơ sở đào tạo khác\". Dấu hiệu viết tắt \"ĐHBK Hà Nội\" gợi ý chunk HUST-2026-QC đã lọt top-5 nhưng LLM nhầm trùng lặp chủ thể (\"ai tổ chức\") thành câu trả lời vị trí (\"thi ở đâu\") — who-vs-where slot mismatch. Điểm mù: dễ lọt cả numbers_grounded() lẫn faithfulness judge thuần vì câu chữ gần nguồn."
+      },
+      "R063": {
+        "decision": "ok",
+        "note": "Đúng về cực phủ định Yes/No (\"Không\" khớp câu hỏi đóng \"...bằng tiếng Đức, đúng không ạ?\" theo HUST-2025-TTTS p.26: \"ET-E9 Tiếng Việt (tăng cường tiếng Nhật)\"), lược vế đính chính phụ trong gold — nhất quán rubric với R049. CẦN GẮN CỜ NGHI TRÚNG ĂN MAY (LẦN THỨ 3): chuỗi cụt duy nhất 1 từ \"Không\" trùng hệt R049 (2026 XTTN, contradicted) và Bảng 2 STT 5 (2026 XTTN, câu hỏi số lượng entailed — vô nghĩa). Việc lỗi lan từ 2026 XTTN sang 2025 TTTS xác nhận đây là vấn đề hệ thống (cắt cụt/parse mất phần sau từ \"Không rõ...\"/\"Không có...\"/\"Không, ...\", hoặc 1 nhánh model xuất cực ngắn), không riêng một file PDF. Cần kiểm raw log để tránh cộng điểm ảo; lưu ý dòng p.26 mất nhãn ELITECH/header và câu hỏi không nêu mã ET-E9."
+      },
+      "R064": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"...không đủ trong các bằng chứng\" dù HUST-2026-TTTS p.22 ghi \"II. Chương trình có tăng cường ngoại ngữ 20 Hệ thống nhúng thông minh và IoT 40 - 50 21 ... 22 ...\" (gold: 40 - 50 triệu đồng/năm). Tạo cặp lỗi rất rõ cùng R052 (bảng học phí p.22–p.23, cùng URL /2023_06/): dù giữ được tên nhóm và tên chương trình, dòng text phẳng vẫn mất sạch \"học phí\", \"trung bình\", đơn vị \"triệu đồng/năm\" và năm \"2026\" — vừa dễ trượt top-5 BM25 (hoặc bị nhiễu bởi các đoạn có chữ \"học phí\"/chunk ET-E9 năm 2025 ở R063), vừa khiến LLM không dám đoán đơn vị cho dãy \"40 - 50\". Lưu ý cấu trúc ô gộp dọc (rowspan) cho các mục 20–22 và mẫu từ chối lai giữa họ \"Thông tin không đủ...\" (R025/R042/R045/R061) với \"...trong các bằng chứng\" (R019/R040/FL1.B2CQ/R056)."
+      },
+      "R065": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R066": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R067": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu numeric/entailed (bản chất tra cứu bảng tương tự R060): trả lời \"...không đủ trong các bằng chứng cung cấp\" dù HUST-2026-TTTS đủ cả 3 mảnh: câu dẫn năm học \"2026- 2027\" (p.20), tiêu đề \"Bảng 4. Mức học phí các chương trình Elitech Đơn vị: triệu đồng/năm\" (p.22) và dòng \"Khoa học Dữ liệu và Trí tuệ nhân tạo ~68\" (p.22) → gold khớp (~68 triệu đồng/năm). Mảnh 2 xác nhận luôn header/đơn vị cho R064. Lỗi nặng do phân mảnh 3 chunk qua ranh giới p.20→p.22 (rớt bất kỳ mảnh nào cũng mất neo năm học, đơn vị/Elitech hoặc giá trị ~68), cộng thêm lỗi khoảng trắng \"2026- 2027\" và thiếu chữ \"trung bình\" trong header Bảng 4. Lộ văn phong nội bộ (\"trong các bằng chứng cung cấp\") trùng sát mẫu R064 — khép thành cụm 3 ca từ chối sai bảng học phí 2026 cùng R052 và R064 (chung URL /2023_06/)."
+      },
+      "R068": {
+        "decision": "reject",
+        "note": "Chấp nhận tiền đề sai + nhại nguyên văn câu hỏi (false-premise acceptance / question echoing) trên câu negation/contradicted: lặp lại gần như nguyên xi câu hỏi, giữ nguyên ngôi xưng \"Em được biết...\" và chỉ bỏ đuôi \", đúng không ạ?\", qua đó xác nhận sai chỉ tiêu 2025 của BF-E19 là 80 (gold: Không, chỉ tiêu là 60). Nặng hơn nhóm từ chối sai câu negation (R057, R018). Nghi do model yếu/sycophancy khi gặp câu hỏi gợi ý hoặc lỗi tách/rò rỉ prompt xuất nhầm câu hỏi làm answer. Lưu ý rủi ro BM25 tách dấu gạch \"BF-E19\" (kéo nhầm BF1/BF2/BF-E12) và lệch viết tắt \"(CT tiên tiến)\", cộng điểm mù ROUGE/F1 (trùng hầu hết chữ với gold) và numbers_grounded() (80 là số phổ biến/có trong câu hỏi). Thẻ này thiếu gold_evidence — cần bổ sung/kiểm trực tiếp dòng BF-E19 trên PDF HUST-2025-TTTS."
+      },
+      "R069": {
+        "decision": "reject",
+        "note": "Từ chối sai (false abstention) trên câu bảng entailed: trả lời \"Bằng chứng không cung cấp thông tin cụ thể...\" dù HUST-2026-XTTN p.5 (số trang in 4, Bảng 2 STT 4) ghi rõ \"Gồm 11 chương trình sau:\" (đủ 11 mã ME1..TE-EP). Lộ văn phong nội bộ (\"Bằng chứng...\") trùng họ R052/058 nhưng giữ ngôi xưng \"em\". Tạo cặp đối chứng 1–1 cực rõ với R051 (STT 5, cùng cú pháp câu hỏi thiếu \"Bảng 2\"/\"XTTN\", cùng bị ngắt trang p.4→p.5 mất tiêu đề Bảng 2 và cụm \"xét tuyển thẳng\"/\"KHKT\"): trên KHXH&HV (R051) model phủ định sai trực diện, còn trên Kỹ thuật cơ khí (R069) lại lùi về từ chối sai (nghi thiên kiến nền về ngành cốt lõi HUST). Hoàn thiện bộ 3 kiểu gãy trên cùng Bảng 2 (R007: sai STT; R051/STT 5: phủ định sai/cụt \"Không\"; R069: từ chối sai)."
+      },
+      "R070": {
+        "decision": "reject",
+        "note": "Đánh tráo điều kiện / sai khoản quy chế (wrong-clause / wrong-track condition substitution) trên câu condition/entailed: chỉ lặp cụm \"Công dân Việt Nam\", bỏ sót sạch 3 ý lõi của điều kiện chung ĐTTX trên HUST-2026-QC p.14 (đang làm việc trong các lĩnh vực KT-XH; đủ sức khoẻ; không bị tạm giữ/tạm giam/truy cứu TNHS). Thay bằng 2 vế ghép gượng bằng dấu \";\" (\"đã tốt nghiệp THPT, đạt ngưỡng điểm nhận hồ sơ ĐKXT...; đã tốt nghiệp cao đẳng hoặc đại học\"), nghe như ghép nhầm điều kiện hệ chính quy/văn bằng 2/điều kiện văn bằng riêng — gợi ý mạnh lỗi trích câu chữ thật nhưng sai mục (cùng tài liệu HUST-2026-QC với R062). Đoạn trích p.14 thiếu hẳn nhãn \"ĐTTX\"/\"đào tạo thường xuyên\"/\"điều kiện chung\" (lặp họ rủi ro viết tắt KKHT/XTTN/VLVH/DGTD). Điểm mù: dễ lọt numbers_grounded() và faithfulness judge nếu chunk sai mục nằm trong top-5."
+      },
+      "R071": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R072": {
+        "decision": "reject",
+        "note": "Đảo cực khẳng định / bỏ sót điều kiện loại trừ (exceptive negation failure) trên câu negation/contradicted: khẳng định \"...có thể đăng ký xét tuyển thẳng vào chương trình IT1\" (thậm chí bỏ luôn ràng buộc lĩnh vực \"Rô bốt và máy thông minh\"), trái ngược HUST-2026-XTTN p.4 (trang in 3, Bảng 2): lĩnh vực này áp dụng \"Gồm tất cả chương trình, trừ các chương trình sau: IT1, IT2, IT-E6, IT-E7, IT-E10, IT-E15, IT-EP, FL1, FL2, FL3, FL4\". Nghi BM25 chỉ bắt được đoạn điều kiện chung ViSEF (giải Ba+) mà trượt mất hàng tương ứng trên Bảng 2 do bảng 2 cột bị tách rời và thiếu từ khóa \"ViSEF\"/\"xét tuyển thẳng\" trong từng ô; hoặc LLM mắc bẫy bề mặt \"Gồm tất cả chương trình ... IT1\" nên bỏ qua chữ \"trừ\". Điểm mù ROUGE/F1 (trùng nhiều cụm từ với gold dù ngược nghĩa)."
+      },
+      "R073": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R074": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R075": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R076": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R077": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R078": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R079": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R080": {
+        "decision": "ok",
+        "note": "Đúng về cực phủ định Yes/No (\"Không\" khớp câu hỏi đóng \"...là 125, đúng không ạ?\" theo HUST-2026-TTTS p.29, dòng ED2: XTTN 120 123 57.22/100 | 115 119 71.05/110; gold: 123), lược vế đính chính phụ — nhất quán rubric với R049/R063. CẢNH BÁO NGHI TRÚNG ĂN MAY LẦN THỨ 4: chuỗi cụt 1 từ \"Không\" nay đã phủ cả 3 PDF (2026 XTTN: Bảng 2 STT 5, R049; 2025 TTTS: R063; 2026 TTTS: R080), đối lập các ca đối chứng viết đủ câu (R075 cùng p.10 với R049, R059 cùng TTTS 2025) → gần như chắc chắn lỗi hệ thống ở tầng sinh/parse (cắt sau \"Không\" của \"Không, ...\"/\"Không rõ...\"/\"Không có...\" hoặc 1 nhánh model xuất cực ngắn). Rất nguy hiểm trên dòng bảng trải phẳng mất header cột/năm (dễ che lỗi lệch cột 120/123/119 hoặc từ chối sai). Lưu ý bonus trên dòng p.29: kiểm tra \"71.05/110\" (nghi lỗi in PDF gốc hoặc lỗi OCR thay vì /100) và kiểm chung thứ tự cột năm 2025/2024 + URL /2023_06/."
+      },
+      "R081": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R082": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R083": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R084": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R085": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R086": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R087": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R088": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R089": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R090": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R091": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R092": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R093": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R094": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R095": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R096": {
+        "decision": "reject",
+        "note": ""
+      },
+      "R097": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R098": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R099": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R100": {
+        "decision": "ok",
+        "note": ""
+      },
+      "R101": {
+        "decision": "ok",
+        "note": "Đúng về cực phủ định Yes/No (\"Không\" khớp câu hỏi đóng \"...là 75, đúng không ạ?\" theo HUST-2026-TTTS p.30, dòng EM1: XTTN 85 87 59.11/100 | 50 52 75.35/110; gold: 85), lược vế đính chính phụ — nhất quán rubric với R049/R063/R080/R086. CẢNH BÁO NGHI TRÚNG ĂN MAY LẦN THỨ 6 (ca bảng chỉ tiêu thứ 3 liên tiếp sau R080, R086; 5/6 ca nằm trên contradicted → nguy cơ thổi phồng metric negation): chuỗi cụt 1 từ \"Không\" rất dễ che lỗi lệch cột/năm (50 hoặc 87 thay vì 85) hoặc từ chối sai (\"Không rõ/Không có thông tin...\" do dòng phẳng đặt \"XTTN\" ngay trước \"85 87\" dễ hiểu nhầm thành chỉ tiêu riêng XTTN). Gần trùng R009 (EM1, số bẫy 80 vs 75) — đánh dấu làm cặp kiểm ổn định và tránh đếm lặp theo chương trình. Lưu ý rủi ro nhiễu từ EM1 ở HUST-2026-XTTN (p.3, p.5) và xác nhận lần thứ 3 rằng thang \"/110\" (75.35/110) là thang thật năm 2024. Cần kiểm trực tiếp header PDF p.30 (ô gộp tổng chỉ tiêu hay chỉ tiêu XTTN, thứ tự cột 2025/2024) và URL /2023_06/."
+      },
+      "R102": {
+        "decision": "ok",
+        "note": ""
+      }
+    }
+  }
+}

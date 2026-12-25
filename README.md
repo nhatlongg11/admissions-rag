@@ -41,7 +41,7 @@ Against qwen2.5:7b, v3 fixes 3 strict answers and breaks none. **This gain is no
 
 This set is deliberately constructed (55 table, 15 negation, 30 insufficient; one 2027 question), not a random sample. The counts are descriptive and no significance test was performed.
 
-**Scoring of the new run:** answers identical to the old run kept their old label, and most of those labels come from AI. The author scored the other 82 answer cards without system names. Five cards that only said "Không" ("No") were changed from correct to partial after unblinding, to follow the written rubric; without that change v4 is 31 / 50 / 41 and 3B on held-out v3 is 66. The author is not an independent scorer. The rerun outputs and labels are not yet in this repository.
+**Scoring of the new run:** answers identical to the old run kept their old label, and most of those labels come from AI. The author scored the other 82 answer cards without system names. Five cards that only said "Không" ("No") were changed from correct to partial after unblinding, to follow the written rubric; without that change v4 is 31 / 50 / 41 and 3B on held-out v3 is 66. The author is not an independent scorer. The outputs, labels and scripts are in [`paper/`](paper/), with a short [technical report](paper/REPORT.md) ([PDF](paper/REPORT.pdf)). The report text was written by an AI assistant and was not fully reviewed by the author.
 
 ### Retrieval (development set, 99 questions with evidence)
 
@@ -102,6 +102,7 @@ Verifier v2 also needs `requirements-nli.txt`.
 | `tools/` | Command-line scripts |
 | `eval/` | Question sets, reviews, predictions and results |
 | `docs/` | Specifications and reports |
+| `paper/` | Technical report, claims with commands, rerun outputs and analysis scripts |
 | `tests/` | Unit tests |
 
 ## Data and use

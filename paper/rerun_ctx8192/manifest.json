@@ -1,0 +1,45 @@
+{
+  "started_at": "2026-12-25T10:30:03+07:00",
+  "ollama_version": "0.40.25",
+  "digests": {
+    "qwen2.5:3b": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "qwen2.5:7b": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+  },
+  "ollama_ps": {
+    "3b": [
+      {
+        "name": "qwen2.5:3b",
+        "size": 2314563747,
+        "size_vram": 2314563747,
+        "context_length": 8192
+      }
+    ],
+    "7b": [
+      {
+        "name": "qwen2.5:7b",
+        "size": 5401592461,
+        "size_vram": 2243061349,
+        "context_length": 8192
+      }
+    ]
+  },
+  "longest_prompt": 5219,
+  "sha256": {
+    "chunks": "058656b5456aeaa92c558de73afdcf6abdd3e90c548e68fcaa5f81d319864033",
+    "questions_v3": "1ee6580b8135d7b04a5763574bcdd5c2a0c69364903cab54aa43d4cf8a9f6b52",
+    "questions_v4": "9776ca2021433824cf50c7bb58ef2a33c31c1eceb4cef7c6a996e1ea0b2a5f63",
+    "answer.py": "3b23b5f2e1d0312b6e1150f6d998aeb2bc512d7377c4a8eb4cf3e6e8c248c61a",
+    "this_script": "511afe9b3a01068f6580fccf3c4bb9f6a2e4b718767e2745e7bc704d64b90704"
+  },
+  "git_commit": "0083e5edbea7df2e385813490dd9a5eb79c38dd9",
+  "options": {
+    "num_ctx": 8192,
+    "num_predict": 256,
+    "temperature": 0,
+    "seed": null,
+    "timeout_s": 600,
+    "max_retries": 1
+  },
+  "completed_at": "2026-12-25T12:16:34+07:00",
+  "infrastructure_errors": []
+}

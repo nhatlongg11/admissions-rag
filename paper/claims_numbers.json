@@ -1,0 +1,111 @@
+{
+  "v3_strict": {
+    "3b": 59,
+    "7b": 76,
+    "v3": 80
+  },
+  "v3_fixed": [
+    "H040",
+    "H063",
+    "H090",
+    "H093"
+  ],
+  "v3_broken": [],
+  "v3_mcnemar_p": 0.125,
+  "v3_gold_labels": {
+    "entailed": 87,
+    "contradicted": 13
+  },
+  "v3_rerun_differs": [],
+  "v4_types": {
+    "insufficient": 30,
+    "negation": 15,
+    "table": 55
+  },
+  "v4_unique_cards": 198,
+  "v4_human_cards": 88,
+  "v4_human_cards_corrected": [
+    "R005",
+    "R009",
+    "R010"
+  ],
+  "v4_strict_ai_only": {
+    "3b": 18,
+    "7b": 39,
+    "v3": 28
+  },
+  "v4_unanswerable_strict_ai_only": {
+    "3b": 5,
+    "7b": 24,
+    "v3": 10
+  },
+  "v4_other_strict_ai_only": {
+    "3b": 13,
+    "7b": 15,
+    "v3": 18
+  },
+  "v4_strict_human_uncorrected": {
+    "3b": 19,
+    "7b": 41,
+    "v3": 30
+  },
+  "v4_unanswerable_strict_human_uncorrected": {
+    "3b": 5,
+    "7b": 25,
+    "v3": 10
+  },
+  "v4_other_strict_human_uncorrected": {
+    "3b": 14,
+    "7b": 16,
+    "v3": 20
+  },
+  "v4_strict": {
+    "3b": 18,
+    "7b": 40,
+    "v3": 28
+  },
+  "v4_unanswerable_strict": {
+    "3b": 5,
+    "7b": 25,
+    "v3": 10
+  },
+  "v4_other_strict": {
+    "3b": 13,
+    "7b": 15,
+    "v3": 18
+  },
+  "v4_fixed": [
+    "W046",
+    "W096",
+    "W098"
+  ],
+  "v4_broken": [
+    "W002",
+    "W006",
+    "W008",
+    "W009",
+    "W011",
+    "W012",
+    "W014",
+    "W016",
+    "W019",
+    "W021",
+    "W022",
+    "W024",
+    "W026",
+    "W029",
+    "W030"
+  ],
+  "v4_broken_by_group": {
+    "insufficient": 15
+  },
+  "v4_broken_by_trigger": {
+    "false_abstention_rescue": 15
+  },
+  "v4_broken_7b_verdict": {
+    "insufficient": 15
+  },
+  "v4_rerun_differs": [],
+  "stored_field_problems": [],
+  "mismatch_with_claude_md": {}
+}

@@ -1,0 +1,1469 @@
+{
+  "summary": {
+    "config": {
+      "top_k": 5,
+      "year_filter": true,
+      "retriever": "bm25"
+    },
+    "n_questions": 70,
+    "skipped_without_evidence": [
+      "W001",
+      "W002",
+      "W003",
+      "W004",
+      "W005",
+      "W006",
+      "W007",
+      "W008",
+      "W009",
+      "W010",
+      "W011",
+      "W012",
+      "W013",
+      "W014",
+      "W015",
+      "W016",
+      "W017",
+      "W018",
+      "W019",
+      "W020",
+      "W021",
+      "W022",
+      "W023",
+      "W024",
+      "W025",
+      "W026",
+      "W027",
+      "W028",
+      "W029",
+      "W030"
+    ],
+    "page_hit@k": 0.8857142857142857,
+    "quote_hit@k": 0.8714285714285714,
+    "quote_mrr": 0.6573809523809524,
+    "by_question_type": {
+      "negation": {
+        "n": 15,
+        "page_hits": 13,
+        "quote_hits": 13
+      },
+      "table": {
+        "n": 55,
+        "page_hits": 49,
+        "quote_hits": 48
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "W001",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W002",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W003",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W004",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W005",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W006",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W007",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W008",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W009",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W010",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W011",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W012",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W013",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W014",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W015",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W016",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W017",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W018",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W019",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W020",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W021",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W022",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W023",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W024",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W025",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W026",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W027",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W028",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W029",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W030",
+      "skipped": true,
+      "reason": "no gold evidence"
+    },
+    {
+      "id": "W031",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình Tài năng Cơ điện tử thuộc nhóm các chương trình tài năng có mức học phí trung bình 30 triệu đồng/năm đúng không?",
+      "question_type": "negation",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 3,
+      "quote_rank": 3,
+      "page_hits": [
+        3
+      ],
+      "quote_hits": [
+        3
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W032",
+      "question": "Em được biết chương trình Hệ thống nhúng thông minh và IoT (ELITECH) năm 2025 của Đại học Bách khoa Hà Nội được giảng dạy bằng tiếng Đức, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W033",
+      "question": "Em được biết chương trình BF-E19 – Kỹ thuật sinh học (CT tiên tiến) năm 2025 tại Đại học Bách khoa Hà Nội có 80 chỉ tiêu tuyển sinh, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 3,
+      "quote_rank": 3,
+      "page_hits": [
+        3
+      ],
+      "quote_hits": [
+        3
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W034",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chương trình EME13 - Phân tích kinh doanh (CT tiên tiến) có chỉ tiêu tuyển sinh là 120 đúng không?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W035",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, mã ngành chuẩn của chương trình EM5 (Tài chính - Ngân hàng) là 7340101 đúng không?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W036",
+      "question": "Em được biết theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chương trình BF2 (Kỹ thuật Thực phẩm) có 300 chỉ tiêu tuyển sinh năm 2025, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W037",
+      "question": "Em được biết theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình EE2 – Kỹ thuật Điều khiển - Tự động hoá có 400 chỉ tiêu tuyển sinh, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 5,
+      "quote_rank": 5,
+      "page_hits": [
+        5
+      ],
+      "quote_hits": [
+        5
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W038",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, năm 2024 chương trình BF-E12 (Kỹ thuật Thực phẩm, CT tiên tiến) có 20 chỉ tiêu theo phương thức xét tuyển tài năng đúng không?",
+      "question_type": "negation",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W039",
+      "question": "Em được biết theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, năm 2023 chương trình CH1 (Kỹ thuật Hoá học) có 25 sinh viên nhập học theo phương thức xét tuyển tài năng, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W040",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, năm 2023 chương trình BF2 (Kỹ thuật Thực phẩm) có 150 chỉ tiêu theo phương thức Đánh giá tư duy đúng không?",
+      "question_type": "negation",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W041",
+      "question": "Em được biết chương trình MS1 (Kỹ thuật Vật liệu) năm 2026 tại Đại học Bách khoa Hà Nội có 250 chỉ tiêu tuyển sinh, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 4,
+      "quote_rank": 4,
+      "page_hits": [
+        4
+      ],
+      "quote_hits": [
+        4
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W042",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chương trình MS2 (Kỹ thuật Vi điện tử và Công nghệ nano) có 190 chỉ tiêu tuyển sinh đúng không?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W043",
+      "question": "Em nghe nói theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, số nhập học năm 2025 của chương trình ED2 (Công nghệ giáo dục) là 125, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W044",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, số nhập học năm 2025 của chương trình EEEP (Tin học Công nghiệp và Tự động hóa, Chương trình Việt - Pháp PFIEV) là 48 đúng không?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W045",
+      "question": "Em được biết theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chỉ tiêu tuyển sinh năm 2025 của chương trình EM1 (Quản lý năng lượng) là 75, đúng không ạ?",
+      "question_type": "negation",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W046",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình Hệ thống nhúng thông minh và IoT thuộc nhóm chương trình có tăng cường ngoại ngữ có mức học phí trung bình là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W047",
+      "question": "Em muốn biết chương trình Cơ điện tử – hợp tác với ĐHCN Nagaoka (Nhật Bản) năm 2025 của Đại học Bách khoa Hà Nội có mức học phí trung bình bao nhiêu mỗi học kỳ ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W048",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình Kỹ thuật Ô tô thuộc Bảng 7 – Các chương trình ELITECH có mã xét tuyển nào?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W049",
+      "question": "Em muốn biết chương trình Tin học Công nghiệp và Tự động hóa thuộc nhóm Việt–Pháp PFIEV năm 2025 của Đại học Bách khoa Hà Nội được giảng dạy bằng ngôn ngữ nào ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W050",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình Kỹ thuật Cơ điện tử (Hệ thống Cơ điện tử thông minh và Rôbốt) thuộc nhóm chương trình đào tạo tài năng có ngôn ngữ giảng dạy là gì?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W051",
+      "question": "Em muốn biết chương trình Khoa học Máy tính – hợp tác với ĐH Troy (Hoa Kỳ) năm 2025 của Đại học Bách khoa Hà Nội có ngôn ngữ giảng dạy là gì ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W052",
+      "question": "Theo Bảng 1 Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chương trình EM5 (Tài chính - Ngân hàng) có chỉ tiêu tuyển sinh là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W053",
+      "question": "Em muốn biết nếu đề tài khoa học kỹ thuật (KHKT) của em thuộc lĩnh vực Khoa học xã hội và hành vi thì em được đăng ký xét tuyển thẳng vào bao nhiêu chương trình năm 2026 tại Đại học Bách khoa Hà Nội ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W054",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, điểm trúng tuyển năm 2025 của chương trình BF1 (Kỹ thuật Sinh học) theo phương thức xét tuyển tài năng (XTTN) là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W055",
+      "question": "Trong kỳ tuyển sinh năm 2026 của Đại học Bách khoa Hà Nội, em muốn biết chỉ tiêu năm 2025 của hình thức vừa làm vừa học liên thông (đối tượng tốt nghiệp từ cao đẳng trở lên) ngành Kỹ thuật Điện (mã EE1.P-LT; EE1.P-B2) là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W056",
+      "question": "Theo Bảng 4 của Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, chứng chỉ IELTS hoặc tương đương mức 6.0 được tính bao nhiêu điểm thưởng theo thang điểm 100?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W057",
+      "question": "Em muốn biết với chứng chỉ A-Level, điểm xét tuyển tài năng theo thang 100 năm 2026 của Đại học Bách khoa Hà Nội được tính bằng công thức nào ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W058",
+      "question": "Theo Bảng 6 Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, thành tích Giải Nhì quốc gia tại kỳ thi học sinh giỏi (HSG) được tính bao nhiêu điểm thành tích?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W059",
+      "question": "Em muốn biết thành tích tham gia vòng thi năm tại cuộc thi Đường lên đỉnh Olympia được tính bao nhiêu điểm thưởng trong xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W060",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, số nhập học năm 2023 của chương trình Kỹ thuật Y sinh (mã ETE5.P-LT; ETE5.P-B2) theo hình thức VLVH liên thông (đối tượng tốt nghiệp từ cao đẳng trở lên) là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W061",
+      "question": "Em muốn biết chương trình Tin học Công nghiệp và Tự động hóa (PFIEV) năm 2025 của Đại học Bách khoa Hà Nội có mức học phí trung bình là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W062",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình Cơ điện tử - hợp tác với ĐH Leibniz Hannover (CHLB Đức) có mức học phí trung bình là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W063",
+      "question": "Em muốn biết chương trình Cơ khí Chế tạo máy – hợp tác với trường ĐH Griffith (Australia) năm 2025 của Đại học Bách khoa Hà Nội có mức học phí trung bình là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W064",
+      "question": "Theo Bảng 7 Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình Kỹ thuật Cơ điện tử thuộc nhóm ELITECH có mã xét tuyển nào?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 3,
+      "quote_rank": 3,
+      "page_hits": [
+        3
+      ],
+      "quote_hits": [
+        3
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W065",
+      "question": "Em muốn biết chương trình Kỹ thuật Thực phẩm thuộc nhóm ELITECH năm 2025 của Đại học Bách khoa Hà Nội có mã xét tuyển nào ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W066",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình CH1 Kỹ thuật Hoá học có chỉ tiêu tuyển sinh là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W067",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình CH2 Hoá học có chỉ tiêu tuyển sinh là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 3,
+      "quote_rank": 3,
+      "page_hits": [
+        3
+      ],
+      "quote_hits": [
+        3
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W068",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chương trình EE1 Kỹ thuật Điện có chỉ tiêu tuyển sinh là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W069",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, điểm trúng tuyển năm 2023 của chương trình BF1 (Kỹ thuật Sinh học) theo phương thức xét tuyển tài năng là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W070",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, điểm trúng tuyển năm 2023 của chương trình BF2 (Kỹ thuật Thực phẩm) theo phương thức xét tuyển tài năng là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W071",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2025, chỉ tiêu năm 2023 của chương trình CH1 (Kỹ thuật Hoá học) theo phương thức Đánh giá tư duy của Đại học Bách khoa Hà Nội là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 3,
+      "quote_rank": 3,
+      "page_hits": [
+        3
+      ],
+      "quote_hits": [
+        3
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W072",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, số nhập học năm 2023 của chương trình EE2.P (Kỹ thuật Điều khiển và Tự động hóa) theo hình thức VLVH đối với đối tượng tốt nghiệp THPT là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W073",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2025, số nhập học năm 2023 của chương trình EM3.P (Quản trị kinh doanh) theo hình thức VLVH đối với đối tượng tốt nghiệp THPT tại Đại học Bách khoa Hà Nội là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W074",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, số nhập học năm 2023 của chương trình EM4.P (Kế toán) theo hình thức VLVH đối với đối tượng tốt nghiệp THPT là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W075",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2025, số nhập học năm 2023 của chương trình Kỹ thuật Điện (mã EE1.P-LT; EE1.P-B2) theo hình thức VLVH liên thông (đối tượng tốt nghiệp từ cao đẳng trở lên) tại Đại học Bách khoa Hà Nội là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W076",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, chỉ tiêu năm 2023 của chương trình Kỹ thuật Điều khiển và Tự động hóa (mã EE2.P-LT; EE2.P-B2) theo hình thức VLVH liên thông (đối tượng tốt nghiệp từ cao đẳng trở lên) là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W077",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2025, số nhập học năm 2023 của chương trình Ngôn ngữ Anh (mã FL1.B2CQ) theo hình thức liên thông đại học – đại học chính quy tại Đại học Bách khoa Hà Nội là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W078",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2025 của Đại học Bách khoa Hà Nội, số nhập học năm 2023 của chương trình Công nghệ thông tin (mã IT1.B2CQ) theo hình thức liên thông đại học – đại học chính quy là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2025,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W079",
+      "question": "Em muốn biết chương trình ET1 Kỹ thuật Điện tử - Viễn thông năm 2026 của Đại học Bách khoa Hà Nội có chỉ tiêu tuyển sinh là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W080",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chương trình FL1 Tiếng Anh KHKT và Công nghệ có chỉ tiêu tuyển sinh là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W081",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, điểm trúng tuyển năm 2025 của chương trình BFE12 (Kỹ thuật Thực phẩm, CT tiên tiến) theo phương thức Đánh giá tư duy là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W082",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, điểm trúng tuyển năm 2025 của chương trình CH1 (Kỹ thuật Hoá học) theo phương thức Đánh giá tư duy là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W083",
+      "question": "Em muốn biết theo Thông tin tuyển sinh đại học năm 2026, chỉ tiêu năm 2025 của chương trình Kỹ thuật Vật liệu (mã MS1.P-LT; MS1.P-B2) theo hình thức VLVH liên thông (đối tượng tốt nghiệp từ cao đẳng trở lên) tại Đại học Bách khoa Hà Nội là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W084",
+      "question": "Theo Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chỉ tiêu năm 2025 của chương trình Công nghệ thông tin (mã IT1.P-B2) theo hình thức VLVH liên thông (đối tượng tốt nghiệp từ cao đẳng trở lên) là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W085",
+      "question": "Em có chứng chỉ IELTS 5.5. Nếu tính điểm thưởng theo thang điểm SAT 1600 trong xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội thì em được bao nhiêu điểm ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W086",
+      "question": "Theo Bảng 4 Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, chứng chỉ IELTS 6.0 được tính bao nhiêu điểm thưởng theo thang điểm ACT 36?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W087",
+      "question": "Em muốn biết với chứng chỉ AP, điểm xét tuyển tài năng theo thang 100 năm 2026 của Đại học Bách khoa Hà Nội được tính bằng công thức nào ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": null,
+      "quote_rank": null,
+      "page_hits": [
+        null
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": false,
+      "quote_hit@k": false,
+      "skipped": false
+    },
+    {
+      "id": "W088",
+      "question": "Theo Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, với chứng chỉ IB, điểm XTTN theo thang 100 được tính bằng công thức nào?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 5,
+      "quote_rank": 5,
+      "page_hits": [
+        5
+      ],
+      "quote_hits": [
+        5
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W089",
+      "question": "Em muốn biết thành tích Giải Nhất quốc gia trở lên tại kỳ thi học sinh giỏi (HSG) được tính bao nhiêu điểm thành tích trong xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W090",
+      "question": "Theo Bảng 6 Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, thành tích Giải Ba quốc gia tại kỳ thi HSG được tính bao nhiêu điểm thành tích?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W091",
+      "question": "Em muốn biết thành tích Giải Nhất quốc gia trở lên tại kỳ thi HSG được tính bao nhiêu điểm thưởng trong xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W092",
+      "question": "Theo Bảng 7 Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, thành tích Giải Ba quốc gia tại kỳ thi HSG được tính bao nhiêu điểm thưởng?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W093",
+      "question": "Em muốn biết nếu đề tài khoa học kỹ thuật (KHKT) của em thuộc lĩnh vực Kỹ thuật cơ khí thì em được đăng ký xét tuyển thẳng vào bao nhiêu chương trình năm 2026 tại Đại học Bách khoa Hà Nội ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W094",
+      "question": "Theo Bảng 1 Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, thí sinh đạt giải môn Vật lý trong kỳ thi HSG quốc gia được đăng ký xét tuyển thẳng vào bao nhiêu chương trình?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 4,
+      "quote_rank": 5,
+      "page_hits": [
+        4
+      ],
+      "quote_hits": [
+        5
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W095",
+      "question": "Em muốn biết điểm C theo hệ chữ được quy đổi thành bao nhiêu theo thang điểm 10 khi xét tuyển tài năng năm 2026 tại Đại học Bách khoa Hà Nội ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W096",
+      "question": "Theo Bảng 4 Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chương trình Cơ khí hàng không thuộc nhóm chương trình PFIEV có mức học phí trung bình là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 2,
+      "quote_rank": 2,
+      "page_hits": [
+        2
+      ],
+      "quote_hits": [
+        2
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W097",
+      "question": "Em muốn biết chương trình Hệ thống nhúng thông minh và IoT thuộc nhóm chương trình có tăng cường ngoại ngữ năm 2026 của Đại học Bách khoa Hà Nội có mức học phí trung bình là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W098",
+      "question": "Theo Bảng 4 Thông tin tuyển sinh đại học năm 2026 của Đại học Bách khoa Hà Nội, chương trình Logistics và Quản lý chuỗi cung ứng thuộc nhóm ELITECH giảng dạy bằng tiếng Anh có mức học phí trung bình là bao nhiêu?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W099",
+      "question": "Em muốn biết học phí trung bình của chương trình Tiếng Anh chuyên nghiệp quốc tế (FL2) tại Đại học Bách khoa Hà Nội năm 2026 là bao nhiêu ạ?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": 1,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        1
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": true,
+      "skipped": false
+    },
+    {
+      "id": "W100",
+      "question": "Theo Bảng 2 Quy định về xét tuyển tài năng năm 2026 của Đại học Bách khoa Hà Nội, thí sinh có đề tài khoa học kỹ thuật (KHKT) thuộc lĩnh vực Khoa học động vật được đăng ký xét tuyển thẳng vào bao nhiêu chương trình?",
+      "question_type": "table",
+      "admission_year": 2026,
+      "top_k": 5,
+      "page_rank": 1,
+      "quote_rank": null,
+      "page_hits": [
+        1
+      ],
+      "quote_hits": [
+        null
+      ],
+      "page_hit@k": true,
+      "quote_hit@k": false,
+      "skipped": false
+    }
+  ]
+}

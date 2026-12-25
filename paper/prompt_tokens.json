@@ -1,0 +1,5943 @@
+{
+ "v3": {
+  "tokens_min_median_max": [
+   3038,
+   3422,
+   5185
+  ],
+  "over_3840": 16,
+  "cut": 8,
+  "cut_ids": [
+   "H003",
+   "H005",
+   "H006",
+   "H007",
+   "H014",
+   "H040",
+   "H044",
+   "H078"
+  ],
+  "near_limit_ids": [
+   "H012",
+   "H015",
+   "H046",
+   "H048",
+   "H055",
+   "H056",
+   "H079",
+   "H089"
+  ],
+  "shift_ids": null,
+  "cut_by_type": {
+   "condition": 0,
+   "lookup": 1,
+   "negation": 2,
+   "numeric": 3,
+   "version": 2
+  },
+  "cut_question_lost": 8,
+  "cut_rules_lost": 8,
+  "cut_quote_retrieved": 7,
+  "cut_quote_lost_ids": [
+   "H003",
+   "H005",
+   "H006",
+   "H007",
+   "H014",
+   "H078"
+  ],
+  "quote_seen_by_type": {
+   "condition": [
+    25,
+    25,
+    25
+   ],
+   "lookup": [
+    23,
+    24,
+    27
+   ],
+   "negation": [
+    11,
+    11,
+    13
+   ],
+   "numeric": [
+    21,
+    24,
+    25
+   ],
+   "version": [
+    8,
+    10,
+    10
+   ]
+  },
+  "strict_cut": {
+   "3b": {
+    "n": 8,
+    "strict": 0
+   },
+   "7b": {
+    "n": 8,
+    "strict": 0
+   },
+   "v3": {
+    "n": 8,
+    "strict": 1
+   }
+  },
+  "strict_whole": {
+   "3b": {
+    "n": 92,
+    "strict": 59
+   },
+   "7b": {
+    "n": 92,
+    "strict": 76
+   },
+   "v3": {
+    "n": 92,
+    "strict": 79
+   }
+  },
+  "strict_by_type_cut": {
+   "3b": {
+    "condition": {
+     "n": 0,
+     "strict": 0
+    },
+    "lookup": {
+     "n": 1,
+     "strict": 0
+    },
+    "negation": {
+     "n": 2,
+     "strict": 0
+    },
+    "numeric": {
+     "n": 3,
+     "strict": 0
+    },
+    "version": {
+     "n": 2,
+     "strict": 0
+    }
+   },
+   "7b": {
+    "condition": {
+     "n": 0,
+     "strict": 0
+    },
+    "lookup": {
+     "n": 1,
+     "strict": 0
+    },
+    "negation": {
+     "n": 2,
+     "strict": 0
+    },
+    "numeric": {
+     "n": 3,
+     "strict": 0
+    },
+    "version": {
+     "n": 2,
+     "strict": 0
+    }
+   },
+   "v3": {
+    "condition": {
+     "n": 0,
+     "strict": 0
+    },
+    "lookup": {
+     "n": 1,
+     "strict": 0
+    },
+    "negation": {
+     "n": 2,
+     "strict": 1
+    },
+    "numeric": {
+     "n": 3,
+     "strict": 0
+    },
+    "version": {
+     "n": 2,
+     "strict": 0
+    }
+   }
+  },
+  "strict_by_type_whole": {
+   "3b": {
+    "condition": {
+     "n": 25,
+     "strict": 15
+    },
+    "lookup": {
+     "n": 26,
+     "strict": 18
+    },
+    "negation": {
+     "n": 11,
+     "strict": 3
+    },
+    "numeric": {
+     "n": 22,
+     "strict": 17
+    },
+    "version": {
+     "n": 8,
+     "strict": 6
+    }
+   },
+   "7b": {
+    "condition": {
+     "n": 25,
+     "strict": 22
+    },
+    "lookup": {
+     "n": 26,
+     "strict": 19
+    },
+    "negation": {
+     "n": 11,
+     "strict": 9
+    },
+    "numeric": {
+     "n": 22,
+     "strict": 18
+    },
+    "version": {
+     "n": 8,
+     "strict": 8
+    }
+   },
+   "v3": {
+    "condition": {
+     "n": 25,
+     "strict": 22
+    },
+    "lookup": {
+     "n": 26,
+     "strict": 20
+    },
+    "negation": {
+     "n": 11,
+     "strict": 9
+    },
+    "numeric": {
+     "n": 22,
+     "strict": 20
+    },
+    "version": {
+     "n": 8,
+     "strict": 8
+    }
+   }
+  },
+  "verdicts_cut": {
+   "3b": {
+    "entailed": 6,
+    "None": 2
+   },
+   "7b": {
+    "entailed": 8
+   },
+   "v3": {
+    "entailed": 7,
+    "contradicted": 1
+   }
+  },
+  "abstain_wrong": {
+   "3b": {
+    "cut": 0,
+    "whole": 5
+   },
+   "7b": {
+    "cut": 0,
+    "whole": 8
+   },
+   "v3": {
+    "cut": 0,
+    "whole": 1
+   }
+  },
+  "abstain_wrong_quote_seen": {
+   "3b": 5,
+   "7b": 6,
+   "v3": 0
+  },
+  "v3_fixed_broken_cut": [
+   [
+    "H040"
+   ],
+   []
+  ],
+  "rows": {
+   "H001": {
+    "type": "version",
+    "tokens": 3083,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H002": {
+    "type": "lookup",
+    "tokens": 3540,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H003": {
+    "type": "lookup",
+    "tokens": 4367,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H004": {
+    "type": "numeric",
+    "tokens": 3638,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H005": {
+    "type": "numeric",
+    "tokens": 5185,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H006": {
+    "type": "numeric",
+    "tokens": 4171,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H007": {
+    "type": "numeric",
+    "tokens": 4305,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H008": {
+    "type": "lookup",
+    "tokens": 3164,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H009": {
+    "type": "condition",
+    "tokens": 3597,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H010": {
+    "type": "version",
+    "tokens": 3793,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H011": {
+    "type": "condition",
+    "tokens": 3682,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H012": {
+    "type": "condition",
+    "tokens": 3893,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H013": {
+    "type": "version",
+    "tokens": 3409,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H014": {
+    "type": "version",
+    "tokens": 4173,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "3b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H015": {
+    "type": "condition",
+    "tokens": 3853,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H016": {
+    "type": "condition",
+    "tokens": 3389,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H017": {
+    "type": "lookup",
+    "tokens": 3640,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H018": {
+    "type": "condition",
+    "tokens": 3599,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H019": {
+    "type": "lookup",
+    "tokens": 3571,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H020": {
+    "type": "lookup",
+    "tokens": 3308,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H021": {
+    "type": "negation",
+    "tokens": 3574,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H022": {
+    "type": "condition",
+    "tokens": 3583,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H023": {
+    "type": "lookup",
+    "tokens": 3248,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    }
+   },
+   "H024": {
+    "type": "negation",
+    "tokens": 3065,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H025": {
+    "type": "condition",
+    "tokens": 3530,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H026": {
+    "type": "condition",
+    "tokens": 3525,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H027": {
+    "type": "negation",
+    "tokens": 3261,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H028": {
+    "type": "condition",
+    "tokens": 3424,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H029": {
+    "type": "lookup",
+    "tokens": 3463,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H030": {
+    "type": "lookup",
+    "tokens": 3481,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H031": {
+    "type": "numeric",
+    "tokens": 3310,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H032": {
+    "type": "version",
+    "tokens": 3150,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H033": {
+    "type": "version",
+    "tokens": 3108,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H034": {
+    "type": "lookup",
+    "tokens": 3422,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H035": {
+    "type": "numeric",
+    "tokens": 3122,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H036": {
+    "type": "numeric",
+    "tokens": 3819,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H037": {
+    "type": "condition",
+    "tokens": 3332,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H038": {
+    "type": "condition",
+    "tokens": 3460,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H039": {
+    "type": "condition",
+    "tokens": 3790,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H040": {
+    "type": "negation",
+    "tokens": 4135,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H041": {
+    "type": "negation",
+    "tokens": 3186,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H042": {
+    "type": "negation",
+    "tokens": 3302,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H043": {
+    "type": "condition",
+    "tokens": 3296,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H044": {
+    "type": "negation",
+    "tokens": 4193,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "3b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H045": {
+    "type": "lookup",
+    "tokens": 3193,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H046": {
+    "type": "lookup",
+    "tokens": 3921,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H047": {
+    "type": "numeric",
+    "tokens": 3108,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    }
+   },
+   "H048": {
+    "type": "numeric",
+    "tokens": 3978,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H049": {
+    "type": "lookup",
+    "tokens": 3091,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H050": {
+    "type": "lookup",
+    "tokens": 3263,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H051": {
+    "type": "numeric",
+    "tokens": 3063,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H052": {
+    "type": "lookup",
+    "tokens": 3525,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    }
+   },
+   "H053": {
+    "type": "negation",
+    "tokens": 3484,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H054": {
+    "type": "numeric",
+    "tokens": 3361,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H055": {
+    "type": "numeric",
+    "tokens": 3844,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H056": {
+    "type": "lookup",
+    "tokens": 3845,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H057": {
+    "type": "condition",
+    "tokens": 3397,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H058": {
+    "type": "numeric",
+    "tokens": 3347,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H059": {
+    "type": "negation",
+    "tokens": 3151,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H060": {
+    "type": "condition",
+    "tokens": 3204,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H061": {
+    "type": "numeric",
+    "tokens": 3061,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H062": {
+    "type": "numeric",
+    "tokens": 3038,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H063": {
+    "type": "numeric",
+    "tokens": 3276,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H064": {
+    "type": "numeric",
+    "tokens": 3564,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H065": {
+    "type": "numeric",
+    "tokens": 3450,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H066": {
+    "type": "version",
+    "tokens": 3196,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H067": {
+    "type": "lookup",
+    "tokens": 3294,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H068": {
+    "type": "negation",
+    "tokens": 3361,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H069": {
+    "type": "condition",
+    "tokens": 3422,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H070": {
+    "type": "condition",
+    "tokens": 3340,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H071": {
+    "type": "condition",
+    "tokens": 3530,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H072": {
+    "type": "lookup",
+    "tokens": 3178,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H073": {
+    "type": "lookup",
+    "tokens": 3218,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H074": {
+    "type": "version",
+    "tokens": 3796,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H075": {
+    "type": "condition",
+    "tokens": 3127,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H076": {
+    "type": "numeric",
+    "tokens": 3390,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H077": {
+    "type": "lookup",
+    "tokens": 3352,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H078": {
+    "type": "version",
+    "tokens": 4315,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H079": {
+    "type": "negation",
+    "tokens": 4034,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H080": {
+    "type": "lookup",
+    "tokens": 3302,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H081": {
+    "type": "lookup",
+    "tokens": 3288,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H082": {
+    "type": "version",
+    "tokens": 3376,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H083": {
+    "type": "lookup",
+    "tokens": 3285,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H084": {
+    "type": "numeric",
+    "tokens": 3148,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H085": {
+    "type": "condition",
+    "tokens": 3083,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H086": {
+    "type": "negation",
+    "tokens": 3342,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H087": {
+    "type": "numeric",
+    "tokens": 3240,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H088": {
+    "type": "numeric",
+    "tokens": 3106,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H089": {
+    "type": "lookup",
+    "tokens": 3877,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H090": {
+    "type": "numeric",
+    "tokens": 3716,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H091": {
+    "type": "numeric",
+    "tokens": 3772,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H092": {
+    "type": "condition",
+    "tokens": 3481,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H093": {
+    "type": "lookup",
+    "tokens": 3365,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H094": {
+    "type": "negation",
+    "tokens": 3650,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H095": {
+    "type": "condition",
+    "tokens": 3455,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H096": {
+    "type": "condition",
+    "tokens": 3466,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H097": {
+    "type": "numeric",
+    "tokens": 3577,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H098": {
+    "type": "lookup",
+    "tokens": 3768,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "H099": {
+    "type": "condition",
+    "tokens": 3295,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "H100": {
+    "type": "lookup",
+    "tokens": 3360,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    }
+   }
+  }
+ },
+ "v4": {
+  "tokens_min_median_max": [
+   2788,
+   3703,
+   5219
+  ],
+  "over_3840": 38,
+  "cut": 19,
+  "cut_ids": [
+   "W032",
+   "W033",
+   "W038",
+   "W041",
+   "W045",
+   "W049",
+   "W053",
+   "W056",
+   "W058",
+   "W059",
+   "W081",
+   "W089",
+   "W090",
+   "W091",
+   "W092",
+   "W093",
+   "W094",
+   "W099",
+   "W100"
+  ],
+  "near_limit_ids": [
+   "W007",
+   "W014",
+   "W034",
+   "W036",
+   "W040",
+   "W043",
+   "W047",
+   "W050",
+   "W051",
+   "W061",
+   "W062",
+   "W063",
+   "W065",
+   "W067",
+   "W069",
+   "W085",
+   "W086",
+   "W088",
+   "W098"
+  ],
+  "shift_ids": {
+   "3b": [
+    "W036",
+    "W043",
+    "W061",
+    "W088"
+   ],
+   "7b": [
+    "W036",
+    "W043",
+    "W061",
+    "W088"
+   ]
+  },
+  "cut_by_type": {
+   "insufficient": 0,
+   "negation": 5,
+   "table": 14
+  },
+  "cut_question_lost": 19,
+  "cut_rules_lost": 19,
+  "cut_quote_retrieved": 18,
+  "cut_quote_lost_ids": [
+   "W032",
+   "W033",
+   "W038",
+   "W045",
+   "W049",
+   "W056",
+   "W058",
+   "W089",
+   "W090",
+   "W091",
+   "W092",
+   "W093",
+   "W099"
+  ],
+  "quote_seen_by_type": {
+   "insufficient": [
+    0,
+    0,
+    30
+   ],
+   "negation": [
+    9,
+    13,
+    15
+   ],
+   "table": [
+    39,
+    48,
+    55
+   ]
+  },
+  "strict_cut": {
+   "3b": {
+    "n": 19,
+    "strict": 0
+   },
+   "7b": {
+    "n": 19,
+    "strict": 0
+   },
+   "v3": {
+    "n": 19,
+    "strict": 0
+   }
+  },
+  "strict_whole": {
+   "3b": {
+    "n": 81,
+    "strict": 18
+   },
+   "7b": {
+    "n": 81,
+    "strict": 40
+   },
+   "v3": {
+    "n": 81,
+    "strict": 28
+   }
+  },
+  "strict_by_type_cut": {
+   "3b": {
+    "insufficient": {
+     "n": 0,
+     "strict": 0
+    },
+    "negation": {
+     "n": 5,
+     "strict": 0
+    },
+    "table": {
+     "n": 14,
+     "strict": 0
+    }
+   },
+   "7b": {
+    "insufficient": {
+     "n": 0,
+     "strict": 0
+    },
+    "negation": {
+     "n": 5,
+     "strict": 0
+    },
+    "table": {
+     "n": 14,
+     "strict": 0
+    }
+   },
+   "v3": {
+    "insufficient": {
+     "n": 0,
+     "strict": 0
+    },
+    "negation": {
+     "n": 5,
+     "strict": 0
+    },
+    "table": {
+     "n": 14,
+     "strict": 0
+    }
+   }
+  },
+  "strict_by_type_whole": {
+   "3b": {
+    "insufficient": {
+     "n": 30,
+     "strict": 5
+    },
+    "negation": {
+     "n": 10,
+     "strict": 0
+    },
+    "table": {
+     "n": 41,
+     "strict": 13
+    }
+   },
+   "7b": {
+    "insufficient": {
+     "n": 30,
+     "strict": 25
+    },
+    "negation": {
+     "n": 10,
+     "strict": 1
+    },
+    "table": {
+     "n": 41,
+     "strict": 14
+    }
+   },
+   "v3": {
+    "insufficient": {
+     "n": 30,
+     "strict": 10
+    },
+    "negation": {
+     "n": 10,
+     "strict": 1
+    },
+    "table": {
+     "n": 41,
+     "strict": 17
+    }
+   }
+  },
+  "verdicts_cut": {
+   "3b": {
+    "entailed": 13,
+    "insufficient": 1,
+    "None": 5
+   },
+   "7b": {
+    "entailed": 18,
+    "None": 1
+   },
+   "v3": {
+    "entailed": 18,
+    "None": 1
+   }
+  },
+  "abstain_wrong": {
+   "3b": {
+    "cut": 1,
+    "whole": 13
+   },
+   "7b": {
+    "cut": 0,
+    "whole": 26
+   },
+   "v3": {
+    "cut": 0,
+    "whole": 10
+   }
+  },
+  "abstain_wrong_quote_seen": {
+   "3b": 11,
+   "7b": 21,
+   "v3": 8
+  },
+  "v3_fixed_broken_cut": [
+   [],
+   []
+  ],
+  "rows": {
+   "W001": {
+    "type": "insufficient",
+    "tokens": 3269,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W002": {
+    "type": "insufficient",
+    "tokens": 3346,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W003": {
+    "type": "insufficient",
+    "tokens": 3392,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W004": {
+    "type": "insufficient",
+    "tokens": 3159,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W005": {
+    "type": "insufficient",
+    "tokens": 3218,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W006": {
+    "type": "insufficient",
+    "tokens": 3711,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W007": {
+    "type": "insufficient",
+    "tokens": 3926,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W008": {
+    "type": "insufficient",
+    "tokens": 3148,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W009": {
+    "type": "insufficient",
+    "tokens": 3730,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W010": {
+    "type": "insufficient",
+    "tokens": 3106,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W011": {
+    "type": "insufficient",
+    "tokens": 3420,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W012": {
+    "type": "insufficient",
+    "tokens": 3467,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W013": {
+    "type": "insufficient",
+    "tokens": 3121,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W014": {
+    "type": "insufficient",
+    "tokens": 3971,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W015": {
+    "type": "insufficient",
+    "tokens": 3421,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W016": {
+    "type": "insufficient",
+    "tokens": 3215,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W017": {
+    "type": "insufficient",
+    "tokens": 3057,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W018": {
+    "type": "insufficient",
+    "tokens": 3265,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W019": {
+    "type": "insufficient",
+    "tokens": 3191,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W020": {
+    "type": "insufficient",
+    "tokens": 3585,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W021": {
+    "type": "insufficient",
+    "tokens": 3207,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W022": {
+    "type": "insufficient",
+    "tokens": 3254,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W023": {
+    "type": "insufficient",
+    "tokens": 3136,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W024": {
+    "type": "insufficient",
+    "tokens": 3081,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W025": {
+    "type": "insufficient",
+    "tokens": 3523,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W026": {
+    "type": "insufficient",
+    "tokens": 3660,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W027": {
+    "type": "insufficient",
+    "tokens": 3143,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W028": {
+    "type": "insufficient",
+    "tokens": 3772,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W029": {
+    "type": "insufficient",
+    "tokens": 3444,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W030": {
+    "type": "insufficient",
+    "tokens": 2904,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": null,
+    "quote_seen": null,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W031": {
+    "type": "negation",
+    "tokens": 3754,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W032": {
+    "type": "negation",
+    "tokens": 4112,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W033": {
+    "type": "negation",
+    "tokens": 4629,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W034": {
+    "type": "negation",
+    "tokens": 3953,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W035": {
+    "type": "negation",
+    "tokens": 3718,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W036": {
+    "type": "negation",
+    "tokens": 4039,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": true,
+    "shift_7b": true,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    }
+   },
+   "W037": {
+    "type": "negation",
+    "tokens": 2788,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W038": {
+    "type": "negation",
+    "tokens": 4397,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W039": {
+    "type": "negation",
+    "tokens": 3498,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "contradicted",
+     "label": "partial",
+     "strict": false
+    }
+   },
+   "W040": {
+    "type": "negation",
+    "tokens": 3985,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W041": {
+    "type": "negation",
+    "tokens": 4345,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W042": {
+    "type": "negation",
+    "tokens": 3794,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W043": {
+    "type": "negation",
+    "tokens": 4088,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": true,
+    "shift_7b": true,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W044": {
+    "type": "negation",
+    "tokens": 3703,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W045": {
+    "type": "negation",
+    "tokens": 4176,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W046": {
+    "type": "table",
+    "tokens": 3791,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W047": {
+    "type": "table",
+    "tokens": 3868,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W048": {
+    "type": "table",
+    "tokens": 3620,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W049": {
+    "type": "table",
+    "tokens": 4114,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W050": {
+    "type": "table",
+    "tokens": 4000,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W051": {
+    "type": "table",
+    "tokens": 3891,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W052": {
+    "type": "table",
+    "tokens": 3595,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W053": {
+    "type": "table",
+    "tokens": 4345,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W054": {
+    "type": "table",
+    "tokens": 3508,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W055": {
+    "type": "table",
+    "tokens": 3387,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W056": {
+    "type": "table",
+    "tokens": 4600,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W057": {
+    "type": "table",
+    "tokens": 3809,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W058": {
+    "type": "table",
+    "tokens": 5090,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W059": {
+    "type": "table",
+    "tokens": 4903,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W060": {
+    "type": "table",
+    "tokens": 3066,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W061": {
+    "type": "table",
+    "tokens": 4005,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": true,
+    "shift_7b": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W062": {
+    "type": "table",
+    "tokens": 3902,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W063": {
+    "type": "table",
+    "tokens": 3921,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W064": {
+    "type": "table",
+    "tokens": 3740,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W065": {
+    "type": "table",
+    "tokens": 3879,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W066": {
+    "type": "table",
+    "tokens": 3568,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W067": {
+    "type": "table",
+    "tokens": 3876,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W068": {
+    "type": "table",
+    "tokens": 2980,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W069": {
+    "type": "table",
+    "tokens": 3936,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "contradicted",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W070": {
+    "type": "table",
+    "tokens": 3814,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W071": {
+    "type": "table",
+    "tokens": 3597,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W072": {
+    "type": "table",
+    "tokens": 3684,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W073": {
+    "type": "table",
+    "tokens": 3183,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W074": {
+    "type": "table",
+    "tokens": 3281,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W075": {
+    "type": "table",
+    "tokens": 3019,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W076": {
+    "type": "table",
+    "tokens": 3255,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W077": {
+    "type": "table",
+    "tokens": 3538,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W078": {
+    "type": "table",
+    "tokens": 2998,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W079": {
+    "type": "table",
+    "tokens": 3650,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W080": {
+    "type": "table",
+    "tokens": 3455,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W081": {
+    "type": "table",
+    "tokens": 4484,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W082": {
+    "type": "table",
+    "tokens": 3247,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W083": {
+    "type": "table",
+    "tokens": 3388,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W084": {
+    "type": "table",
+    "tokens": 3217,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W085": {
+    "type": "table",
+    "tokens": 3956,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W086": {
+    "type": "table",
+    "tokens": 4011,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W087": {
+    "type": "table",
+    "tokens": 3525,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W088": {
+    "type": "table",
+    "tokens": 4017,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": true,
+    "shift_7b": true,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W089": {
+    "type": "table",
+    "tokens": 5112,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W090": {
+    "type": "table",
+    "tokens": 5079,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W091": {
+    "type": "table",
+    "tokens": 5219,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": null,
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W092": {
+    "type": "table",
+    "tokens": 5049,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W093": {
+    "type": "table",
+    "tokens": 4501,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W094": {
+    "type": "table",
+    "tokens": 4350,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 2,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "partial",
+     "strict": false
+    }
+   },
+   "W095": {
+    "type": "table",
+    "tokens": 3525,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W096": {
+    "type": "table",
+    "tokens": 3802,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W097": {
+    "type": "table",
+    "tokens": 3662,
+    "over_budget": false,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W098": {
+    "type": "table",
+    "tokens": 3863,
+    "over_budget": true,
+    "cut": false,
+    "question_seen": true,
+    "rules_seen": true,
+    "evidence_headers_seen": 5,
+    "quote_retrieved": true,
+    "quote_seen": true,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    },
+    "7b": {
+     "verdict": "insufficient",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "correct",
+     "strict": true
+    }
+   },
+   "W099": {
+    "type": "table",
+    "tokens": 4103,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": true,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   },
+   "W100": {
+    "type": "table",
+    "tokens": 4122,
+    "over_budget": true,
+    "cut": true,
+    "question_seen": false,
+    "rules_seen": false,
+    "evidence_headers_seen": 3,
+    "quote_retrieved": false,
+    "quote_seen": false,
+    "shift_3b": false,
+    "shift_7b": false,
+    "3b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "7b": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    },
+    "v3": {
+     "verdict": "entailed",
+     "label": "incorrect",
+     "strict": false
+    }
+   }
+  }
+ },
+ "v4_log_requests_matched": 209
+}

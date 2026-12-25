@@ -1,0 +1,804 @@
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5219
+[GIN] 2026/12/25 - 10:30:37 | 200 |   24.57s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5219
+[GIN] 2026/12/25 - 10:31:51 | 200 |     1m0s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3083
+[GIN] 2026/12/25 - 10:32:20 | 200 |   24.84s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 65 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3540
+[GIN] 2026/12/25 - 10:32:25 | 200 |    2.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 162 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4367
+[GIN] 2026/12/25 - 10:32:30 | 200 |    2.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 243 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3638
+[GIN] 2026/12/25 - 10:32:34 | 200 |    2.37s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 310 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5185
+[GIN] 2026/12/25 - 10:32:39 | 200 |    2.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 368 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4171
+[GIN] 2026/12/25 - 10:32:45 | 200 |    3.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 500 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4305
+[GIN] 2026/12/25 - 10:32:50 | 200 |    2.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 570 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3164
+[GIN] 2026/12/25 - 10:32:54 | 200 |    2.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 673 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3597
+[GIN] 2026/12/25 - 10:32:59 | 200 |    2.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 758 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3793
+[GIN] 2026/12/25 - 10:33:05 | 200 |     3.5s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 898 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3682
+[GIN] 2026/12/25 - 10:33:11 | 200 |    3.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1055 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3893
+[GIN] 2026/12/25 - 10:33:15 | 200 |    2.32s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1108 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3409
+[GIN] 2026/12/25 - 10:33:20 | 200 |    2.49s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1190 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4173
+[GIN] 2026/12/25 - 10:33:25 | 200 |    3.02s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1284 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3853
+[GIN] 2026/12/25 - 10:33:29 | 200 |    2.25s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1339 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3389
+[GIN] 2026/12/25 - 10:33:34 | 200 |    2.77s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1441 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3640
+[GIN] 2026/12/25 - 10:33:38 | 200 |    2.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1507 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3599
+[GIN] 2026/12/25 - 10:33:43 | 200 |       3s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1622 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3571
+[GIN] 2026/12/25 - 10:33:48 | 200 |    2.92s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1729 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3308
+[GIN] 2026/12/25 - 10:33:53 | 200 |     2.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1805 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3574
+[GIN] 2026/12/25 - 10:33:57 | 200 |    2.36s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1872 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3583
+[GIN] 2026/12/25 - 10:34:02 | 200 |    2.45s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1946 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3248
+[GIN] 2026/12/25 - 10:34:07 | 200 |    2.67s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2048 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3065
+[GIN] 2026/12/25 - 10:34:11 | 200 |    2.25s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2124 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3530
+[GIN] 2026/12/25 - 10:34:16 | 200 |    2.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2209 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 10:34:21 | 200 |    2.83s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2310 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3261
+[GIN] 2026/12/25 - 10:34:25 | 200 |    2.17s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2376 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3424
+[GIN] 2026/12/25 - 10:34:29 | 200 |    2.37s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2450 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3463
+[GIN] 2026/12/25 - 10:34:34 | 200 |    2.82s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2555 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3481
+[GIN] 2026/12/25 - 10:34:39 | 200 |    2.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2630 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3310
+[GIN] 2026/12/25 - 10:34:44 | 200 |     2.9s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2746 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3150
+[GIN] 2026/12/25 - 10:34:48 | 200 |    1.98s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2802 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3108
+[GIN] 2026/12/25 - 10:34:52 | 200 |    1.84s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2852 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3422
+[GIN] 2026/12/25 - 10:34:56 | 200 |    2.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2940 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3122
+[GIN] 2026/12/25 - 10:35:01 | 200 |    2.25s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3017 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3819
+[GIN] 2026/12/25 - 10:35:05 | 200 |    2.23s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3069 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3332
+[GIN] 2026/12/25 - 10:35:10 | 200 |     2.7s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3167 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3460
+[GIN] 2026/12/25 - 10:35:14 | 200 |    2.13s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3222 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3790
+[GIN] 2026/12/25 - 10:35:19 | 200 |    2.74s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3309 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4135
+[GIN] 2026/12/25 - 10:35:23 | 200 |    2.42s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3365 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3186
+[GIN] 2026/12/25 - 10:35:27 | 200 |    2.01s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3419 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3302
+[GIN] 2026/12/25 - 10:35:32 | 200 |       2s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3473 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3296
+[GIN] 2026/12/25 - 10:35:36 | 200 |    2.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3583 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4193
+[GIN] 2026/12/25 - 10:35:42 | 200 |    3.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3674 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3193
+[GIN] 2026/12/25 - 10:35:46 | 200 |    2.68s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3779 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3921
+[GIN] 2026/12/25 - 10:35:51 | 200 |    2.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3836 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3108
+[GIN] 2026/12/25 - 10:35:56 | 200 |    2.57s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3935 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3978
+[GIN] 2026/12/25 - 10:36:01 | 200 |    2.98s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4016 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3091
+[GIN] 2026/12/25 - 10:36:05 | 200 |    2.18s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4086 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3263
+[GIN] 2026/12/25 - 10:36:10 | 200 |    2.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4190 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3063
+[GIN] 2026/12/25 - 10:36:14 | 200 |    2.45s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4278 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 10:36:19 | 200 |    2.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4365 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3484
+[GIN] 2026/12/25 - 10:36:23 | 200 |    2.22s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4420 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3361
+[GIN] 2026/12/25 - 10:36:27 | 200 |    2.08s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4476 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3844
+[GIN] 2026/12/25 - 10:36:33 | 200 |    2.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4574 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3845
+[GIN] 2026/12/25 - 10:36:38 | 200 |    3.28s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4697 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3397
+[GIN] 2026/12/25 - 10:36:43 | 200 |    2.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4793 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3347
+[GIN] 2026/12/25 - 10:36:47 | 200 |    2.65s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4887 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3151
+[GIN] 2026/12/25 - 10:36:52 | 200 |    2.15s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4953 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3204
+[GIN] 2026/12/25 - 10:36:57 | 200 |    2.98s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5067 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3061
+[GIN] 2026/12/25 - 10:37:01 | 200 |    2.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5122 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3038
+[GIN] 2026/12/25 - 10:37:05 | 200 |    2.57s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5224 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3276
+[GIN] 2026/12/25 - 10:37:10 | 200 |    2.81s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5309 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3564
+[GIN] 2026/12/25 - 10:37:15 | 200 |    2.93s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5412 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3450
+[GIN] 2026/12/25 - 10:37:20 | 200 |    2.52s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5486 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3196
+[GIN] 2026/12/25 - 10:37:25 | 200 |    3.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5558 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3294
+[GIN] 2026/12/25 - 10:37:30 | 200 |    2.45s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5630 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3361
+[GIN] 2026/12/25 - 10:37:37 | 200 |    4.52s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5762 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3422
+[GIN] 2026/12/25 - 10:37:45 | 200 |    5.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5836 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3340
+[GIN] 2026/12/25 - 10:37:50 | 200 |    3.47s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5918 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3530
+[GIN] 2026/12/25 - 10:37:56 | 200 |    4.03s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6058 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3178
+[GIN] 2026/12/25 - 10:38:01 | 200 |    2.36s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6124 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3218
+[GIN] 2026/12/25 - 10:38:08 | 200 |    3.19s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6224 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3796
+[GIN] 2026/12/25 - 10:38:15 | 200 |    4.62s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6313 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3127
+[GIN] 2026/12/25 - 10:38:19 | 200 |    2.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6379 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3390
+[GIN] 2026/12/25 - 10:38:24 | 200 |    2.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6470 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3352
+[GIN] 2026/12/25 - 10:38:28 | 200 |    2.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6553 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4315
+[GIN] 2026/12/25 - 10:38:34 | 200 |    3.64s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6679 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4034
+[GIN] 2026/12/25 - 10:38:39 | 200 |    2.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6769 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3302
+[GIN] 2026/12/25 - 10:38:43 | 200 |    2.15s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6824 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3288
+[GIN] 2026/12/25 - 10:38:48 | 200 |    2.62s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6917 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3376
+[GIN] 2026/12/25 - 10:38:53 | 200 |    2.47s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6996 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3285
+[GIN] 2026/12/25 - 10:38:58 | 200 |    3.33s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7138 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3148
+[GIN] 2026/12/25 - 10:39:02 | 200 |    2.31s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7215 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3083
+[GIN] 2026/12/25 - 10:39:07 | 200 |    2.49s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7308 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3342
+[GIN] 2026/12/25 - 10:39:11 | 200 |    2.31s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7380 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3240
+[GIN] 2026/12/25 - 10:39:16 | 200 |    2.81s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7488 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3106
+[GIN] 2026/12/25 - 10:39:21 | 200 |    2.33s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7567 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3877
+[GIN] 2026/12/25 - 10:39:25 | 200 |    2.32s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7619 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3716
+[GIN] 2026/12/25 - 10:39:29 | 200 |    2.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7668 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3772
+[GIN] 2026/12/25 - 10:39:34 | 200 |    2.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7738 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3481
+[GIN] 2026/12/25 - 10:39:39 | 200 |    2.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7809 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3365
+[GIN] 2026/12/25 - 10:39:44 | 200 |    2.73s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7889 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3650
+[GIN] 2026/12/25 - 10:39:48 | 200 |    2.67s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7961 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3455
+[GIN] 2026/12/25 - 10:39:54 | 200 |    3.13s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8051 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3466
+[GIN] 2026/12/25 - 10:39:59 | 200 |     2.9s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8146 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3577
+[GIN] 2026/12/25 - 10:40:03 | 200 |    2.37s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8203 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3768
+[GIN] 2026/12/25 - 10:40:08 | 200 |    2.62s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8271 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3295
+[GIN] 2026/12/25 - 10:40:12 | 200 |    2.48s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8343 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3360
+[GIN] 2026/12/25 - 10:40:17 | 200 |    2.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8447 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3269
+[GIN] 2026/12/25 - 10:40:23 | 200 |    2.93s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8546 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3346
+[GIN] 2026/12/25 - 10:40:27 | 200 |    2.65s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8630 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3392
+[GIN] 2026/12/25 - 10:40:32 | 200 |    2.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8725 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3159
+[GIN] 2026/12/25 - 10:40:38 | 200 |    3.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8851 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3218
+[GIN] 2026/12/25 - 10:40:43 | 200 |     2.9s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8952 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3711
+[GIN] 2026/12/25 - 10:40:49 | 200 |    3.88s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9096 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3926
+[GIN] 2026/12/25 - 10:40:54 | 200 |    2.86s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9169 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3148
+[GIN] 2026/12/25 - 10:40:59 | 200 |    2.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9246 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3730
+[GIN] 2026/12/25 - 10:41:04 | 200 |    2.99s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9344 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3106
+[GIN] 2026/12/25 - 10:41:09 | 200 |    3.18s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9432 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3420
+[GIN] 2026/12/25 - 10:41:14 | 200 |    2.99s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9502 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3467
+[GIN] 2026/12/25 - 10:41:19 | 200 |     2.7s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9566 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3121
+[GIN] 2026/12/25 - 10:41:24 | 200 |    3.07s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9663 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3971
+[GIN] 2026/12/25 - 10:41:29 | 200 |    2.67s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9725 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3421
+[GIN] 2026/12/25 - 10:41:34 | 200 |    3.16s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9821 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3215
+[GIN] 2026/12/25 - 10:41:39 | 200 |     3.1s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9941 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3057
+[GIN] 2026/12/25 - 10:41:44 | 200 |    2.45s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10021 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3265
+[GIN] 2026/12/25 - 10:41:48 | 200 |    2.24s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10080 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3191
+[GIN] 2026/12/25 - 10:41:53 | 200 |    2.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10172 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3585
+[GIN] 2026/12/25 - 10:41:58 | 200 |    3.14s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10289 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3207
+[GIN] 2026/12/25 - 10:42:03 | 200 |     2.6s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10378 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3254
+[GIN] 2026/12/25 - 10:42:08 | 200 |    2.61s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10474 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3136
+[GIN] 2026/12/25 - 10:42:13 | 200 |    2.92s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10584 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3081
+[GIN] 2026/12/25 - 10:42:17 | 200 |    2.14s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10650 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3523
+[GIN] 2026/12/25 - 10:42:22 | 200 |    2.75s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10747 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3660
+[GIN] 2026/12/25 - 10:42:27 | 200 |    3.39s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10877 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3143
+[GIN] 2026/12/25 - 10:42:32 | 200 |    2.96s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10997 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3772
+[GIN] 2026/12/25 - 10:42:38 | 200 |    3.48s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11134 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3444
+[GIN] 2026/12/25 - 10:42:42 | 200 |    2.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11195 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2904
+[GIN] 2026/12/25 - 10:42:47 | 200 |    2.62s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11300 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3754
+[GIN] 2026/12/25 - 10:42:51 | 200 |    2.28s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11351 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4112
+[GIN] 2026/12/25 - 10:42:56 | 200 |    2.61s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11419 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4629
+[GIN] 2026/12/25 - 10:43:01 | 200 |    3.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11513 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3953
+[GIN] 2026/12/25 - 10:43:07 | 200 |    3.54s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11643 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3718
+[GIN] 2026/12/25 - 10:43:12 | 200 |    2.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11718 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4039
+[GIN] 2026/12/25 - 10:43:17 | 200 |    3.23s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11834 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2788
+[GIN] 2026/12/25 - 10:43:21 | 200 |    2.32s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11922 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4397
+[GIN] 2026/12/25 - 10:43:26 | 200 |    2.59s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11979 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3498
+[GIN] 2026/12/25 - 10:43:31 | 200 |    2.81s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12072 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3985
+[GIN] 2026/12/25 - 10:43:36 | 200 |    3.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12189 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4345
+[GIN] 2026/12/25 - 10:43:42 | 200 |    3.27s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12291 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3794
+[GIN] 2026/12/25 - 10:43:47 | 200 |    3.21s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12405 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4088
+[GIN] 2026/12/25 - 10:43:52 | 200 |     2.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12457 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3703
+[GIN] 2026/12/25 - 10:43:56 | 200 |     2.2s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12508 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4176
+[GIN] 2026/12/25 - 10:44:00 | 200 |    2.43s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12560 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3791
+[GIN] 2026/12/25 - 10:44:05 | 200 |    2.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12644 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3868
+[GIN] 2026/12/25 - 10:44:10 | 200 |    2.42s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12705 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3620
+[GIN] 2026/12/25 - 10:44:15 | 200 |    2.61s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12782 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4114
+[GIN] 2026/12/25 - 10:44:20 | 200 |     3.2s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12897 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4000
+[GIN] 2026/12/25 - 10:44:24 | 200 |    2.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12959 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3891
+[GIN] 2026/12/25 - 10:44:29 | 200 |    2.52s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13028 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3595
+[GIN] 2026/12/25 - 10:44:33 | 200 |    2.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13100 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4345
+[GIN] 2026/12/25 - 10:44:38 | 200 |    2.65s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13169 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3508
+[GIN] 2026/12/25 - 10:44:43 | 200 |    2.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13263 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3387
+[GIN] 2026/12/25 - 10:44:48 | 200 |     3.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13407 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4600
+[GIN] 2026/12/25 - 10:44:53 | 200 |    2.61s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13450 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3809
+[GIN] 2026/12/25 - 10:44:58 | 200 |     2.7s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13536 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5090
+[GIN] 2026/12/25 - 10:45:03 | 200 |    2.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13595 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4903
+[GIN] 2026/12/25 - 10:45:08 | 200 |    3.39s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13696 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3066
+[GIN] 2026/12/25 - 10:45:13 | 200 |    2.49s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13794 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4005
+[GIN] 2026/12/25 - 10:45:18 | 200 |    3.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13903 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3902
+[GIN] 2026/12/25 - 10:45:23 | 200 |    2.37s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13963 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3921
+[GIN] 2026/12/25 - 10:45:27 | 200 |    2.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14051 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3740
+[GIN] 2026/12/25 - 10:45:32 | 200 |    2.14s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14103 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3879
+[GIN] 2026/12/25 - 10:45:37 | 200 |     2.9s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14193 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3568
+[GIN] 2026/12/25 - 10:45:42 | 200 |    3.44s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14301 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3876
+[GIN] 2026/12/25 - 10:45:47 | 200 |    2.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14371 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2980
+[GIN] 2026/12/25 - 10:45:52 | 200 |    2.07s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14440 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3936
+[GIN] 2026/12/25 - 10:45:56 | 200 |     2.3s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14496 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3814
+[GIN] 2026/12/25 - 10:46:01 | 200 |    2.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14586 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3597
+[GIN] 2026/12/25 - 10:46:05 | 200 |    2.43s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14662 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3684
+[GIN] 2026/12/25 - 10:46:10 | 200 |    2.79s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14759 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3183
+[GIN] 2026/12/25 - 10:46:16 | 200 |    3.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14909 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3281
+[GIN] 2026/12/25 - 10:46:21 | 200 |    3.17s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15049 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3019
+[GIN] 2026/12/25 - 10:46:25 | 200 |     2.3s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15135 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3255
+[GIN] 2026/12/25 - 10:46:30 | 200 |    2.07s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15196 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3538
+[GIN] 2026/12/25 - 10:46:34 | 200 |    2.78s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15281 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2998
+[GIN] 2026/12/25 - 10:46:39 | 200 |    2.14s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15360 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3650
+[GIN] 2026/12/25 - 10:46:43 | 200 |    2.55s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15447 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3455
+[GIN] 2026/12/25 - 10:46:48 | 200 |    2.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15550 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4484
+[GIN] 2026/12/25 - 10:46:53 | 200 |    3.12s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15647 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3247
+[GIN] 2026/12/25 - 10:46:58 | 200 |     2.5s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15737 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3388
+[GIN] 2026/12/25 - 10:47:02 | 200 |    2.23s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15806 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3217
+[GIN] 2026/12/25 - 10:47:07 | 200 |    2.32s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15892 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3956
+[GIN] 2026/12/25 - 10:47:11 | 200 |    2.54s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15964 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4011
+[GIN] 2026/12/25 - 10:47:16 | 200 |    2.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16036 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 10:47:21 | 200 |    2.73s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16138 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4017
+[GIN] 2026/12/25 - 10:47:26 | 200 |    2.75s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16228 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5112
+[GIN] 2026/12/25 - 10:47:31 | 200 |    2.82s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16283 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5079
+[GIN] 2026/12/25 - 10:47:35 | 200 |    2.82s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16342 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5219
+[GIN] 2026/12/25 - 10:47:41 | 200 |    2.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16404 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5049
+[GIN] 2026/12/25 - 10:47:45 | 200 |    2.84s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16462 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4501
+[GIN] 2026/12/25 - 10:47:51 | 200 |    3.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16567 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4350
+[GIN] 2026/12/25 - 10:47:56 | 200 |    2.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16647 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 10:48:01 | 200 |    2.52s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16717 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3802
+[GIN] 2026/12/25 - 10:48:05 | 200 |    2.61s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16799 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3662
+[GIN] 2026/12/25 - 10:48:10 | 200 |    2.32s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16871 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3863
+[GIN] 2026/12/25 - 10:48:14 | 200 |    2.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16952 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4103
+[GIN] 2026/12/25 - 10:48:20 | 200 |    3.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17080 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4122
+[GIN] 2026/12/25 - 10:48:24 | 200 |    2.41s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3083
+[GIN] 2026/12/25 - 10:49:42 | 200 |    1m10s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 87 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3540
+[GIN] 2026/12/25 - 10:50:14 | 200 |   29.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 214 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4367
+[GIN] 2026/12/25 - 10:50:36 | 200 |    20.7s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 287 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3638
+[GIN] 2026/12/25 - 10:50:54 | 200 |   15.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 346 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5185
+[GIN] 2026/12/25 - 10:51:23 | 200 |   26.92s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 433 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4171
+[GIN] 2026/12/25 - 10:51:51 | 200 |   25.71s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 532 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4305
+[GIN] 2026/12/25 - 10:52:14 | 200 |      21s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 609 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3164
+[GIN] 2026/12/25 - 10:52:40 | 200 |   23.86s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 716 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3597
+[GIN] 2026/12/25 - 10:53:03 | 200 |   21.17s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 798 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3793
+[GIN] 2026/12/25 - 10:53:32 | 200 |   27.01s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 904 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3682
+[GIN] 2026/12/25 - 10:54:03 | 200 |   28.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1024 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3893
+[GIN] 2026/12/25 - 10:54:33 | 200 |   27.79s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1133 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3409
+[GIN] 2026/12/25 - 10:54:54 | 200 |   18.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1210 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4173
+[GIN] 2026/12/25 - 10:55:24 | 200 |   27.42s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1312 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3853
+[GIN] 2026/12/25 - 10:55:52 | 200 |   26.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1404 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3389
+[GIN] 2026/12/25 - 10:56:20 | 200 |   25.57s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1512 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3640
+[GIN] 2026/12/25 - 10:56:43 | 200 |   21.25s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1597 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3599
+[GIN] 2026/12/25 - 10:57:27 | 200 |   41.95s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1777 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3571
+[GIN] 2026/12/25 - 10:57:55 | 200 |   25.77s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1885 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3308
+[GIN] 2026/12/25 - 10:58:22 | 200 |   24.59s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1990 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3574
+[GIN] 2026/12/25 - 10:58:45 | 200 |   21.19s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2075 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3583
+[GIN] 2026/12/25 - 10:59:12 | 200 |   24.75s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2175 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3248
+[GIN] 2026/12/25 - 10:59:37 | 200 |   23.13s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2277 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3065
+[GIN] 2026/12/25 - 10:59:59 | 200 |   19.57s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2363 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3530
+[GIN] 2026/12/25 - 11:00:22 | 200 |   21.11s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2449 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 11:00:45 | 200 |   21.39s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2538 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3261
+[GIN] 2026/12/25 - 11:01:03 | 200 |   15.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2605 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3424
+[GIN] 2026/12/25 - 11:01:23 | 200 |   17.74s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2676 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3463
+[GIN] 2026/12/25 - 11:01:49 | 200 |   23.74s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2777 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3481
+[GIN] 2026/12/25 - 11:02:18 | 200 |   27.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2891 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3310
+[GIN] 2026/12/25 - 11:02:51 | 200 |   30.59s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3023 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3150
+[GIN] 2026/12/25 - 11:03:12 | 200 |   18.85s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3099 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3108
+[GIN] 2026/12/25 - 11:03:35 | 200 |   20.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3180 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3422
+[GIN] 2026/12/25 - 11:03:59 | 200 |   20.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3264 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3122
+[GIN] 2026/12/25 - 11:04:23 | 200 |   21.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3349 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3819
+[GIN] 2026/12/25 - 11:04:41 | 200 |   16.02s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3405 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3332
+[GIN] 2026/12/25 - 11:05:01 | 200 |   17.92s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3476 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3460
+[GIN] 2026/12/25 - 11:05:27 | 200 |   23.74s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3575 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3790
+[GIN] 2026/12/25 - 11:05:49 | 200 |   19.93s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3654 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4135
+[GIN] 2026/12/25 - 11:06:12 | 200 |   20.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3728 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3186
+[GIN] 2026/12/25 - 11:06:33 | 200 |   18.98s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3811 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3302
+[GIN] 2026/12/25 - 11:06:55 | 200 |   19.93s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3886 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3296
+[GIN] 2026/12/25 - 11:07:24 | 200 |   27.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3998 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4193
+[GIN] 2026/12/25 - 11:07:55 | 200 |   28.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4107 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3193
+[GIN] 2026/12/25 - 11:08:20 | 200 |   22.84s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4209 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3921
+[GIN] 2026/12/25 - 11:08:46 | 200 |   24.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4299 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3108
+[GIN] 2026/12/25 - 11:09:05 | 200 |   16.42s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4361 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3978
+[GIN] 2026/12/25 - 11:09:31 | 200 |   23.83s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4450 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3091
+[GIN] 2026/12/25 - 11:09:51 | 200 |    18.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4531 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3263
+[GIN] 2026/12/25 - 11:10:15 | 200 |   20.92s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4625 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3063
+[GIN] 2026/12/25 - 11:10:40 | 200 |   22.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4717 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 11:11:11 | 200 |      29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4829 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3484
+[GIN] 2026/12/25 - 11:11:34 | 200 |    21.3s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4911 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3361
+[GIN] 2026/12/25 - 11:12:00 | 200 |   23.93s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5008 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3844
+[GIN] 2026/12/25 - 11:12:37 | 200 |   34.33s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5128 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3845
+[GIN] 2026/12/25 - 11:13:08 | 200 |   29.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5239 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3397
+[GIN] 2026/12/25 - 11:13:35 | 200 |   24.42s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5338 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3347
+[GIN] 2026/12/25 - 11:13:59 | 200 |   22.19s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5423 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3151
+[GIN] 2026/12/25 - 11:14:19 | 200 |    18.1s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5491 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3204
+[GIN] 2026/12/25 - 11:14:49 | 200 |   27.22s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5602 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3061
+[GIN] 2026/12/25 - 11:15:07 | 200 |   16.15s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5673 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3038
+[GIN] 2026/12/25 - 11:15:29 | 200 |   20.19s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5761 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3276
+[GIN] 2026/12/25 - 11:15:59 | 200 |   27.86s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5885 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3564
+[GIN] 2026/12/25 - 11:16:25 | 200 |   23.72s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5985 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3450
+[GIN] 2026/12/25 - 11:16:52 | 200 |   24.68s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6080 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3196
+[GIN] 2026/12/25 - 11:17:12 | 200 |   17.85s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6153 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3294
+[GIN] 2026/12/25 - 11:17:29 | 200 |   15.39s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6210 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3361
+[GIN] 2026/12/25 - 11:17:58 | 200 |   26.55s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6327 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3422
+[GIN] 2026/12/25 - 11:18:34 | 200 |   34.06s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6476 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3340
+[GIN] 2026/12/25 - 11:18:56 | 200 |   19.67s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6550 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3530
+[GIN] 2026/12/25 - 11:19:28 | 200 |   30.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6683 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3178
+[GIN] 2026/12/25 - 11:19:46 | 200 |   15.54s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6749 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3218
+[GIN] 2026/12/25 - 11:20:11 | 200 |   23.42s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6851 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3796
+[GIN] 2026/12/25 - 11:20:43 | 200 |   29.85s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6978 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3127
+[GIN] 2026/12/25 - 11:21:02 | 200 |   16.78s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7048 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3390
+[GIN] 2026/12/25 - 11:21:27 | 200 |   22.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7145 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3352
+[GIN] 2026/12/25 - 11:21:51 | 200 |    22.1s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7240 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4315
+[GIN] 2026/12/25 - 11:22:28 | 200 |   34.54s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7338 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4034
+[GIN] 2026/12/25 - 11:23:03 | 200 |   33.64s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7475 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3302
+[GIN] 2026/12/25 - 11:23:23 | 200 |   18.04s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7553 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3288
+[GIN] 2026/12/25 - 11:23:50 | 200 |   24.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7660 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3376
+[GIN] 2026/12/25 - 11:24:11 | 200 |   18.19s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7736 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3285
+[GIN] 2026/12/25 - 11:24:38 | 200 |   25.28s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7850 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3148
+[GIN] 2026/12/25 - 11:24:58 | 200 |   17.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7926 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3083
+[GIN] 2026/12/25 - 11:25:26 | 200 |   26.48s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8048 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3342
+[GIN] 2026/12/25 - 11:25:46 | 200 |   17.83s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8114 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3240
+[GIN] 2026/12/25 - 11:26:10 | 200 |   21.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8208 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3106
+[GIN] 2026/12/25 - 11:26:34 | 200 |   22.35s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8311 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3877
+[GIN] 2026/12/25 - 11:26:53 | 200 |   16.65s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8373 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3716
+[GIN] 2026/12/25 - 11:27:27 | 200 |    32.3s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8512 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3772
+[GIN] 2026/12/25 - 11:27:49 | 200 |    19.9s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8591 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3481
+[GIN] 2026/12/25 - 11:28:11 | 200 |   19.48s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8671 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3365
+[GIN] 2026/12/25 - 11:28:34 | 200 |      21s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8760 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3650
+[GIN] 2026/12/25 - 11:28:56 | 200 |   19.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8839 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3455
+[GIN] 2026/12/25 - 11:29:28 | 200 |   30.22s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8974 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3466
+[GIN] 2026/12/25 - 11:29:52 | 200 |   21.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9066 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3577
+[GIN] 2026/12/25 - 11:30:12 | 200 |    17.8s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9135 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3768
+[GIN] 2026/12/25 - 11:30:33 | 200 |   19.54s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9213 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3295
+[GIN] 2026/12/25 - 11:30:51 | 200 |   15.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9276 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3360
+[GIN] 2026/12/25 - 11:31:19 | 200 |   25.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9388 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3269
+[GIN] 2026/12/25 - 11:31:43 | 200 |   21.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9477 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3346
+[GIN] 2026/12/25 - 11:32:20 | 200 |   35.08s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9635 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3392
+[GIN] 2026/12/25 - 11:32:35 | 200 |   13.06s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9685 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3159
+[GIN] 2026/12/25 - 11:32:59 | 200 |   21.95s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9782 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3218
+[GIN] 2026/12/25 - 11:33:31 | 200 |   29.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9915 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3711
+[GIN] 2026/12/25 - 11:34:09 | 200 |   36.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10068 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3926
+[GIN] 2026/12/25 - 11:34:29 | 200 |   17.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10132 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3148
+[GIN] 2026/12/25 - 11:34:52 | 200 |    21.1s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10226 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3730
+[GIN] 2026/12/25 - 11:35:20 | 200 |   25.88s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10336 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3106
+[GIN] 2026/12/25 - 11:35:57 | 200 |   34.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10499 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3420
+[GIN] 2026/12/25 - 11:36:17 | 200 |   18.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10576 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3467
+[GIN] 2026/12/25 - 11:36:42 | 200 |   22.36s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10671 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3121
+[GIN] 2026/12/25 - 11:37:02 | 200 |   18.07s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10750 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3971
+[GIN] 2026/12/25 - 11:37:27 | 200 |   23.19s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10842 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3421
+[GIN] 2026/12/25 - 11:37:55 | 200 |   25.45s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10952 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3215
+[GIN] 2026/12/25 - 11:38:31 | 200 |   34.01s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11111 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3057
+[GIN] 2026/12/25 - 11:38:52 | 200 |   18.81s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11188 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3265
+[GIN] 2026/12/25 - 11:39:12 | 200 |   18.02s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11250 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3191
+[GIN] 2026/12/25 - 11:39:37 | 200 |   23.03s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11343 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3585
+[GIN] 2026/12/25 - 11:40:01 | 200 |   21.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11427 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3207
+[GIN] 2026/12/25 - 11:40:23 | 200 |   19.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11514 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3254
+[GIN] 2026/12/25 - 11:40:42 | 200 |    17.8s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11591 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3136
+[GIN] 2026/12/25 - 11:41:08 | 200 |   23.74s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11698 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3081
+[GIN] 2026/12/25 - 11:41:32 | 200 |   21.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11795 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3523
+[GIN] 2026/12/25 - 11:41:59 | 200 |   25.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11906 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3660
+[GIN] 2026/12/25 - 11:42:19 | 200 |   17.52s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11974 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3143
+[GIN] 2026/12/25 - 11:42:41 | 200 |   19.86s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12066 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3772
+[GIN] 2026/12/25 - 11:43:13 | 200 |   29.73s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12195 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3444
+[GIN] 2026/12/25 - 11:43:37 | 200 |   21.62s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12291 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2904
+[GIN] 2026/12/25 - 11:43:57 | 200 |   17.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12369 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3754
+[GIN] 2026/12/25 - 11:44:20 | 200 |   21.13s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12454 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4112
+[GIN] 2026/12/25 - 11:44:49 | 200 |   27.09s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12558 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4629
+[GIN] 2026/12/25 - 11:45:15 | 200 |   23.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12639 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3953
+[GIN] 2026/12/25 - 11:45:49 | 200 |   31.65s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12764 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3718
+[GIN] 2026/12/25 - 11:46:11 | 200 |   19.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12842 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4039
+[GIN] 2026/12/25 - 11:46:37 | 200 |    23.8s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 12933 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2788
+[GIN] 2026/12/25 - 11:46:56 | 200 |   17.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13013 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4397
+[GIN] 2026/12/25 - 11:47:27 | 200 |   28.78s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13122 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3498
+[GIN] 2026/12/25 - 11:48:01 | 200 |   31.94s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13258 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3985
+[GIN] 2026/12/25 - 11:48:33 | 200 |   30.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13378 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4345
+[GIN] 2026/12/25 - 11:49:09 | 200 |      33s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13492 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3794
+[GIN] 2026/12/25 - 11:49:33 | 200 |    21.8s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13581 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4088
+[GIN] 2026/12/25 - 11:50:04 | 200 |   29.18s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13695 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3703
+[GIN] 2026/12/25 - 11:50:36 | 200 |   30.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13824 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4176
+[GIN] 2026/12/25 - 11:51:03 | 200 |   24.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 13917 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3791
+[GIN] 2026/12/25 - 11:51:28 | 200 |    23.3s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14012 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3868
+[GIN] 2026/12/25 - 11:51:56 | 200 |   25.75s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14113 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3620
+[GIN] 2026/12/25 - 11:52:15 | 200 |   16.71s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14177 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4114
+[GIN] 2026/12/25 - 11:52:44 | 200 |   27.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14284 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4000
+[GIN] 2026/12/25 - 11:53:15 | 200 |   28.96s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14393 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3891
+[GIN] 2026/12/25 - 11:53:44 | 200 |   26.71s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14493 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3595
+[GIN] 2026/12/25 - 11:54:06 | 200 |    19.8s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14561 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4345
+[GIN] 2026/12/25 - 11:54:40 | 200 |   31.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14667 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3508
+[GIN] 2026/12/25 - 11:55:15 | 200 |   32.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14810 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3387
+[GIN] 2026/12/25 - 11:55:51 | 200 |   34.17s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 14960 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4600
+[GIN] 2026/12/25 - 11:56:17 | 200 |   23.79s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15044 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3809
+[GIN] 2026/12/25 - 11:56:45 | 200 |    25.5s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15153 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5090
+[GIN] 2026/12/25 - 11:57:12 | 200 |   25.18s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15233 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4903
+[GIN] 2026/12/25 - 11:57:44 | 200 |   29.95s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15337 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3066
+[GIN] 2026/12/25 - 11:58:08 | 200 |   22.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15444 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4005
+[GIN] 2026/12/25 - 11:58:38 | 200 |   27.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15557 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3902
+[GIN] 2026/12/25 - 11:58:59 | 200 |   18.24s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15624 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3921
+[GIN] 2026/12/25 - 11:59:30 | 200 |   29.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15749 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3740
+[GIN] 2026/12/25 - 11:59:50 | 200 |   18.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15820 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3879
+[GIN] 2026/12/25 - 12:00:14 | 200 |   21.94s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15906 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3568
+[GIN] 2026/12/25 - 12:00:35 | 200 |   18.28s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 15980 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3876
+[GIN] 2026/12/25 - 12:00:55 | 200 |   18.32s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16047 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2980
+[GIN] 2026/12/25 - 12:01:12 | 200 |   14.96s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16111 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3936
+[GIN] 2026/12/25 - 12:01:44 | 200 |   29.44s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16234 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3814
+[GIN] 2026/12/25 - 12:02:09 | 200 |   23.44s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16333 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3597
+[GIN] 2026/12/25 - 12:02:41 | 200 |   29.22s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16461 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3684
+[GIN] 2026/12/25 - 12:03:14 | 200 |   31.43s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16604 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3183
+[GIN] 2026/12/25 - 12:03:47 | 200 |   30.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16752 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3281
+[GIN] 2026/12/25 - 12:04:14 | 200 |   25.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 16873 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3019
+[GIN] 2026/12/25 - 12:04:48 | 200 |   31.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17028 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3255
+[GIN] 2026/12/25 - 12:05:13 | 200 |   23.48s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17135 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3538
+[GIN] 2026/12/25 - 12:05:46 | 200 |   30.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17265 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 2998
+[GIN] 2026/12/25 - 12:06:20 | 200 |   31.71s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17399 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3650
+[GIN] 2026/12/25 - 12:06:45 | 200 |   21.64s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17488 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3455
+[GIN] 2026/12/25 - 12:07:11 | 200 |   23.84s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17595 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4484
+[GIN] 2026/12/25 - 12:07:40 | 200 |   26.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17696 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3247
+[GIN] 2026/12/25 - 12:08:08 | 200 |   26.45s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 17822 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3388
+[GIN] 2026/12/25 - 12:08:47 | 200 |   37.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18006 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3217
+[GIN] 2026/12/25 - 12:09:16 | 200 |   26.12s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18130 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3956
+[GIN] 2026/12/25 - 12:09:34 | 200 |   16.84s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18190 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4011
+[GIN] 2026/12/25 - 12:09:58 | 200 |   21.35s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18272 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 12:10:20 | 200 |   19.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18351 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4017
+[GIN] 2026/12/25 - 12:10:46 | 200 |   23.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18445 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5112
+[GIN] 2026/12/25 - 12:11:12 | 200 |   24.27s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18520 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5079
+[GIN] 2026/12/25 - 12:11:39 | 200 |   24.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18594 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5219
+[GIN] 2026/12/25 - 12:12:10 | 200 |   29.67s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18689 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 5049
+[GIN] 2026/12/25 - 12:12:38 | 200 |   25.09s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18769 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4501
+[GIN] 2026/12/25 - 12:13:09 | 200 |   29.25s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 18879 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4350
+[GIN] 2026/12/25 - 12:13:44 | 200 |   33.26s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 19004 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3525
+[GIN] 2026/12/25 - 12:14:04 | 200 |   17.92s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 19075 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3802
+[GIN] 2026/12/25 - 12:14:29 | 200 |   22.21s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 19165 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3662
+[GIN] 2026/12/25 - 12:14:55 | 200 |   24.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 19270 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 3863
+[GIN] 2026/12/25 - 12:15:28 | 200 |   30.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 19389 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4103
+[GIN] 2026/12/25 - 12:16:03 | 200 |      33s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 19518 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 4122
+[GIN] 2026/12/25 - 12:16:30 | 200 |   24.16s |       127.0.0.1 | POST     "/api/generate"

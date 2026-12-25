@@ -1,0 +1,14 @@
+{
+  "source_review": "review_rerun_ctx8192_2026-12-25.json",
+  "decided_by": "author",
+  "decided_at": "2026-12-25",
+  "after_unblinding": true,
+  "reason": "The answer is only \"Không\" and omits the corrected fact. SCORER_RUBRIC_V4.md scores this as partial. Claude pointed out the conflict; the author approved the change after seeing the scores under both labels.",
+  "corrections": [
+    {"card_id": "R049", "from_decision": "ok", "to_decision": "fix"},
+    {"card_id": "R063", "from_decision": "ok", "to_decision": "fix"},
+    {"card_id": "R080", "from_decision": "ok", "to_decision": "fix"},
+    {"card_id": "R086", "from_decision": "ok", "to_decision": "fix"},
+    {"card_id": "R101", "from_decision": "ok", "to_decision": "fix"}
+  ]
+}

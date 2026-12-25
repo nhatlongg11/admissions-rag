@@ -1,0 +1,1829 @@
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3269
+slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 512, memory_seq_rm [512, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 1536, memory_seq_rm [1536, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 2560, memory_seq_rm [2560, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 3072, memory_seq_rm [3072, end)
+slot      release: id  0 | task 0 | stop processing: n_tokens = 3352, truncated = 0
+[GIN] 2026/12/23 - 09:57:17 | 200 |   26.95s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 91 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3346
+slot   operator(): id  0 | task 91 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 91 | stop processing: n_tokens = 3423, truncated = 0
+[GIN] 2026/12/23 - 09:57:22 | 200 |    2.84s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 175 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3392
+slot   operator(): id  0 | task 175 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 175 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 175 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 175 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 175 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 175 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 175 | stop processing: n_tokens = 3480, truncated = 0
+[GIN] 2026/12/23 - 09:57:28 | 200 |    3.04s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 270 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3159
+slot   operator(): id  0 | task 270 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 270 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 270 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 270 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 270 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 270 | stop processing: n_tokens = 3279, truncated = 0
+[GIN] 2026/12/23 - 09:57:33 | 200 |     3.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 396 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3218
+slot   operator(): id  0 | task 396 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 396 | stop processing: n_tokens = 3313, truncated = 0
+[GIN] 2026/12/23 - 09:57:38 | 200 |    3.07s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 497 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3711
+slot   operator(): id  0 | task 497 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 497 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 497 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 497 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 497 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 497 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 497 | stop processing: n_tokens = 3848, truncated = 0
+[GIN] 2026/12/23 - 09:57:44 | 200 |    4.03s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 641 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3926
+slot   operator(): id  0 | task 641 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 641 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 641 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 641 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 641 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 641 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 641 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 641 | stop processing: n_tokens = 3991, truncated = 0
+[GIN] 2026/12/23 - 09:57:49 | 200 |    2.98s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 714 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3148
+slot   operator(): id  0 | task 714 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 714 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 714 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 714 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 714 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 714 | stop processing: n_tokens = 3219, truncated = 0
+[GIN] 2026/12/23 - 09:57:54 | 200 |    2.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 791 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3730
+slot   operator(): id  0 | task 791 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 791 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 791 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 791 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 791 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 791 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 791 | stop processing: n_tokens = 3821, truncated = 0
+[GIN] 2026/12/23 - 09:57:59 | 200 |    3.27s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 889 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3106
+slot   operator(): id  0 | task 889 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 889 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 889 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 889 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 889 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 889 | stop processing: n_tokens = 3188, truncated = 0
+[GIN] 2026/12/23 - 09:58:04 | 200 |    2.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 977 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3420
+slot   operator(): id  0 | task 977 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 977 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 977 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 977 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 977 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 977 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 977 | stop processing: n_tokens = 3483, truncated = 0
+[GIN] 2026/12/23 - 09:58:09 | 200 |     2.6s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1047 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3467
+slot   operator(): id  0 | task 1047 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1047 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1047 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1047 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1047 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1047 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 1047 | stop processing: n_tokens = 3524, truncated = 0
+[GIN] 2026/12/23 - 09:58:13 | 200 |    2.55s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1111 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3121
+slot   operator(): id  0 | task 1111 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1111 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1111 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1111 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1111 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1111 | stop processing: n_tokens = 3212, truncated = 0
+[GIN] 2026/12/23 - 09:58:18 | 200 |    2.95s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1208 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3971
+slot   operator(): id  0 | task 1208 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1208 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1208 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1208 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1208 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1208 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 1208 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 1208 | stop processing: n_tokens = 4025, truncated = 0
+[GIN] 2026/12/23 - 09:58:23 | 200 |     2.8s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1270 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3421
+slot   operator(): id  0 | task 1270 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1270 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1270 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1270 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1270 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1270 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 1270 | stop processing: n_tokens = 3510, truncated = 0
+[GIN] 2026/12/23 - 09:58:28 | 200 |    3.06s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1366 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3215
+slot   operator(): id  0 | task 1366 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1366 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1366 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1366 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1366 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1366 | stop processing: n_tokens = 3329, truncated = 0
+[GIN] 2026/12/23 - 09:58:34 | 200 |     3.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1486 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3057
+slot   operator(): id  0 | task 1486 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1486 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1486 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1486 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1486 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1486 | stop processing: n_tokens = 3131, truncated = 0
+[GIN] 2026/12/23 - 09:58:39 | 200 |    2.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1566 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3265
+slot   operator(): id  0 | task 1566 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1566 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1566 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1566 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1566 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1566 | stop processing: n_tokens = 3318, truncated = 0
+[GIN] 2026/12/23 - 09:58:43 | 200 |    2.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1625 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3191
+slot   operator(): id  0 | task 1625 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1625 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1625 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1625 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1625 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1625 | stop processing: n_tokens = 3277, truncated = 0
+[GIN] 2026/12/23 - 09:58:48 | 200 |    2.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1717 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3585
+slot   operator(): id  0 | task 1717 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1717 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1717 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1717 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1717 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1717 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 1717 | stop processing: n_tokens = 3695, truncated = 0
+[GIN] 2026/12/23 - 09:58:54 | 200 |    3.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1834 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3207
+slot   operator(): id  0 | task 1834 | cached n_tokens = 784, memory_seq_rm [784, end)
+slot   operator(): id  0 | task 1834 | cached n_tokens = 1296, memory_seq_rm [1296, end)
+slot   operator(): id  0 | task 1834 | cached n_tokens = 1808, memory_seq_rm [1808, end)
+slot   operator(): id  0 | task 1834 | cached n_tokens = 2320, memory_seq_rm [2320, end)
+slot   operator(): id  0 | task 1834 | cached n_tokens = 2832, memory_seq_rm [2832, end)
+slot      release: id  0 | task 1834 | stop processing: n_tokens = 3290, truncated = 0
+[GIN] 2026/12/23 - 09:58:59 | 200 |    2.88s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1923 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3254
+slot   operator(): id  0 | task 1923 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1923 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1923 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1923 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1923 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1923 | stop processing: n_tokens = 3344, truncated = 0
+[GIN] 2026/12/23 - 09:59:04 | 200 |    2.99s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2019 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3136
+slot   operator(): id  0 | task 2019 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2019 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2019 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2019 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2019 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2019 | stop processing: n_tokens = 3240, truncated = 0
+[GIN] 2026/12/23 - 09:59:09 | 200 |    3.19s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2129 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3081
+slot   operator(): id  0 | task 2129 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2129 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2129 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2129 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2129 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2129 | stop processing: n_tokens = 3141, truncated = 0
+[GIN] 2026/12/23 - 09:59:13 | 200 |     2.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2195 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3523
+slot   operator(): id  0 | task 2195 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2195 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2195 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2195 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2195 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2195 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2195 | stop processing: n_tokens = 3613, truncated = 0
+[GIN] 2026/12/23 - 09:59:18 | 200 |    3.12s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2292 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3660
+slot   operator(): id  0 | task 2292 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2292 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2292 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2292 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2292 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2292 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2292 | stop processing: n_tokens = 3783, truncated = 0
+[GIN] 2026/12/23 - 09:59:24 | 200 |    3.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2422 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3143
+slot   operator(): id  0 | task 2422 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2422 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2422 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2422 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2422 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2422 | stop processing: n_tokens = 3257, truncated = 0
+[GIN] 2026/12/23 - 09:59:30 | 200 |    3.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2542 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3772
+slot   operator(): id  0 | task 2542 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2542 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2542 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2542 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2542 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2542 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2542 | stop processing: n_tokens = 3902, truncated = 0
+[GIN] 2026/12/23 - 09:59:36 | 200 |    3.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2679 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3444
+slot   operator(): id  0 | task 2679 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2679 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2679 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2679 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2679 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2679 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2679 | stop processing: n_tokens = 3498, truncated = 0
+[GIN] 2026/12/23 - 09:59:40 | 200 |    2.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2740 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2904
+slot   operator(): id  0 | task 2740 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2740 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2740 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2740 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2740 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2740 | stop processing: n_tokens = 3003, truncated = 0
+[GIN] 2026/12/23 - 09:59:45 | 200 |    2.99s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2845 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3754
+slot   operator(): id  0 | task 2845 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2845 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2845 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2845 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2845 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2845 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2845 | stop processing: n_tokens = 3798, truncated = 0
+[GIN] 2026/12/23 - 09:59:50 | 200 |    2.53s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T09:59:52.630+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4112 keep=4 new=2050
+slot   operator(): id  0 | task 2896 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 2896 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 2896 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 2896 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 2896 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 2896 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 09:59:58 | 200 |    5.44s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:00:00.134+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4629 keep=4 new=2050
+slot   operator(): id  0 | task 3156 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 3156 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 3156 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 3156 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 3156 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 3156 | stop processing: n_tokens = 2198, truncated = 0
+[GIN] 2026/12/23 - 10:00:03 | 200 |    3.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3309 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 362
+slot   operator(): id  0 | task 3309 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot      release: id  0 | task 3309 | stop processing: n_tokens = 411, truncated = 0
+[GIN] 2026/12/23 - 10:00:06 | 200 |    1.12s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3360 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3953
+slot   operator(): id  0 | task 3360 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 3360 | cached n_tokens = 536, memory_seq_rm [536, end)
+slot   operator(): id  0 | task 3360 | cached n_tokens = 1048, memory_seq_rm [1048, end)
+slot   operator(): id  0 | task 3360 | cached n_tokens = 1560, memory_seq_rm [1560, end)
+slot   operator(): id  0 | task 3360 | cached n_tokens = 2072, memory_seq_rm [2072, end)
+slot   operator(): id  0 | task 3360 | cached n_tokens = 2584, memory_seq_rm [2584, end)
+slot   operator(): id  0 | task 3360 | cached n_tokens = 3096, memory_seq_rm [3096, end)
+slot   operator(): id  0 | task 3360 | cached n_tokens = 3608, memory_seq_rm [3608, end)
+slot      release: id  0 | task 3360 | stop processing: n_tokens = 4075, truncated = 0
+[GIN] 2026/12/23 - 10:00:13 | 200 |    4.22s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3491 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3718
+slot   operator(): id  0 | task 3491 | cached n_tokens = 768, memory_seq_rm [768, end)
+slot   operator(): id  0 | task 3491 | cached n_tokens = 1280, memory_seq_rm [1280, end)
+slot   operator(): id  0 | task 3491 | cached n_tokens = 1792, memory_seq_rm [1792, end)
+slot   operator(): id  0 | task 3491 | cached n_tokens = 2304, memory_seq_rm [2304, end)
+slot   operator(): id  0 | task 3491 | cached n_tokens = 2816, memory_seq_rm [2816, end)
+slot   operator(): id  0 | task 3491 | cached n_tokens = 3328, memory_seq_rm [3328, end)
+slot      release: id  0 | task 3491 | stop processing: n_tokens = 3786, truncated = 0
+[GIN] 2026/12/23 - 10:00:18 | 200 |    2.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3566 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4039
+slot   operator(): id  0 | task 3566 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 3566 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 3566 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 3566 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 3566 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 3566 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 3566 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 3566 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 3566 | stop processing: n_tokens = 2054, truncated = 1
+[GIN] 2026/12/23 - 10:00:23 | 200 |    2.96s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3634 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2788
+slot   operator(): id  0 | task 3634 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 3634 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 3634 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 3634 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 3634 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 3634 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot      release: id  0 | task 3634 | stop processing: n_tokens = 2871, truncated = 0
+[GIN] 2026/12/23 - 10:00:28 | 200 |    2.98s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:00:30.432+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4397 keep=4 new=2050
+slot   operator(): id  0 | task 3724 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 3724 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 3724 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 3724 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 3724 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 3724 | stop processing: n_tokens = 2135, truncated = 0
+[GIN] 2026/12/23 - 10:00:33 | 200 |     2.6s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3814 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 240
+slot   operator(): id  0 | task 3814 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot      release: id  0 | task 3814 | stop processing: n_tokens = 261, truncated = 0
+[GIN] 2026/12/23 - 10:00:35 | 200 |    611ms |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3837 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3498
+slot   operator(): id  0 | task 3837 | cached n_tokens = 772, memory_seq_rm [772, end)
+slot   operator(): id  0 | task 3837 | cached n_tokens = 1284, memory_seq_rm [1284, end)
+slot   operator(): id  0 | task 3837 | cached n_tokens = 1796, memory_seq_rm [1796, end)
+slot   operator(): id  0 | task 3837 | cached n_tokens = 2308, memory_seq_rm [2308, end)
+slot   operator(): id  0 | task 3837 | cached n_tokens = 2820, memory_seq_rm [2820, end)
+slot   operator(): id  0 | task 3837 | cached n_tokens = 3332, memory_seq_rm [3332, end)
+slot      release: id  0 | task 3837 | stop processing: n_tokens = 3584, truncated = 0
+[GIN] 2026/12/23 - 10:00:40 | 200 |    3.11s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3930 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3985
+slot   operator(): id  0 | task 3930 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 3930 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 3930 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 3930 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 3930 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 3930 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 3930 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 3930 | stop processing: n_tokens = 4094, truncated = 0
+[GIN] 2026/12/23 - 10:00:46 | 200 |    3.85s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:00:48.897+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4345 keep=4 new=2050
+slot   operator(): id  0 | task 4047 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 4047 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4047 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4047 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4047 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 4047 | stop processing: n_tokens = 2152, truncated = 0
+[GIN] 2026/12/23 - 10:00:51 | 200 |    2.99s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4154 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3794
+slot   operator(): id  0 | task 4154 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4154 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4154 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4154 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 4154 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 4154 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 4154 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 4154 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 4154 | stop processing: n_tokens = 3901, truncated = 0
+[GIN] 2026/12/23 - 10:00:57 | 200 |    4.04s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4270 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4088
+slot   operator(): id  0 | task 4270 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 4270 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 4270 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 4270 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 4270 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 4270 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 4270 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 4270 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 4270 | stop processing: n_tokens = 2112, truncated = 1
+[GIN] 2026/12/23 - 10:01:03 | 200 |    3.14s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4347 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 338
+slot   operator(): id  0 | task 4347 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot      release: id  0 | task 4347 | stop processing: n_tokens = 425, truncated = 0
+[GIN] 2026/12/23 - 10:01:06 | 200 |    1.73s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4436 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3703
+slot   operator(): id  0 | task 4436 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 4436 | cached n_tokens = 536, memory_seq_rm [536, end)
+slot   operator(): id  0 | task 4436 | cached n_tokens = 1048, memory_seq_rm [1048, end)
+slot   operator(): id  0 | task 4436 | cached n_tokens = 1560, memory_seq_rm [1560, end)
+slot   operator(): id  0 | task 4436 | cached n_tokens = 2072, memory_seq_rm [2072, end)
+slot   operator(): id  0 | task 4436 | cached n_tokens = 2584, memory_seq_rm [2584, end)
+slot   operator(): id  0 | task 4436 | cached n_tokens = 3096, memory_seq_rm [3096, end)
+slot   operator(): id  0 | task 4436 | cached n_tokens = 3608, memory_seq_rm [3608, end)
+slot      release: id  0 | task 4436 | stop processing: n_tokens = 3747, truncated = 0
+[GIN] 2026/12/23 - 10:01:11 | 200 |    2.78s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:01:13.912+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4176 keep=4 new=2050
+slot   operator(): id  0 | task 4489 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 4489 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4489 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4489 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4489 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 4489 | stop processing: n_tokens = 2157, truncated = 0
+[GIN] 2026/12/23 - 10:01:16 | 200 |    3.07s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4601 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 262
+slot   operator(): id  0 | task 4601 | cached n_tokens = 87, memory_seq_rm [87, end)
+slot      release: id  0 | task 4601 | stop processing: n_tokens = 323, truncated = 0
+[GIN] 2026/12/23 - 10:01:20 | 200 |    1.25s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4664 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3791
+slot   operator(): id  0 | task 4664 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 4664 | cached n_tokens = 536, memory_seq_rm [536, end)
+slot   operator(): id  0 | task 4664 | cached n_tokens = 1048, memory_seq_rm [1048, end)
+slot   operator(): id  0 | task 4664 | cached n_tokens = 1560, memory_seq_rm [1560, end)
+slot   operator(): id  0 | task 4664 | cached n_tokens = 2072, memory_seq_rm [2072, end)
+slot   operator(): id  0 | task 4664 | cached n_tokens = 2584, memory_seq_rm [2584, end)
+slot   operator(): id  0 | task 4664 | cached n_tokens = 3096, memory_seq_rm [3096, end)
+slot   operator(): id  0 | task 4664 | cached n_tokens = 3608, memory_seq_rm [3608, end)
+slot      release: id  0 | task 4664 | stop processing: n_tokens = 3868, truncated = 0
+[GIN] 2026/12/23 - 10:01:25 | 200 |    3.47s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4750 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3868
+slot   operator(): id  0 | task 4750 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 4750 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 4750 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 4750 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 4750 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 4750 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 4750 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 4750 | stop processing: n_tokens = 3921, truncated = 0
+[GIN] 2026/12/23 - 10:01:30 | 200 |    2.77s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4811 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3620
+slot   operator(): id  0 | task 4811 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 4811 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 4811 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 4811 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 4811 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 4811 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 4811 | stop processing: n_tokens = 3690, truncated = 0
+[GIN] 2026/12/23 - 10:01:35 | 200 |    2.91s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:01:37.778+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4114 keep=4 new=2050
+slot   operator(): id  0 | task 4888 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 4888 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4888 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4888 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4888 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 4888 | stop processing: n_tokens = 2261, truncated = 0
+[GIN] 2026/12/23 - 10:01:42 | 200 |    4.81s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5104 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4000
+slot   operator(): id  0 | task 5104 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5104 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5104 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5104 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 5104 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 5104 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 5104 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 5104 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 5104 | stop processing: n_tokens = 4054, truncated = 0
+[GIN] 2026/12/23 - 10:01:47 | 200 |     3.2s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5167 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3891
+slot   operator(): id  0 | task 5167 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 5167 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 5167 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 5167 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 5167 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 5167 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 5167 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 5167 | stop processing: n_tokens = 3952, truncated = 0
+[GIN] 2026/12/23 - 10:01:52 | 200 |    2.96s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5236 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3595
+slot   operator(): id  0 | task 5236 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 5236 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 5236 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 5236 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 5236 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 5236 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 5236 | stop processing: n_tokens = 3660, truncated = 0
+[GIN] 2026/12/23 - 10:01:57 | 200 |    2.85s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:01:59.850+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4345 keep=4 new=2050
+slot   operator(): id  0 | task 5308 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 5308 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5308 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5308 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5308 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 5308 | stop processing: n_tokens = 2183, truncated = 0
+[GIN] 2026/12/23 - 10:02:03 | 200 |    3.46s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5446 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3508
+slot   operator(): id  0 | task 5446 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5446 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5446 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5446 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 5446 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 5446 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 5446 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot      release: id  0 | task 5446 | stop processing: n_tokens = 3595, truncated = 0
+[GIN] 2026/12/23 - 10:02:08 | 200 |    3.48s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5541 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3387
+slot   operator(): id  0 | task 5541 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 5541 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 5541 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 5541 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 5541 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 5541 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 5541 | stop processing: n_tokens = 3524, truncated = 0
+[GIN] 2026/12/23 - 10:02:14 | 200 |    3.96s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:02:16.951+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4600 keep=4 new=2050
+slot   operator(): id  0 | task 5685 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 5685 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5685 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5685 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5685 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 5685 | stop processing: n_tokens = 2303, truncated = 0
+[GIN] 2026/12/23 - 10:02:22 | 200 |    5.55s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5943 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3809
+slot   operator(): id  0 | task 5943 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5943 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5943 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5943 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 5943 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 5943 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 5943 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 5943 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 5943 | stop processing: n_tokens = 3888, truncated = 0
+[GIN] 2026/12/23 - 10:02:28 | 200 |    3.52s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:02:30.140+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5090 keep=4 new=2050
+slot   operator(): id  0 | task 6031 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 6031 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 6031 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 6031 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 6031 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 6031 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 10:02:35 | 200 |    5.57s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:02:37.762+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4903 keep=4 new=2050
+slot   operator(): id  0 | task 6291 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 6291 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 6291 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 6291 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 6291 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 6291 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 10:02:43 | 200 |    5.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6551 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3066
+slot   operator(): id  0 | task 6551 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 6551 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 6551 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 6551 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 6551 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 6551 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot      release: id  0 | task 6551 | stop processing: n_tokens = 3148, truncated = 0
+[GIN] 2026/12/23 - 10:02:48 | 200 |    3.15s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6640 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4005
+slot   operator(): id  0 | task 6640 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6640 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6640 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6640 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6640 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6640 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 6640 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 6640 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 6640 | stop processing: n_tokens = 2061, truncated = 1
+[GIN] 2026/12/23 - 10:02:54 | 200 |    3.77s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6749 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3902
+slot   operator(): id  0 | task 6749 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 6749 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 6749 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 6749 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 6749 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 6749 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 6749 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 6749 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 6749 | stop processing: n_tokens = 3954, truncated = 0
+[GIN] 2026/12/23 - 10:03:00 | 200 |    4.37s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6810 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3921
+slot   operator(): id  0 | task 6810 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6810 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6810 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6810 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6810 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6810 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 6810 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 6810 | stop processing: n_tokens = 4001, truncated = 0
+[GIN] 2026/12/23 - 10:03:06 | 200 |    3.24s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6898 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3740
+slot   operator(): id  0 | task 6898 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6898 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6898 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6898 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6898 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6898 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 6898 | stop processing: n_tokens = 3785, truncated = 0
+[GIN] 2026/12/23 - 10:03:10 | 200 |    2.55s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6950 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3879
+slot   operator(): id  0 | task 6950 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6950 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6950 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6950 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6950 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6950 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 6950 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 6950 | stop processing: n_tokens = 3961, truncated = 0
+[GIN] 2026/12/23 - 10:03:15 | 200 |    3.25s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7040 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3568
+slot   operator(): id  0 | task 7040 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7040 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7040 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7040 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7040 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7040 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 7040 | stop processing: n_tokens = 3669, truncated = 0
+[GIN] 2026/12/23 - 10:03:21 | 200 |    3.47s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7148 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3876
+slot   operator(): id  0 | task 7148 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7148 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7148 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7148 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7148 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7148 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 7148 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 7148 | stop processing: n_tokens = 3938, truncated = 0
+[GIN] 2026/12/23 - 10:03:26 | 200 |    2.91s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7218 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2980
+slot   operator(): id  0 | task 7218 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7218 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7218 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7218 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7218 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7218 | stop processing: n_tokens = 3043, truncated = 0
+[GIN] 2026/12/23 - 10:03:30 | 200 |    2.42s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7287 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3936
+slot   operator(): id  0 | task 7287 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7287 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7287 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7287 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7287 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7287 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 7287 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 7287 | stop processing: n_tokens = 3984, truncated = 0
+[GIN] 2026/12/23 - 10:03:35 | 200 |    2.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7343 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3814
+slot   operator(): id  0 | task 7343 | cached n_tokens = 768, memory_seq_rm [768, end)
+slot   operator(): id  0 | task 7343 | cached n_tokens = 1280, memory_seq_rm [1280, end)
+slot   operator(): id  0 | task 7343 | cached n_tokens = 1792, memory_seq_rm [1792, end)
+slot   operator(): id  0 | task 7343 | cached n_tokens = 2304, memory_seq_rm [2304, end)
+slot   operator(): id  0 | task 7343 | cached n_tokens = 2816, memory_seq_rm [2816, end)
+slot   operator(): id  0 | task 7343 | cached n_tokens = 3328, memory_seq_rm [3328, end)
+slot      release: id  0 | task 7343 | stop processing: n_tokens = 3897, truncated = 0
+[GIN] 2026/12/23 - 10:03:41 | 200 |    3.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7433 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3597
+slot   operator(): id  0 | task 7433 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7433 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7433 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7433 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7433 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7433 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 7433 | stop processing: n_tokens = 3666, truncated = 0
+[GIN] 2026/12/23 - 10:03:46 | 200 |    3.03s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7509 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3684
+slot   operator(): id  0 | task 7509 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7509 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7509 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7509 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7509 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7509 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 7509 | stop processing: n_tokens = 3774, truncated = 0
+[GIN] 2026/12/23 - 10:03:51 | 200 |    3.54s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7606 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3183
+slot   operator(): id  0 | task 7606 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7606 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7606 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7606 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7606 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7606 | stop processing: n_tokens = 3327, truncated = 0
+[GIN] 2026/12/23 - 10:03:57 | 200 |    3.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7756 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3281
+slot   operator(): id  0 | task 7756 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7756 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7756 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7756 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7756 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7756 | stop processing: n_tokens = 3415, truncated = 0
+[GIN] 2026/12/23 - 10:04:03 | 200 |    3.82s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7896 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3019
+slot   operator(): id  0 | task 7896 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7896 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7896 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7896 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7896 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7896 | stop processing: n_tokens = 3099, truncated = 0
+[GIN] 2026/12/23 - 10:04:08 | 200 |    2.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7982 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3255
+slot   operator(): id  0 | task 7982 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7982 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7982 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7982 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7982 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7982 | stop processing: n_tokens = 3310, truncated = 0
+[GIN] 2026/12/23 - 10:04:13 | 200 |    2.47s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8043 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3538
+slot   operator(): id  0 | task 8043 | cached n_tokens = 775, memory_seq_rm [775, end)
+slot   operator(): id  0 | task 8043 | cached n_tokens = 1287, memory_seq_rm [1287, end)
+slot   operator(): id  0 | task 8043 | cached n_tokens = 1799, memory_seq_rm [1799, end)
+slot   operator(): id  0 | task 8043 | cached n_tokens = 2311, memory_seq_rm [2311, end)
+slot   operator(): id  0 | task 8043 | cached n_tokens = 2823, memory_seq_rm [2823, end)
+slot   operator(): id  0 | task 8043 | cached n_tokens = 3335, memory_seq_rm [3335, end)
+slot      release: id  0 | task 8043 | stop processing: n_tokens = 3616, truncated = 0
+[GIN] 2026/12/23 - 10:04:18 | 200 |    3.04s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8128 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2998
+slot   operator(): id  0 | task 8128 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8128 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8128 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8128 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8128 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 8128 | stop processing: n_tokens = 3071, truncated = 0
+[GIN] 2026/12/23 - 10:04:22 | 200 |    2.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8207 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3650
+slot   operator(): id  0 | task 8207 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8207 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8207 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8207 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8207 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8207 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 8207 | stop processing: n_tokens = 3730, truncated = 0
+[GIN] 2026/12/23 - 10:04:28 | 200 |    3.08s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8294 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3455
+slot   operator(): id  0 | task 8294 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8294 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8294 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8294 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8294 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8294 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 8294 | stop processing: n_tokens = 3551, truncated = 0
+[GIN] 2026/12/23 - 10:04:33 | 200 |    3.26s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:04:35.554+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4484 keep=4 new=2050
+slot   operator(): id  0 | task 8397 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 8397 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 8397 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 8397 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 8397 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 8397 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 10:04:41 | 200 |    5.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8657 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 412
+slot   operator(): id  0 | task 8657 | cached n_tokens = 83, memory_seq_rm [83, end)
+slot      release: id  0 | task 8657 | stop processing: n_tokens = 619, truncated = 0
+[GIN] 2026/12/23 - 10:04:46 | 200 |    3.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8866 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3247
+slot   operator(): id  0 | task 8866 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 8866 | cached n_tokens = 536, memory_seq_rm [536, end)
+slot   operator(): id  0 | task 8866 | cached n_tokens = 1048, memory_seq_rm [1048, end)
+slot   operator(): id  0 | task 8866 | cached n_tokens = 1560, memory_seq_rm [1560, end)
+slot   operator(): id  0 | task 8866 | cached n_tokens = 2072, memory_seq_rm [2072, end)
+slot   operator(): id  0 | task 8866 | cached n_tokens = 2584, memory_seq_rm [2584, end)
+slot   operator(): id  0 | task 8866 | cached n_tokens = 3096, memory_seq_rm [3096, end)
+slot      release: id  0 | task 8866 | stop processing: n_tokens = 3331, truncated = 0
+[GIN] 2026/12/23 - 10:04:52 | 200 |    3.35s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8958 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3388
+slot   operator(): id  0 | task 8958 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8958 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8958 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8958 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8958 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8958 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 8958 | stop processing: n_tokens = 3450, truncated = 0
+[GIN] 2026/12/23 - 10:04:57 | 200 |    2.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9027 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3217
+slot   operator(): id  0 | task 9027 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 9027 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 9027 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 9027 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 9027 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 9027 | stop processing: n_tokens = 3297, truncated = 0
+[GIN] 2026/12/23 - 10:05:02 | 200 |    2.86s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9113 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3956
+slot   operator(): id  0 | task 9113 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 9113 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 9113 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 9113 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 9113 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 9113 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 9113 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 9113 | stop processing: n_tokens = 4020, truncated = 0
+[GIN] 2026/12/23 - 10:05:07 | 200 |       3s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9185 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4011
+slot   operator(): id  0 | task 9185 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 9185 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 9185 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 9185 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 9185 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 9185 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 9185 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 9185 | stop processing: n_tokens = 4082, truncated = 0
+[GIN] 2026/12/23 - 10:05:12 | 200 |    3.21s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9264 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3525
+slot   operator(): id  0 | task 9264 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 9264 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 9264 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 9264 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 9264 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 9264 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 9264 | stop processing: n_tokens = 3638, truncated = 0
+[GIN] 2026/12/23 - 10:05:18 | 200 |     3.6s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9384 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4017
+slot   operator(): id  0 | task 9384 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 9384 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 9384 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 9384 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 9384 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 9384 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 9384 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 9384 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 9384 | stop processing: n_tokens = 2054, truncated = 1
+[GIN] 2026/12/23 - 10:05:23 | 200 |    3.38s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:05:25.617+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5112 keep=4 new=2050
+slot   operator(): id  0 | task 9474 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 9474 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 9474 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 9474 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 9474 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 9474 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 10:05:31 | 200 |    5.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9734 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 412
+slot   operator(): id  0 | task 9734 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot      release: id  0 | task 9734 | stop processing: n_tokens = 462, truncated = 0
+[GIN] 2026/12/23 - 10:05:34 | 200 |    1.25s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:05:36.607+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5079 keep=4 new=2050
+slot   operator(): id  0 | task 9786 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 9786 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 9786 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 9786 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 9786 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 9786 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 10:05:42 | 200 |    5.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10046 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 485
+slot   operator(): id  0 | task 10046 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot      release: id  0 | task 10046 | stop processing: n_tokens = 536, truncated = 0
+[GIN] 2026/12/23 - 10:05:45 | 200 |    1.27s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:05:47.541+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5219 keep=4 new=2050
+slot   operator(): id  0 | task 10099 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 10099 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 10099 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 10099 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 10099 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 10099 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 10:05:53 | 200 |    5.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10359 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 412
+slot   operator(): id  0 | task 10359 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot      release: id  0 | task 10359 | stop processing: n_tokens = 462, truncated = 0
+[GIN] 2026/12/23 - 10:05:56 | 200 |    1.18s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:05:58.396+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5049 keep=4 new=2050
+slot   operator(): id  0 | task 10411 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 10411 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 10411 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 10411 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 10411 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 10411 | stop processing: n_tokens = 2286, truncated = 0
+[GIN] 2026/12/23 - 10:06:03 | 200 |    5.19s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:06:05.668+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4501 keep=4 new=2050
+slot   operator(): id  0 | task 10652 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 10652 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 10652 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 10652 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 10652 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 10652 | stop processing: n_tokens = 2274, truncated = 0
+[GIN] 2026/12/23 - 10:06:10 | 200 |    5.03s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:06:12.749+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4350 keep=4 new=2050
+slot   operator(): id  0 | task 10881 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 10881 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 10881 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 10881 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 10881 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 10881 | stop processing: n_tokens = 2158, truncated = 0
+[GIN] 2026/12/23 - 10:06:15 | 200 |    3.04s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10994 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3525
+slot   operator(): id  0 | task 10994 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 10994 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 10994 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 10994 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 10994 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 10994 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 10994 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot      release: id  0 | task 10994 | stop processing: n_tokens = 3661, truncated = 0
+[GIN] 2026/12/23 - 10:06:22 | 200 |    4.38s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11138 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3802
+slot   operator(): id  0 | task 11138 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 11138 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 11138 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 11138 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 11138 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 11138 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 11138 | stop processing: n_tokens = 3877, truncated = 0
+[GIN] 2026/12/23 - 10:06:27 | 200 |     3.1s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11220 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3662
+slot   operator(): id  0 | task 11220 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 11220 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 11220 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 11220 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 11220 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 11220 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 11220 | stop processing: n_tokens = 3727, truncated = 0
+[GIN] 2026/12/23 - 10:06:32 | 200 |    2.85s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 11292 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3863
+slot   operator(): id  0 | task 11292 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 11292 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 11292 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 11292 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 11292 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 11292 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 11292 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 11292 | stop processing: n_tokens = 3936, truncated = 0
+[GIN] 2026/12/23 - 10:06:37 | 200 |    3.14s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:06:39.594+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4103 keep=4 new=2050
+slot   operator(): id  0 | task 11373 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 11373 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 11373 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 11373 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 11373 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 11373 | stop processing: n_tokens = 2177, truncated = 0
+[GIN] 2026/12/23 - 10:06:42 | 200 |    3.42s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:06:45.078+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4122 keep=4 new=2050
+slot   operator(): id  0 | task 11505 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 11505 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 11505 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 11505 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 11505 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 11505 | stop processing: n_tokens = 2220, truncated = 0
+[GIN] 2026/12/23 - 10:06:49 | 200 |     4.1s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3269
+slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 512, memory_seq_rm [512, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 1536, memory_seq_rm [1536, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 2560, memory_seq_rm [2560, end)
+slot   operator(): id  0 | task 0 | cached n_tokens = 3072, memory_seq_rm [3072, end)
+slot      release: id  0 | task 0 | stop processing: n_tokens = 3352, truncated = 0
+[GIN] 2026/12/23 - 10:08:22 | 200 |    1m10s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 91 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3346
+slot   operator(): id  0 | task 91 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 91 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 91 | stop processing: n_tokens = 3497, truncated = 0
+[GIN] 2026/12/23 - 10:09:00 | 200 |   35.97s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 249 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3392
+slot   operator(): id  0 | task 249 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 249 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 249 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 249 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 249 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 249 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 249 | stop processing: n_tokens = 3435, truncated = 0
+[GIN] 2026/12/23 - 10:09:17 | 200 |   14.31s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 299 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3159
+slot   operator(): id  0 | task 299 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 299 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 299 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 299 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 299 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 299 | stop processing: n_tokens = 3250, truncated = 0
+[GIN] 2026/12/23 - 10:09:42 | 200 |   22.94s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 396 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3218
+slot   operator(): id  0 | task 396 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 396 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 396 | stop processing: n_tokens = 3345, truncated = 0
+[GIN] 2026/12/23 - 10:10:15 | 200 |   30.96s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 529 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3711
+slot   operator(): id  0 | task 529 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 529 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 529 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 529 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 529 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 529 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 529 | stop processing: n_tokens = 3857, truncated = 0
+[GIN] 2026/12/23 - 10:10:54 | 200 |    36.7s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 682 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3926
+slot   operator(): id  0 | task 682 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 682 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 682 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 682 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 682 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 682 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 682 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 682 | stop processing: n_tokens = 3982, truncated = 0
+[GIN] 2026/12/23 - 10:11:14 | 200 |   18.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 746 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3148
+slot   operator(): id  0 | task 746 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 746 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 746 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 746 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 746 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 746 | stop processing: n_tokens = 3236, truncated = 0
+[GIN] 2026/12/23 - 10:11:38 | 200 |   21.96s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 840 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3730
+slot   operator(): id  0 | task 840 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 840 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 840 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 840 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 840 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 840 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 840 | stop processing: n_tokens = 3833, truncated = 0
+[GIN] 2026/12/23 - 10:12:08 | 200 |   27.63s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 950 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3106
+slot   operator(): id  0 | task 950 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 950 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 950 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 950 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 950 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 950 | stop processing: n_tokens = 3263, truncated = 0
+[GIN] 2026/12/23 - 10:12:45 | 200 |   35.17s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1113 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3420
+slot   operator(): id  0 | task 1113 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1113 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1113 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1113 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1113 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1113 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 1113 | stop processing: n_tokens = 3513, truncated = 0
+[GIN] 2026/12/23 - 10:13:12 | 200 |   24.29s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1213 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3467
+slot   operator(): id  0 | task 1213 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1213 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1213 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1213 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1213 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1213 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 1213 | stop processing: n_tokens = 3555, truncated = 0
+[GIN] 2026/12/23 - 10:13:37 | 200 |   23.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1308 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3121
+slot   operator(): id  0 | task 1308 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1308 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1308 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1308 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1308 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1308 | stop processing: n_tokens = 3194, truncated = 0
+[GIN] 2026/12/23 - 10:13:58 | 200 |   18.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1387 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3971
+slot   operator(): id  0 | task 1387 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1387 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1387 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1387 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1387 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1387 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 1387 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 1387 | stop processing: n_tokens = 4055, truncated = 0
+[GIN] 2026/12/23 - 10:14:25 | 200 |   24.68s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1479 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3421
+slot   operator(): id  0 | task 1479 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1479 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1479 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1479 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1479 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1479 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 1479 | stop processing: n_tokens = 3524, truncated = 0
+[GIN] 2026/12/23 - 10:14:53 | 200 |   26.31s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1589 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3215
+slot   operator(): id  0 | task 1589 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1589 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1589 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1589 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1589 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1589 | stop processing: n_tokens = 3368, truncated = 0
+[GIN] 2026/12/23 - 10:15:31 | 200 |   35.24s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1748 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3057
+slot   operator(): id  0 | task 1748 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1748 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1748 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1748 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1748 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1748 | stop processing: n_tokens = 3128, truncated = 0
+[GIN] 2026/12/23 - 10:15:52 | 200 |   18.88s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1825 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3265
+slot   operator(): id  0 | task 1825 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1825 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1825 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1825 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1825 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1825 | stop processing: n_tokens = 3321, truncated = 0
+[GIN] 2026/12/23 - 10:16:10 | 200 |   15.99s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1887 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3191
+slot   operator(): id  0 | task 1887 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1887 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1887 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1887 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1887 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 1887 | stop processing: n_tokens = 3278, truncated = 0
+[GIN] 2026/12/23 - 10:16:34 | 200 |   22.66s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 1980 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3585
+slot   operator(): id  0 | task 1980 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 1980 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 1980 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 1980 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 1980 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 1980 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 1980 | stop processing: n_tokens = 3662, truncated = 0
+[GIN] 2026/12/23 - 10:16:59 | 200 |   22.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2064 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3207
+slot   operator(): id  0 | task 2064 | cached n_tokens = 784, memory_seq_rm [784, end)
+slot   operator(): id  0 | task 2064 | cached n_tokens = 1296, memory_seq_rm [1296, end)
+slot   operator(): id  0 | task 2064 | cached n_tokens = 1808, memory_seq_rm [1808, end)
+slot   operator(): id  0 | task 2064 | cached n_tokens = 2320, memory_seq_rm [2320, end)
+slot   operator(): id  0 | task 2064 | cached n_tokens = 2832, memory_seq_rm [2832, end)
+slot      release: id  0 | task 2064 | stop processing: n_tokens = 3288, truncated = 0
+[GIN] 2026/12/23 - 10:17:22 | 200 |   20.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2151 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3254
+slot   operator(): id  0 | task 2151 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2151 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2151 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2151 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2151 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2151 | stop processing: n_tokens = 3318, truncated = 0
+[GIN] 2026/12/23 - 10:17:41 | 200 |   17.18s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2221 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3136
+slot   operator(): id  0 | task 2221 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2221 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2221 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2221 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2221 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2221 | stop processing: n_tokens = 3237, truncated = 0
+[GIN] 2026/12/23 - 10:18:08 | 200 |   24.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2328 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3081
+slot   operator(): id  0 | task 2328 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2328 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2328 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2328 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2328 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2328 | stop processing: n_tokens = 3147, truncated = 0
+[GIN] 2026/12/23 - 10:18:27 | 200 |   17.47s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2400 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3523
+slot   operator(): id  0 | task 2400 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2400 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2400 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2400 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2400 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2400 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2400 | stop processing: n_tokens = 3627, truncated = 0
+[GIN] 2026/12/23 - 10:18:56 | 200 |    26.5s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2511 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3660
+slot   operator(): id  0 | task 2511 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2511 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2511 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2511 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2511 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2511 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2511 | stop processing: n_tokens = 3721, truncated = 0
+[GIN] 2026/12/23 - 10:19:17 | 200 |   18.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2579 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3143
+slot   operator(): id  0 | task 2579 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2579 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2579 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2579 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2579 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2579 | stop processing: n_tokens = 3224, truncated = 0
+[GIN] 2026/12/23 - 10:19:39 | 200 |   20.72s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2666 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3772
+slot   operator(): id  0 | task 2666 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2666 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2666 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2666 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2666 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2666 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2666 | stop processing: n_tokens = 3906, truncated = 0
+[GIN] 2026/12/23 - 10:20:16 | 200 |   34.33s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2807 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3444
+slot   operator(): id  0 | task 2807 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2807 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2807 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2807 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2807 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2807 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2807 | stop processing: n_tokens = 3533, truncated = 0
+[GIN] 2026/12/23 - 10:20:42 | 200 |   23.59s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2903 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2904
+slot   operator(): id  0 | task 2903 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2903 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2903 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2903 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2903 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 2903 | stop processing: n_tokens = 2977, truncated = 0
+[GIN] 2026/12/23 - 10:21:02 | 200 |   18.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 2982 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3754
+slot   operator(): id  0 | task 2982 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 2982 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 2982 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 2982 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 2982 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 2982 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 2982 | stop processing: n_tokens = 3832, truncated = 0
+[GIN] 2026/12/23 - 10:21:26 | 200 |   22.17s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:21:28.963+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4112 keep=4 new=2050
+slot   operator(): id  0 | task 3067 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 3067 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 3067 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 3067 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 3067 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 3067 | stop processing: n_tokens = 2234, truncated = 0
+[GIN] 2026/12/23 - 10:22:03 | 200 |   34.72s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:22:05.756+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4629 keep=4 new=2050
+slot   operator(): id  0 | task 3256 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 3256 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 3256 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 3256 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 3256 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 3256 | stop processing: n_tokens = 2096, truncated = 0
+[GIN] 2026/12/23 - 10:22:17 | 200 |   11.68s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3307 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3953
+slot   operator(): id  0 | task 3307 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 3307 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 3307 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 3307 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 3307 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 3307 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 3307 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 3307 | stop processing: n_tokens = 4070, truncated = 0
+[GIN] 2026/12/23 - 10:22:52 | 200 |   32.58s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3432 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3718
+slot   operator(): id  0 | task 3432 | cached n_tokens = 768, memory_seq_rm [768, end)
+slot   operator(): id  0 | task 3432 | cached n_tokens = 1280, memory_seq_rm [1280, end)
+slot   operator(): id  0 | task 3432 | cached n_tokens = 1792, memory_seq_rm [1792, end)
+slot   operator(): id  0 | task 3432 | cached n_tokens = 2304, memory_seq_rm [2304, end)
+slot   operator(): id  0 | task 3432 | cached n_tokens = 2816, memory_seq_rm [2816, end)
+slot   operator(): id  0 | task 3432 | cached n_tokens = 3328, memory_seq_rm [3328, end)
+slot      release: id  0 | task 3432 | stop processing: n_tokens = 3789, truncated = 0
+[GIN] 2026/12/23 - 10:23:15 | 200 |   21.51s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3510 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4039
+slot   operator(): id  0 | task 3510 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 3510 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 3510 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 3510 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 3510 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 3510 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 3510 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 3510 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 3510 | stop processing: n_tokens = 2069, truncated = 1
+[GIN] 2026/12/23 - 10:23:40 | 200 |   22.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3593 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2788
+slot   operator(): id  0 | task 3593 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 3593 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 3593 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 3593 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 3593 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 3593 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot      release: id  0 | task 3593 | stop processing: n_tokens = 2863, truncated = 0
+[GIN] 2026/12/23 - 10:24:02 | 200 |   20.02s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:24:04.771+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4397 keep=4 new=2050
+slot   operator(): id  0 | task 3675 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 3675 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 3675 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 3675 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 3675 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 3675 | stop processing: n_tokens = 2155, truncated = 0
+[GIN] 2026/12/23 - 10:24:26 | 200 |   21.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3785 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3498
+slot   operator(): id  0 | task 3785 | cached n_tokens = 772, memory_seq_rm [772, end)
+slot   operator(): id  0 | task 3785 | cached n_tokens = 1284, memory_seq_rm [1284, end)
+slot   operator(): id  0 | task 3785 | cached n_tokens = 1796, memory_seq_rm [1796, end)
+slot   operator(): id  0 | task 3785 | cached n_tokens = 2308, memory_seq_rm [2308, end)
+slot   operator(): id  0 | task 3785 | cached n_tokens = 2820, memory_seq_rm [2820, end)
+slot   operator(): id  0 | task 3785 | cached n_tokens = 3332, memory_seq_rm [3332, end)
+slot      release: id  0 | task 3785 | stop processing: n_tokens = 3627, truncated = 0
+[GIN] 2026/12/23 - 10:25:00 | 200 |   31.89s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 3921 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3985
+slot   operator(): id  0 | task 3921 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 3921 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 3921 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 3921 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 3921 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 3921 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 3921 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 3921 | stop processing: n_tokens = 4083, truncated = 0
+[GIN] 2026/12/23 - 10:25:30 | 200 |   28.43s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:25:32.868+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4345 keep=4 new=2050
+slot   operator(): id  0 | task 4027 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 4027 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4027 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4027 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4027 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 4027 | stop processing: n_tokens = 2109, truncated = 0
+[GIN] 2026/12/23 - 10:25:46 | 200 |   13.87s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4091 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3794
+slot   operator(): id  0 | task 4091 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4091 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4091 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4091 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 4091 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 4091 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 4091 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 4091 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 4091 | stop processing: n_tokens = 3903, truncated = 0
+[GIN] 2026/12/23 - 10:26:20 | 200 |   31.76s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4209 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4088
+slot   operator(): id  0 | task 4209 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 4209 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 4209 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 4209 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 4209 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 4209 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 4209 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 4209 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 4209 | stop processing: n_tokens = 2159, truncated = 1
+[GIN] 2026/12/23 - 10:26:53 | 200 |   30.65s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4333 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3703
+slot   operator(): id  0 | task 4333 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4333 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4333 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4333 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 4333 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 4333 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 4333 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 4333 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 4333 | stop processing: n_tokens = 3825, truncated = 0
+[GIN] 2026/12/23 - 10:27:28 | 200 |   33.19s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:27:30.633+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4176 keep=4 new=2050
+slot   operator(): id  0 | task 4464 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 4464 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4464 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4464 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4464 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 4464 | stop processing: n_tokens = 2108, truncated = 0
+[GIN] 2026/12/23 - 10:27:44 | 200 |   14.08s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4527 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3791
+slot   operator(): id  0 | task 4527 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4527 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4527 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4527 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 4527 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 4527 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 4527 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 4527 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 4527 | stop processing: n_tokens = 3879, truncated = 0
+[GIN] 2026/12/23 - 10:28:14 | 200 |   28.04s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4624 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3868
+slot   operator(): id  0 | task 4624 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 4624 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 4624 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 4624 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 4624 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 4624 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 4624 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 4624 | stop processing: n_tokens = 3954, truncated = 0
+[GIN] 2026/12/23 - 10:28:42 | 200 |   25.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4718 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3620
+slot   operator(): id  0 | task 4718 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 4718 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 4718 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 4718 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 4718 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 4718 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 4718 | stop processing: n_tokens = 3677, truncated = 0
+[GIN] 2026/12/23 - 10:29:02 | 200 |   17.61s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:29:04.341+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4114 keep=4 new=2050
+slot   operator(): id  0 | task 4782 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 4782 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4782 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4782 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4782 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 4782 | stop processing: n_tokens = 2123, truncated = 0
+[GIN] 2026/12/23 - 10:29:20 | 200 |   16.24s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4860 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4000
+slot   operator(): id  0 | task 4860 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 4860 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 4860 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 4860 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 4860 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 4860 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 4860 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 4860 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 4860 | stop processing: n_tokens = 4068, truncated = 0
+[GIN] 2026/12/23 - 10:29:45 | 200 |   22.52s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 4937 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3891
+slot   operator(): id  0 | task 4937 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 4937 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 4937 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 4937 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 4937 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 4937 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 4937 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 4937 | stop processing: n_tokens = 3983, truncated = 0
+[GIN] 2026/12/23 - 10:30:14 | 200 |   26.85s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5037 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3595
+slot   operator(): id  0 | task 5037 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 5037 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 5037 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 5037 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 5037 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 5037 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 5037 | stop processing: n_tokens = 3656, truncated = 0
+[GIN] 2026/12/23 - 10:30:34 | 200 |    18.3s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:30:36.550+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4345 keep=4 new=2050
+slot   operator(): id  0 | task 5105 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 5105 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5105 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5105 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5105 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 5105 | stop processing: n_tokens = 2111, truncated = 0
+[GIN] 2026/12/23 - 10:30:51 | 200 |   14.75s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5171 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3508
+slot   operator(): id  0 | task 5171 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5171 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5171 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5171 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 5171 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 5171 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 5171 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot      release: id  0 | task 5171 | stop processing: n_tokens = 3652, truncated = 0
+[GIN] 2026/12/23 - 10:31:30 | 200 |   37.23s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5323 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3387
+slot   operator(): id  0 | task 5323 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 5323 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 5323 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 5323 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 5323 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 5323 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 5323 | stop processing: n_tokens = 3530, truncated = 0
+[GIN] 2026/12/23 - 10:32:07 | 200 |   34.76s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:32:09.498+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4600 keep=4 new=2050
+slot   operator(): id  0 | task 5473 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 5473 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5473 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5473 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5473 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 5473 | stop processing: n_tokens = 2088, truncated = 0
+[GIN] 2026/12/23 - 10:32:20 | 200 |   10.56s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5516 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3809
+slot   operator(): id  0 | task 5516 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5516 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5516 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5516 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 5516 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 5516 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 5516 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 5516 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 5516 | stop processing: n_tokens = 3892, truncated = 0
+[GIN] 2026/12/23 - 10:32:47 | 200 |   25.19s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:32:49.401+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5090 keep=4 new=2050
+slot   operator(): id  0 | task 5608 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 5608 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5608 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5608 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5608 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 5608 | stop processing: n_tokens = 2126, truncated = 0
+[GIN] 2026/12/23 - 10:33:07 | 200 |   18.04s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:33:09.495+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4903 keep=4 new=2050
+slot   operator(): id  0 | task 5689 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 5689 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5689 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5689 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5689 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 5689 | stop processing: n_tokens = 2132, truncated = 0
+[GIN] 2026/12/23 - 10:33:27 | 200 |   18.11s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5776 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3066
+slot   operator(): id  0 | task 5776 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 5776 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 5776 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 5776 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 5776 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 5776 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot      release: id  0 | task 5776 | stop processing: n_tokens = 3170, truncated = 0
+[GIN] 2026/12/23 - 10:33:56 | 200 |   26.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 5887 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4005
+slot   operator(): id  0 | task 5887 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 5887 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 5887 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 5887 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 5887 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 5887 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 5887 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 5887 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 5887 | stop processing: n_tokens = 2065, truncated = 1
+[GIN] 2026/12/23 - 10:34:29 | 200 |   30.86s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6000 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3902
+slot   operator(): id  0 | task 6000 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 6000 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 6000 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 6000 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 6000 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 6000 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 6000 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot   operator(): id  0 | task 6000 | cached n_tokens = 3588, memory_seq_rm [3588, end)
+slot      release: id  0 | task 6000 | stop processing: n_tokens = 3984, truncated = 0
+[GIN] 2026/12/23 - 10:34:57 | 200 |    25.7s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6091 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3921
+slot   operator(): id  0 | task 6091 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6091 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6091 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6091 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6091 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6091 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 6091 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 6091 | stop processing: n_tokens = 4038, truncated = 0
+[GIN] 2026/12/23 - 10:35:31 | 200 |   32.16s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6216 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3740
+slot   operator(): id  0 | task 6216 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6216 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6216 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6216 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6216 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6216 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 6216 | stop processing: n_tokens = 3804, truncated = 0
+[GIN] 2026/12/23 - 10:35:53 | 200 |   19.68s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6287 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3879
+slot   operator(): id  0 | task 6287 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6287 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6287 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6287 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6287 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6287 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 6287 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 6287 | stop processing: n_tokens = 3957, truncated = 0
+[GIN] 2026/12/23 - 10:36:18 | 200 |   23.81s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6373 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3568
+slot   operator(): id  0 | task 6373 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6373 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6373 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6373 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6373 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6373 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 6373 | stop processing: n_tokens = 3635, truncated = 0
+[GIN] 2026/12/23 - 10:36:40 | 200 |   19.43s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6447 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3876
+slot   operator(): id  0 | task 6447 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6447 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6447 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6447 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6447 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6447 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 6447 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 6447 | stop processing: n_tokens = 3935, truncated = 0
+[GIN] 2026/12/23 - 10:37:01 | 200 |   19.37s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6514 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2980
+slot   operator(): id  0 | task 6514 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6514 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6514 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6514 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6514 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 6514 | stop processing: n_tokens = 3038, truncated = 0
+[GIN] 2026/12/23 - 10:37:19 | 200 |   16.05s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6578 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3936
+slot   operator(): id  0 | task 6578 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6578 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6578 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6578 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6578 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6578 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 6578 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 6578 | stop processing: n_tokens = 4051, truncated = 0
+[GIN] 2026/12/23 - 10:37:53 | 200 |   31.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6701 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3814
+slot   operator(): id  0 | task 6701 | cached n_tokens = 768, memory_seq_rm [768, end)
+slot   operator(): id  0 | task 6701 | cached n_tokens = 1280, memory_seq_rm [1280, end)
+slot   operator(): id  0 | task 6701 | cached n_tokens = 1792, memory_seq_rm [1792, end)
+slot   operator(): id  0 | task 6701 | cached n_tokens = 2304, memory_seq_rm [2304, end)
+slot   operator(): id  0 | task 6701 | cached n_tokens = 2816, memory_seq_rm [2816, end)
+slot   operator(): id  0 | task 6701 | cached n_tokens = 3328, memory_seq_rm [3328, end)
+slot      release: id  0 | task 6701 | stop processing: n_tokens = 3906, truncated = 0
+[GIN] 2026/12/23 - 10:38:21 | 200 |   26.45s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6800 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3597
+slot   operator(): id  0 | task 6800 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6800 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6800 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6800 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6800 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6800 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 6800 | stop processing: n_tokens = 3718, truncated = 0
+[GIN] 2026/12/23 - 10:38:55 | 200 |   31.22s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 6928 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3684
+slot   operator(): id  0 | task 6928 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 6928 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 6928 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 6928 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 6928 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 6928 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 6928 | stop processing: n_tokens = 3770, truncated = 0
+[GIN] 2026/12/23 - 10:39:21 | 200 |   24.34s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7021 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3183
+slot   operator(): id  0 | task 7021 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7021 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7021 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7021 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7021 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7021 | stop processing: n_tokens = 3325, truncated = 0
+[GIN] 2026/12/23 - 10:39:57 | 200 |    33.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7169 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3281
+slot   operator(): id  0 | task 7169 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7169 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7169 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7169 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7169 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7169 | stop processing: n_tokens = 3396, truncated = 0
+[GIN] 2026/12/23 - 10:40:27 | 200 |      28s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7290 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3019
+slot   operator(): id  0 | task 7290 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7290 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7290 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7290 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7290 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7290 | stop processing: n_tokens = 3168, truncated = 0
+[GIN] 2026/12/23 - 10:41:03 | 200 |   34.35s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7445 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3255
+slot   operator(): id  0 | task 7445 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7445 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7445 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7445 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7445 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7445 | stop processing: n_tokens = 3356, truncated = 0
+[GIN] 2026/12/23 - 10:41:33 | 200 |   27.28s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7552 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3538
+slot   operator(): id  0 | task 7552 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7552 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7552 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7552 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7552 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7552 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 7552 | stop processing: n_tokens = 3661, truncated = 0
+[GIN] 2026/12/23 - 10:42:07 | 200 |   32.69s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7682 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2998
+slot   operator(): id  0 | task 7682 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7682 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7682 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7682 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7682 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 7682 | stop processing: n_tokens = 3126, truncated = 0
+[GIN] 2026/12/23 - 10:42:39 | 200 |   29.17s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7816 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3650
+slot   operator(): id  0 | task 7816 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7816 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7816 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7816 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7816 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7816 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 7816 | stop processing: n_tokens = 3732, truncated = 0
+[GIN] 2026/12/23 - 10:43:04 | 200 |   23.11s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 7905 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3455
+slot   operator(): id  0 | task 7905 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 7905 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 7905 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 7905 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 7905 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 7905 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 7905 | stop processing: n_tokens = 3555, truncated = 0
+[GIN] 2026/12/23 - 10:43:33 | 200 |   26.26s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:43:35.208+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4484 keep=4 new=2050
+slot   operator(): id  0 | task 8012 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 8012 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 8012 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 8012 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 8012 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 8012 | stop processing: n_tokens = 2128, truncated = 0
+[GIN] 2026/12/23 - 10:43:52 | 200 |   16.99s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8095 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3247
+slot   operator(): id  0 | task 8095 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 8095 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 8095 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 8095 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 8095 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 8095 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 8095 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot      release: id  0 | task 8095 | stop processing: n_tokens = 3358, truncated = 0
+[GIN] 2026/12/23 - 10:44:23 | 200 |   28.92s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8214 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3388
+slot   operator(): id  0 | task 8214 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8214 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8214 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8214 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8214 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8214 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 8214 | stop processing: n_tokens = 3565, truncated = 0
+[GIN] 2026/12/23 - 10:45:06 | 200 |   41.74s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8398 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3217
+slot   operator(): id  0 | task 8398 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8398 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8398 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8398 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8398 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot      release: id  0 | task 8398 | stop processing: n_tokens = 3335, truncated = 0
+[GIN] 2026/12/23 - 10:45:37 | 200 |   28.43s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8522 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3956
+slot   operator(): id  0 | task 8522 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8522 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8522 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8522 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8522 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8522 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 8522 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 8522 | stop processing: n_tokens = 4008, truncated = 0
+[GIN] 2026/12/23 - 10:45:58 | 200 |   19.14s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8582 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4011
+slot   operator(): id  0 | task 8582 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8582 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8582 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8582 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8582 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8582 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 8582 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 8582 | stop processing: n_tokens = 4078, truncated = 0
+[GIN] 2026/12/23 - 10:46:21 | 200 |   21.11s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8657 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3525
+slot   operator(): id  0 | task 8657 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8657 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8657 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8657 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8657 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8657 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 8657 | stop processing: n_tokens = 3597, truncated = 0
+[GIN] 2026/12/23 - 10:46:44 | 200 |   20.48s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 8736 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 4017
+slot   operator(): id  0 | task 8736 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 8736 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 8736 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 8736 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 8736 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 8736 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 8736 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot   operator(): id  0 | task 8736 | slot context shift, n_keep = 4, n_left = 4091, n_discard = 2045
+slot      release: id  0 | task 8736 | stop processing: n_tokens = 2058, truncated = 1
+[GIN] 2026/12/23 - 10:47:11 | 200 |   25.42s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:47:13.997+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5112 keep=4 new=2050
+slot   operator(): id  0 | task 8830 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 8830 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 8830 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 8830 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 8830 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 8830 | stop processing: n_tokens = 2130, truncated = 0
+[GIN] 2026/12/23 - 10:47:32 | 200 |   18.21s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:47:34.272+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5079 keep=4 new=2050
+slot   operator(): id  0 | task 8915 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 8915 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 8915 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 8915 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 8915 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 8915 | stop processing: n_tokens = 2130, truncated = 0
+[GIN] 2026/12/23 - 10:47:52 | 200 |   17.77s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:47:54.136+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5219 keep=4 new=2050
+slot   operator(): id  0 | task 9000 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 9000 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 9000 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 9000 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 9000 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 9000 | stop processing: n_tokens = 2305, truncated = 0
+[GIN] 2026/12/23 - 10:48:43 | 200 |   48.95s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9260 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 412
+slot   operator(): id  0 | task 9260 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot      release: id  0 | task 9260 | stop processing: n_tokens = 667, truncated = 0
+[GIN] 2026/12/23 - 10:49:22 | 200 |   37.38s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:49:24.769+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=5049 keep=4 new=2050
+slot   operator(): id  0 | task 9517 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 9517 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 9517 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 9517 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 9517 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 9517 | stop processing: n_tokens = 2127, truncated = 0
+[GIN] 2026/12/23 - 10:49:41 | 200 |   16.36s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:49:43.203+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4501 keep=4 new=2050
+slot   operator(): id  0 | task 9599 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 9599 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 9599 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 9599 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 9599 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 9599 | stop processing: n_tokens = 2165, truncated = 0
+[GIN] 2026/12/23 - 10:50:07 | 200 |   24.34s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:50:09.610+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4350 keep=4 new=2050
+slot   operator(): id  0 | task 9719 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 9719 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 9719 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 9719 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 9719 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 9719 | stop processing: n_tokens = 2118, truncated = 0
+[GIN] 2026/12/23 - 10:50:24 | 200 |   15.27s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9792 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3525
+slot   operator(): id  0 | task 9792 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 9792 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 9792 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 9792 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot   operator(): id  0 | task 9792 | cached n_tokens = 2052, memory_seq_rm [2052, end)
+slot   operator(): id  0 | task 9792 | cached n_tokens = 2564, memory_seq_rm [2564, end)
+slot   operator(): id  0 | task 9792 | cached n_tokens = 3076, memory_seq_rm [3076, end)
+slot      release: id  0 | task 9792 | stop processing: n_tokens = 3589, truncated = 0
+[GIN] 2026/12/23 - 10:50:46 | 200 |   19.85s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9864 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3802
+slot   operator(): id  0 | task 9864 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 9864 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 9864 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 9864 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 9864 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 9864 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 9864 | stop processing: n_tokens = 3885, truncated = 0
+[GIN] 2026/12/23 - 10:51:12 | 200 |    23.4s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 9954 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3662
+slot   operator(): id  0 | task 9954 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 9954 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 9954 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 9954 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 9954 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 9954 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot      release: id  0 | task 9954 | stop processing: n_tokens = 3756, truncated = 0
+[GIN] 2026/12/23 - 10:51:39 | 200 |   25.53s |       127.0.0.1 | POST     "/api/generate"
+slot   operator(): id  0 | task 10055 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 3863
+slot   operator(): id  0 | task 10055 | cached n_tokens = 745, memory_seq_rm [745, end)
+slot   operator(): id  0 | task 10055 | cached n_tokens = 1257, memory_seq_rm [1257, end)
+slot   operator(): id  0 | task 10055 | cached n_tokens = 1769, memory_seq_rm [1769, end)
+slot   operator(): id  0 | task 10055 | cached n_tokens = 2281, memory_seq_rm [2281, end)
+slot   operator(): id  0 | task 10055 | cached n_tokens = 2793, memory_seq_rm [2793, end)
+slot   operator(): id  0 | task 10055 | cached n_tokens = 3305, memory_seq_rm [3305, end)
+slot   operator(): id  0 | task 10055 | cached n_tokens = 3817, memory_seq_rm [3817, end)
+slot      release: id  0 | task 10055 | stop processing: n_tokens = 3974, truncated = 0
+[GIN] 2026/12/23 - 10:52:13 | 200 |   31.46s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:52:15.628+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4103 keep=4 new=2050
+slot   operator(): id  0 | task 10174 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 10174 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 10174 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 10174 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 10174 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 10174 | stop processing: n_tokens = 2176, truncated = 0
+[GIN] 2026/12/23 - 10:52:41 | 200 |   25.42s |       127.0.0.1 | POST     "/api/generate"
+time=2026-12-23T10:52:43.115+07:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2050 prompt=4122 keep=4 new=2050
+slot   operator(): id  0 | task 10305 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2050
+slot   operator(): id  0 | task 10305 | cached n_tokens = 4, memory_seq_rm [4, end)
+slot   operator(): id  0 | task 10305 | cached n_tokens = 516, memory_seq_rm [516, end)
+slot   operator(): id  0 | task 10305 | cached n_tokens = 1028, memory_seq_rm [1028, end)
+slot   operator(): id  0 | task 10305 | cached n_tokens = 1540, memory_seq_rm [1540, end)
+slot      release: id  0 | task 10305 | stop processing: n_tokens = 2288, truncated = 0
+[GIN] 2026/12/23 - 10:53:27 | 200 |   44.44s |       127.0.0.1 | POST     "/api/generate"
