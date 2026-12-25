@@ -13,6 +13,11 @@ Given a question and an admission year, the system retrieves passages from offic
 
 ## Results
 
+Known issue (2026-12-25): with num_ctx=4096, Ollama truncated 8/100
+(v3) and 19/100 (v4) prompts, dropping the question (confirmed by logs
+for v4, inferred for v3). Reports under docs/ and eval/results/ also
+contain the affected numbers. They will be re-measured.
+
 ### Held-out v3 (100 questions)
 
 | System | Strict | Answer correct | Verdict match | Citation precision |
